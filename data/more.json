@@ -1,0 +1,318 @@
+{
+"h": [
+{
+"id": "c1",
+"lv": 2,
+"t": "Wohnungsbesichtigung",
+"vi": "Anh Lang đến xem một căn hộ. Nghe rồi trả lời.",
+"topic": "Nhà ở",
+"speed": 0.92,
+"w": [
+[
+"die Miete",
+"die Mieten",
+"tiền thuê nhà"
+],
+[
+"die Heizung",
+"die Heizungen",
+"hệ thống sưởi, tiền sưởi"
+],
+[
+"der Mieter",
+"die Mieter",
+"người thuê nhà"
+],
+[
+"erlaubt",
+"",
+"được phép"
+],
+[
+"einziehen",
+"er zieht ein",
+"dọn vào ở"
+],
+[
+"der Interessent",
+"die Interessenten",
+"người quan tâm, người muốn thuê"
+]
+],
+"a": [
+[
+"Frau Berger",
+"Guten Tag, Sie sind bestimmt Herr Lang. Kommen Sie herein!"
+],
+[
+"Herr Lang",
+"Guten Tag, Frau Berger. Danke, dass es heute noch geklappt hat."
+],
+[
+"Frau Berger",
+"Gern. Die Wohnung hat zwei Zimmer und ist achtundfünfzig Quadratmeter groß. Hier links ist das Wohnzimmer."
+],
+[
+"Herr Lang",
+"Oh, das ist schön hell. Und wie hoch ist die Miete?"
+],
+[
+"Frau Berger",
+"Sechshundertvierzig Euro im Monat. Die Heizung ist schon dabei, aber den Strom müssen Sie selbst bezahlen."
+],
+[
+"Herr Lang",
+"Gut. Und gibt es eine Waschmaschine?"
+],
+[
+"Frau Berger",
+"In der Wohnung nicht. Aber im Keller steht eine, die alle Mieter benutzen dürfen."
+],
+[
+"Herr Lang",
+"Das ist praktisch. Ich habe noch eine Frage: Ich habe einen kleinen Hund. Ist das ein Problem?"
+],
+[
+"Frau Berger",
+"Nein, kleine Hunde sind erlaubt. Nur im Hof darf er nicht frei laufen, weil dort Kinder spielen."
+],
+[
+"Herr Lang",
+"Das verstehe ich. Und wann wird die Wohnung frei?"
+],
+[
+"Frau Berger",
+"Eigentlich am ersten März. Der Mieter zieht aber früher aus, deshalb können Sie schon Mitte Februar einziehen."
+],
+[
+"Herr Lang",
+"Perfekt! Dann habe ich genug Zeit für den Umzug."
+],
+[
+"Frau Berger",
+"Überlegen Sie es sich in Ruhe. Rufen Sie mich aber bitte bis Freitag an, denn es gibt noch andere Interessenten."
+],
+[
+"Herr Lang",
+"Das mache ich. Vielen Dank und auf Wiedersehen!"
+]
+],
+"i": [
+{
+"q": "Was muss Herr Lang extra bezahlen?",
+"o": [
+"Die Heizung",
+"Den Strom",
+"Die Waschmaschine"
+],
+"a": 1,
+"w": "„Die Heizung ist schon dabei, aber den Strom müssen Sie selbst bezahlen“: tiền sưởi đã gồm trong tiền thuê, tiền điện trả riêng."
+},
+{
+"q": "Wo steht die Waschmaschine?",
+"o": [
+"In der Küche",
+"Im Bad",
+"Im Keller"
+],
+"a": 2,
+"w": "„im Keller steht eine, die alle Mieter benutzen dürfen“: máy giặt chung dưới tầng hầm."
+},
+{
+"q": "Herr Lang darf mit seinem Hund in der Wohnung wohnen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„kleine Hunde sind erlaubt“. Con chó chỉ không được chạy tự do ngoài sân."
+},
+{
+"q": "Wann kann Herr Lang frühestens einziehen?",
+"o": [
+"Mitte Februar",
+"Am ersten März",
+"Am Freitag"
+],
+"a": 0,
+"w": "Dự kiến là 1/3, nhưng người thuê cũ dọn đi sớm hơn nên giữa tháng 2 đã vào ở được. Từ „eigentlich“ và „aber“ thường báo hiệu thông tin bị thay đổi."
+},
+{
+"q": "Herr Lang soll Frau Berger bis Freitag anrufen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Rufen Sie mich aber bitte bis Freitag an“, vì còn người khác muốn thuê."
+}
+],
+"c": [
+[
+"Und wie hoch ist die ___?",
+"Miete"
+],
+[
+"Die Heizung ist schon dabei, aber den ___ müssen Sie selbst bezahlen.",
+"Strom"
+],
+[
+"Nur im Hof darf er nicht frei laufen, ___ dort Kinder spielen.",
+"weil"
+],
+[
+"Der Mieter zieht aber früher aus, ___ können Sie schon Mitte Februar einziehen.",
+"deshalb"
+],
+[
+"Dann habe ich genug Zeit für den ___.",
+"Umzug"
+]
+],
+"du": 87,
+"au": "m/c1"
+},
+{
+"id": "b1",
+"lv": 3,
+"t": "Infoabend: Freiwilliges Ökologisches Jahr",
+"vi": "Dạng Hören Teil 2. Bạn dự buổi giới thiệu về năm tình nguyện vì môi trường. Trong bài thi chỉ được nghe một lần.",
+"topic": "Môi trường, công việc",
+"voice": {
+"Frau Sommer": 2
+},
+"speed": 1.0,
+"plays": 1,
+"w": [
+[
+"die Umwelt",
+"",
+"môi trường"
+],
+[
+"der Freiwillige",
+"die Freiwilligen",
+"tình nguyện viên"
+],
+[
+"das Taschengeld",
+"",
+"tiền tiêu vặt, trợ cấp nhỏ"
+],
+[
+"die Unterkunft",
+"die Unterkünfte",
+"chỗ ở"
+],
+[
+"sich bewerben",
+"er bewirbt sich",
+"nộp đơn ứng tuyển"
+],
+[
+"der Einsatzort",
+"die Einsatzorte",
+"nơi làm việc được phân công"
+]
+],
+"a": [
+[
+"Frau Sommer",
+"Guten Abend und herzlich willkommen zu unserem Infoabend! Mein Name ist Katrin Sommer, und ich betreue seit sechs Jahren junge Menschen, die ein Freiwilliges Ökologisches Jahr machen, kurz FÖJ. Ich war früher selbst eine von ihnen: Nach der Schule habe ich ein Jahr auf einem Bauernhof an der Nordsee gearbeitet. Eigentlich wollte ich danach Lehrerin werden, aber diese Zeit hat alles verändert, und ich habe Biologie studiert."
+],
+[
+"Frau Sommer",
+"Was macht man in so einem Jahr? Das hängt vom Einsatzort ab. Einige Freiwillige pflegen Tiere, andere arbeiten im Wald oder zeigen Schulklassen, wie man Müll vermeidet. Wichtig ist: Sie brauchen keine Erfahrung. Sie sollten aber gern draußen sein, auch wenn es regnet."
+],
+[
+"Frau Sommer",
+"Nun zum Geld. Ein richtiges Gehalt bekommen Sie nicht, aber ein Taschengeld. Manche Einsatzorte bieten auch eine kostenlose Unterkunft an. Fragen Sie unbedingt vorher nach, denn in den Städten müssen Sie Ihr Zimmer meistens selbst suchen."
+],
+[
+"Frau Sommer",
+"Während des Jahres treffen sich alle Freiwilligen außerdem fünfmal für eine Woche zu einem Seminar. Dort lernen Sie viel über Natur und Umwelt, und die Themen dürfen Sie mitbestimmen. Für viele sind diese Wochen das Schönste, weil dort echte Freundschaften entstehen."
+],
+[
+"Frau Sommer",
+"Das Jahr beginnt im September. Bewerben können Sie sich bis Ende März, und zwar nur online. Schicken Sie uns also bitte keine Briefe. Jetzt zeige ich Ihnen einen kurzen Film, und danach beantworten zwei Freiwillige Ihre Fragen."
+]
+],
+"i": [
+{
+"q": "Frau Sommer hat nach ihrem Freiwilligenjahr …",
+"o": [
+"als Lehrerin gearbeitet.",
+"Biologie studiert.",
+"einen Bauernhof gekauft."
+],
+"a": 1,
+"w": "Ban đầu cô định làm giáo viên, nhưng sau năm đó cô học ngành sinh học: „ich habe Biologie studiert“."
+},
+{
+"q": "Wer mitmachen möchte, sollte …",
+"o": [
+"gern im Freien arbeiten.",
+"schon Erfahrung haben.",
+"mit Tieren aufgewachsen sein."
+],
+"a": 0,
+"w": "„Sie sollten aber gern draußen sein“. Còn kinh nghiệm thì không cần."
+},
+{
+"q": "Die Unterkunft …",
+"o": [
+"ist überall kostenlos.",
+"kostet in den Städten nichts.",
+"müssen manche Freiwillige selbst suchen."
+],
+"a": 2,
+"w": "Chỉ một số nơi có chỗ ở miễn phí. Ở thành phố thường phải tự tìm phòng."
+},
+{
+"q": "In den Seminaren …",
+"o": [
+"schreiben alle eine Prüfung.",
+"können die Freiwilligen Themen mit auswählen.",
+"treffen sich die Freiwilligen jeden Monat."
+],
+"a": 1,
+"w": "„die Themen dürfen Sie mitbestimmen“. Hội thảo có năm lần, mỗi lần một tuần."
+},
+{
+"q": "Die Bewerbung schickt man …",
+"o": [
+"im September.",
+"per Post.",
+"über das Internet."
+],
+"a": 2,
+"w": "„nur online“, và không gửi thư. Tháng 9 là lúc bắt đầu, còn hạn nộp là cuối tháng 3."
+}
+],
+"c": [
+[
+"Sie brauchen keine ___.",
+"Erfahrung"
+],
+[
+"Ein richtiges ___ bekommen Sie nicht, aber ein Taschengeld.",
+"Gehalt"
+],
+[
+"Manche Einsatzorte bieten auch eine kostenlose ___ an.",
+"Unterkunft"
+],
+[
+"Dort lernen Sie viel über Natur und ___.",
+"Umwelt"
+],
+[
+"___ können Sie sich bis Ende März, und zwar nur online.",
+"Bewerben"
+]
+],
+"du": 105,
+"au": "m/b1"
+}
+]
+}
