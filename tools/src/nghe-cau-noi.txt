@@ -1,0 +1,614 @@
+# c2|Vorstellungsgespräch im Café|Công việc
+I Lina đến phỏng vấn để làm thêm ở một quán cà phê.
+V Lina=0
+W die Stelle|die Stellen|vị trí, chỗ làm
+W die Erfahrung|die Erfahrungen|kinh nghiệm
+W kellnern|sie kellnert|phục vụ bàn
+W der Lohn|die Löhne|tiền công
+W das Trinkgeld|die Trinkgelder|tiền boa
+W pünktlich||đúng giờ
+A Herr Wolf: Guten Tag, Frau Peters. Schön, dass Sie da sind. Sie möchten also bei uns im Café arbeiten?
+A Lina: Ja, genau. Ich habe Ihre Anzeige im Internet gelesen und suche eine Stelle neben dem Studium.
+A Herr Wolf: Haben Sie schon einmal in einem Café gearbeitet?
+A Lina: In einem Café noch nicht. Aber letzten Sommer habe ich zwei Monate lang in einem Restaurant gekellnert.
+A Herr Wolf: Sehr gut, dann haben Sie ja schon Erfahrung. An welchen Tagen könnten Sie denn arbeiten?
+A Lina: Unter der Woche habe ich leider viele Kurse. Nur am Freitag habe ich nachmittags frei. Und am Wochenende kann ich den ganzen Tag.
+A Herr Wolf: Das passt gut, denn am Samstag und am Sonntag haben wir die meisten Gäste. Der Lohn ist vierzehn Euro pro Stunde. Das Trinkgeld dürfen Sie natürlich behalten.
+A Lina: Das klingt gut. Muss ich eine besondere Kleidung tragen?
+A Herr Wolf: Eine schwarze Hose bringen Sie bitte selbst mit. Das T-Shirt bekommen Sie von uns.
+A Lina: Kein Problem. Und wann könnte ich anfangen?
+A Herr Wolf: Kommen Sie doch am nächsten Samstag um neun Uhr zum Probearbeiten. Danach entscheiden wir. Mir ist nur wichtig, dass Sie pünktlich sind.
+A Lina: Natürlich. Vielen Dank, dann bis Samstag!
+Q Woher weiß Lina von der Stelle?|*Aus dem Internet|Von einer Freundin|Aus der Zeitung||„Ich habe Ihre Anzeige im Internet gelesen“.
+F Lina hat noch nie als Kellnerin gearbeitet.||Cô chưa làm ở quán cà phê, nhưng đã phục vụ ở nhà hàng: „in einem Restaurant gekellnert“.
+Q Wann kann Lina den ganzen Tag arbeiten?|Am Freitag|*Am Wochenende|Unter der Woche||„am Wochenende kann ich den ganzen Tag“. Thứ Sáu chỉ rảnh buổi chiều.
+Q Was muss Lina selbst mitbringen?|Ein T-Shirt|Eine Schürze|*Eine schwarze Hose||„Eine schwarze Hose bringen Sie bitte selbst mit“, còn áo thì quán phát.
+R Am Samstag arbeitet Lina zuerst nur zur Probe.||„zum Probearbeiten. Danach entscheiden wir“: làm thử trước, rồi mới quyết định.
+C … und suche eine [Stelle] neben dem Studium.
+C Dann haben Sie ja schon [Erfahrung].
+C Das passt gut, [denn] am Samstag und am Sonntag haben wir die meisten Gäste.
+C Das [Trinkgeld] dürfen Sie natürlich behalten.
+C Mir ist nur wichtig, [dass] Sie pünktlich sind.
+
+# c3|Krankmeldung am Telefon|Công việc, sức khỏe
+I Anh Demir gọi đến công ty để báo ốm.
+W die Krankmeldung|die Krankmeldungen|giấy báo ốm, việc báo ốm
+W das Fieber||sốt
+W die Besprechung|die Besprechungen|cuộc họp
+W verschieben|sie verschiebt|dời lại
+W der Kollege|die Kollegen|đồng nghiệp
+W sich ausruhen|er ruht sich aus|nghỉ ngơi
+A Frau Schulz: Firma Hartmann, Schulz am Apparat. Guten Morgen!
+A Herr Demir: Guten Morgen, Frau Schulz. Hier ist Emre Demir. Ich kann heute leider nicht zur Arbeit kommen. Ich bin krank.
+A Frau Schulz: Oh, das tut mir leid. Was haben Sie denn?
+A Herr Demir: Ich habe seit gestern Abend Fieber und starke Halsschmerzen. Ich habe kaum geschlafen.
+A Frau Schulz: Dann bleiben Sie auf jeden Fall im Bett. Waren Sie schon beim Arzt?
+A Herr Demir: Noch nicht. Ich habe um elf Uhr einen Termin. Danach weiß ich, wie lange ich zu Hause bleiben muss.
+A Frau Schulz: Gut. Rufen Sie mich bitte nach dem Termin noch einmal an. Dann kann ich besser planen.
+A Herr Demir: Das mache ich. Es gibt aber noch ein Problem. Heute Nachmittag habe ich eine Besprechung mit einem Kunden, mit Herrn Vogt.
+A Frau Schulz: Kann das vielleicht ein Kollege übernehmen?
+A Herr Demir: Das ist schwierig, weil nur ich das Projekt kenne. Könnten Sie Herrn Vogt anrufen und den Termin auf nächste Woche verschieben?
+A Frau Schulz: Natürlich, das erledige ich gleich. Haben Sie seine Nummer?
+A Herr Demir: Ja, ich schicke sie Ihnen sofort per E-Mail.
+A Frau Schulz: Prima. Dann ruhen Sie sich aus, und gute Besserung!
+A Herr Demir: Danke schön. Auf Wiederhören!
+Q Seit wann ist Herr Demir krank?|Seit heute Morgen|*Seit gestern Abend|Seit einer Woche||„seit gestern Abend Fieber“.
+F Herr Demir war schon beim Arzt.||„Noch nicht. Ich habe um elf Uhr einen Termin“.
+Q Was soll Herr Demir nach dem Termin machen?|Zur Arbeit kommen|Eine E-Mail an den Kunden schreiben|*Noch einmal in der Firma anrufen||„Rufen Sie mich bitte nach dem Termin noch einmal an“.
+Q Warum kann kein Kollege die Besprechung übernehmen?|*Nur Herr Demir kennt das Projekt.|Alle Kollegen sind krank.|Der Kunde möchte das nicht.||„weil nur ich das Projekt kenne“.
+R Frau Schulz verschiebt den Termin mit Herrn Vogt.||Cô nhận việc gọi khách để dời hẹn: „das erledige ich gleich“.
+C Ich habe seit gestern Abend [Fieber] und starke Halsschmerzen.
+C Danach weiß ich, wie [lange] ich zu Hause bleiben muss.
+C Heute Nachmittag habe ich eine [Besprechung] mit einem Kunden.
+C … und den Termin auf nächste Woche [verschieben]?
+C Dann ruhen Sie sich aus, und gute [Besserung]!
+
+# c4|Die laute Musik|Nhà ở
+I Cô Krüger sang gõ cửa nhà hàng xóm vì tiếng nhạc quá to.
+V Jonas=7
+W stören|es stört|làm phiền
+W der Lärm||tiếng ồn
+W das Schlagzeug||bộ trống
+W leise||khẽ, nhỏ tiếng
+W üben|er übt|luyện tập
+W die Lösung|die Lösungen|giải pháp
+A Jonas: Hallo, Frau Krüger! Was kann ich für Sie tun?
+A Frau Krüger: Guten Abend, Jonas. Entschuldigen Sie, dass ich störe. Aber könnten Sie die Musik bitte etwas leiser machen? Ich höre in meinem Schlafzimmer jeden Ton.
+A Jonas: Oh, das tut mir leid! Das ist keine Musik aus dem Radio. Ich spiele Schlagzeug und übe für ein Konzert.
+A Frau Krüger: Ach so. Wissen Sie, normalerweise habe ich nichts gegen Musik. Aber ich arbeite zurzeit im Krankenhaus und muss morgen schon um fünf Uhr aufstehen.
+A Jonas: Das wusste ich nicht. Ich höre sofort auf. Das Konzert ist schon in zwei Wochen, deshalb übe ich im Moment jeden Tag.
+A Frau Krüger: Vielleicht finden wir eine Lösung. Wann üben Sie denn normalerweise?
+A Jonas: Meistens nach der Uni, so ab acht Uhr abends.
+A Frau Krüger: Könnten Sie auch früher üben? Bis achtzehn Uhr stört es mich nicht, weil ich dann oft noch nicht zu Hause bin.
+A Jonas: Dienstags und donnerstags geht das. An den anderen Tagen kann ich im Proberaum von einem Freund spielen.
+A Frau Krüger: Das wäre wirklich nett von Ihnen.
+A Jonas: Gern. Und als Entschuldigung möchte ich Sie zum Konzert einladen. Haben Sie Lust?
+A Frau Krüger: Oh, wie schön! Da komme ich gern. Vielen Dank und gute Nacht!
+Q Warum kommt Frau Krüger zu Jonas?|Sie möchte ein Instrument lernen.|*Sie kann den Lärm in ihrer Wohnung hören.|Sie möchte ihn einladen.||„Ich höre in meinem Schlafzimmer jeden Ton“.
+Q Was macht Jonas?|Er hört Radio.|Er feiert eine Party.|*Er übt für ein Konzert.||„Ich spiele Schlagzeug und übe für ein Konzert“.
+R Frau Krüger muss am nächsten Tag früh aufstehen.||„muss morgen schon um fünf Uhr aufstehen“.
+Q Wann kann Jonas in Zukunft zu Hause üben?|*Dienstags und donnerstags vor achtzehn Uhr|Jeden Abend ab acht Uhr|Nur am Wochenende||Trước 18 giờ thì không phiền, và „Dienstags und donnerstags geht das“.
+F Frau Krüger möchte nicht zum Konzert gehen.||„Da komme ich gern“: cô vui vẻ nhận lời.
+C Könnten Sie die Musik bitte etwas [leiser] machen?
+C Normalerweise habe ich nichts [gegen] Musik.
+C Das Konzert ist schon in zwei Wochen, [deshalb] übe ich im Moment jeden Tag.
+C Vielleicht finden wir eine [Lösung].
+C Und als Entschuldigung möchte ich Sie zum Konzert [einladen].
+
+# c5|Hilfe beim Umzug|Nhà ở
+I Mia gọi cho bạn là Felix để nhờ giúp chuyển nhà.
+V Mia=1 Felix=8
+W umziehen|sie zieht um|chuyển nhà
+W der Umzug|die Umzüge|việc chuyển nhà
+W der Karton|die Kartons|thùng giấy
+W der Transporter|die Transporter|xe tải nhỏ
+W der Aufzug|die Aufzüge|thang máy
+W der Führerschein|die Führerscheine|bằng lái xe
+A Mia: Hallo Felix, hier ist Mia. Hast du kurz Zeit?
+A Felix: Klar, was gibt es denn?
+A Mia: Ich ziehe nächsten Samstag um und brauche dringend Hilfe. Mein Bruder wollte mir helfen, aber er muss jetzt doch arbeiten.
+A Felix: Nächsten Samstag? Da habe ich vormittags Fußballtraining. Aber ab ein Uhr könnte ich kommen.
+A Mia: Das wäre super! Die Kartons kann ich am Morgen mit meiner Mitbewohnerin tragen. Nur für das Sofa und den Schrank brauchen wir einen starken Mann.
+A Felix: Gibt es in dem neuen Haus einen Aufzug?
+A Mia: Leider nicht. Und die Wohnung ist im dritten Stock.
+A Felix: Oje! Dann bringe ich noch meinen Freund Tim mit. Zu zweit ist das viel leichter. Hast du schon ein Auto?
+A Mia: Ja, ich habe einen Transporter gemietet. Aber ich fahre nicht gern so große Autos. Du hast doch einen Führerschein, oder?
+A Felix: Ja, und ich bin schon oft Transporter gefahren. Das mache ich gern.
+A Mia: Du bist ein Schatz! Als Dankeschön koche ich am Abend für alle. Isst du eigentlich Fleisch?
+A Felix: Ja, aber Tim ist Vegetarier. Mach doch einfach eine große Pizza mit Gemüse.
+A Mia: Gute Idee. Dann bis Samstag um eins!
+Q Warum hilft Mias Bruder nicht?|Er ist krank.|*Er muss arbeiten.|Er hat Training.||„er muss jetzt doch arbeiten“. Người có buổi tập là Felix.
+Q Wann kann Felix kommen?|Am Vormittag|Am Abend|*Ab ein Uhr||„ab ein Uhr könnte ich kommen“.
+F Die neue Wohnung hat einen Aufzug.||Trả lời của Mia: „Leider nicht. Und die Wohnung ist im dritten Stock“.
+Q Wer fährt den Transporter?|*Felix|Mia|Tim||Mia không thích lái xe to. Felix nói „Das mache ich gern“.
+Q Was gibt es am Abend zu essen?|Fleisch vom Grill|*Pizza mit Gemüse|Nudelsalat||Vì Tim ăn chay, Felix đề nghị „eine große Pizza mit Gemüse“, và Mia đồng ý.
+C Ich ziehe nächsten Samstag um und brauche [dringend] Hilfe.
+C Da habe ich [vormittags] Fußballtraining.
+C Zu zweit ist das viel [leichter].
+C Ja, ich habe einen Transporter [gemietet].
+C Ja, aber Tim ist [Vegetarier].
+
+# c6|Die Heizung ist kaputt|Nhà ở
+I Cô Nguyen gọi cho người quản lý tòa nhà vì lò sưởi bị hỏng.
+V Herr Pohl=9
+W die Heizung|die Heizungen|hệ thống sưởi
+W der Hausmeister|die Hausmeister|người trông coi tòa nhà
+W der Techniker|die Techniker|kỹ thuật viên
+W das Ersatzteil|die Ersatzteile|phụ tùng thay thế
+W reparieren|er repariert|sửa chữa
+W der Heizlüfter|die Heizlüfter|quạt sưởi
+A Herr Pohl: Hausmeisterdienst Pohl, guten Morgen!
+A Frau Nguyen: Guten Morgen, Herr Pohl. Hier spricht Nguyen aus der Gartenstraße acht. In meiner Wohnung funktioniert die Heizung nicht mehr.
+A Herr Pohl: Seit wann ist sie denn kalt?
+A Frau Nguyen: Seit gestern Nachmittag. Zuerst war sie nur ein bisschen warm, und heute Morgen war sie ganz kalt. In der Wohnung sind es nur noch fünfzehn Grad.
+A Herr Pohl: Haben Sie auch kein warmes Wasser?
+A Frau Nguyen: Doch, warmes Wasser habe ich noch. Und meine Nachbarin im ersten Stock hat das gleiche Problem. Bei ihr ist auch alles kalt.
+A Herr Pohl: Dann liegt es nicht an Ihrer Wohnung, sondern an der Heizung im Keller. Ich komme in einer Stunde und schaue mir das an.
+A Frau Nguyen: Vielen Dank. Können Sie sie heute noch reparieren?
+A Herr Pohl: Das kann ich nicht versprechen. Vielleicht brauchen wir ein Ersatzteil. Dann muss ich einen Techniker rufen, und der kommt frühestens morgen.
+A Frau Nguyen: Oh nein. Ich habe ein kleines Kind. Was mache ich dann in der Nacht?
+A Herr Pohl: Keine Sorge. Ich habe zwei elektrische Heizlüfter im Büro. Einen davon bringe ich Ihnen nachher mit.
+A Frau Nguyen: Das ist sehr nett. Ich bin den ganzen Vormittag zu Hause.
+A Herr Pohl: Gut, dann bis gleich!
+Q Seit wann hat Frau Nguyen das Problem?|*Seit gestern Nachmittag|Seit heute Mittag|Seit drei Tagen||„Seit gestern Nachmittag“.
+F Frau Nguyen hat auch kein warmes Wasser.||„Doch, warmes Wasser habe ich noch“. „Doch“ dùng để phản bác một câu hỏi phủ định.
+Q Wo ist wahrscheinlich das Problem?|In der Wohnung von Frau Nguyen|Bei der Nachbarin|*Im Keller||„an der Heizung im Keller“, vì hàng xóm cũng bị.
+Q Wann kann ein Techniker kommen?|In einer Stunde|*Frühestens morgen|Nächste Woche||„der kommt frühestens morgen“. Một giờ nữa là lúc ông Pohl đến.
+R Herr Pohl bringt Frau Nguyen einen Heizlüfter.||„Einen davon bringe ich Ihnen nachher mit“.
+C In meiner Wohnung [funktioniert] die Heizung nicht mehr.
+C Meine Nachbarin im ersten Stock hat das [gleiche] Problem.
+C Dann liegt es nicht an Ihrer Wohnung, [sondern] an der Heizung im Keller.
+C Das kann ich nicht [versprechen].
+C Vielleicht brauchen wir ein [Ersatzteil].
+
+# c7|Ein Termin beim Zahnarzt|Sức khỏe
+I Anh Kowalski gọi đến phòng khám nha khoa để hẹn lịch.
+W der Zahn|die Zähne|răng
+W die Praxis|die Praxen|phòng khám tư
+W der Patient|die Patienten|bệnh nhân
+W die Versichertenkarte|die Versichertenkarten|thẻ bảo hiểm y tế
+W das Schmerzmittel|die Schmerzmittel|thuốc giảm đau
+W das Wartezimmer|die Wartezimmer|phòng chờ
+A Frau Blum: Zahnarztpraxis Doktor Lenz, mein Name ist Blum. Was kann ich für Sie tun?
+A Herr Kowalski: Guten Tag, hier ist Kowalski. Ich habe starke Zahnschmerzen und brauche schnell einen Termin.
+A Frau Blum: Waren Sie schon einmal bei uns?
+A Herr Kowalski: Nein, ich bin erst vor zwei Monaten nach Kassel gezogen.
+A Frau Blum: Verstehe. Seit wann haben Sie die Schmerzen?
+A Herr Kowalski: Seit dem Wochenende. Wenn ich etwas Kaltes trinke, wird es besonders schlimm.
+A Frau Blum: Einen normalen Termin hätte ich erst in drei Wochen. Aber mit Schmerzen müssen Sie natürlich nicht so lange warten. Können Sie heute um halb vier kommen?
+A Herr Kowalski: Um halb vier arbeite ich leider noch. Geht es auch etwas später?
+A Frau Blum: Dann kommen Sie um Viertel nach fünf. Es kann aber sein, dass Sie ein bisschen warten müssen, weil heute viele Patienten da sind.
+A Herr Kowalski: Das macht nichts. Was muss ich mitbringen?
+A Frau Blum: Nur Ihre Versichertenkarte. Und kommen Sie bitte zehn Minuten früher, denn neue Patienten müssen ein Formular ausfüllen.
+A Herr Kowalski: In Ordnung. Darf ich bis dahin ein Schmerzmittel nehmen?
+A Frau Blum: Ja, aber sagen Sie es bitte später der Ärztin.
+A Herr Kowalski: Das mache ich. Vielen Dank!
+F Herr Kowalski war schon einmal in dieser Praxis.||Anh trả lời „Nein“ vì mới chuyển đến Kassel hai tháng trước.
+Q Wann sind die Schmerzen besonders stark?|In der Nacht|*Beim Trinken von kalten Getränken|Beim Sprechen||„Wenn ich etwas Kaltes trinke, wird es besonders schlimm“.
+Q Wann soll Herr Kowalski in der Praxis sein?|Um halb vier|Um Viertel nach fünf|*Um fünf nach fünf||Hẹn lúc 17 giờ 15 nhưng phải đến sớm mười phút: „kommen Sie bitte zehn Minuten früher“.
+Q Warum soll er früher kommen?|*Er muss ein Formular ausfüllen.|Die Praxis schließt bald.|Er bekommt ein Schmerzmittel.||„neue Patienten müssen ein Formular ausfüllen“.
+R Herr Kowalski darf vor dem Termin ein Schmerzmittel nehmen.||Được uống, nhưng phải nói lại với bác sĩ.
+C Ich habe starke [Zahnschmerzen] und brauche schnell einen Termin.
+C Einen normalen Termin [hätte] ich erst in drei Wochen.
+C Aber mit Schmerzen müssen Sie [natürlich] nicht so lange warten.
+C Neue Patienten müssen ein [Formular] ausfüllen.
+C Darf ich bis dahin ein [Schmerzmittel] nehmen?
+
+# c8|In der Apotheke|Sức khỏe
+I Một khách hàng hỏi mua thuốc ho và cảm ở hiệu thuốc.
+W der Husten||ho
+W der Schnupfen||sổ mũi
+W das Rezept|die Rezepte|đơn thuốc
+W der Saft|die Säfte|si-rô, nước ép
+W die Allergie|die Allergien|dị ứng
+W der Blutdruck||huyết áp
+A Frau Otto: Guten Tag, was kann ich für Sie tun?
+A Herr Lindner: Guten Tag. Ich habe seit ein paar Tagen Husten und Schnupfen. Können Sie mir etwas empfehlen?
+A Frau Otto: Haben Sie auch Fieber?
+A Herr Lindner: Nein, Fieber habe ich nicht. Aber nachts huste ich so viel, dass ich nicht schlafen kann.
+A Frau Otto: Dann empfehle ich Ihnen diesen Hustensaft. Den bekommen Sie ohne Rezept. Haben Sie eine Allergie, oder nehmen Sie andere Medikamente?
+A Herr Lindner: Eine Allergie habe ich nicht. Ich nehme nur morgens eine Tablette gegen hohen Blutdruck.
+A Frau Otto: Gut, dass Sie das sagen. Dann nehmen Sie besser diesen Saft hier. Er ist aus Pflanzen und passt besser zu Ihrer Tablette.
+A Herr Lindner: Und wie oft muss ich ihn nehmen?
+A Frau Otto: Dreimal am Tag, immer nach dem Essen. Trinken Sie außerdem viel Wasser oder Tee.
+A Herr Lindner: Kann ich danach noch Auto fahren?
+A Frau Otto: Ja, das ist kein Problem. Dieser Saft macht nicht müde. Wenn der Husten nach einer Woche nicht besser ist, gehen Sie aber bitte zum Arzt.
+A Herr Lindner: Das mache ich. Was kostet der Saft?
+A Frau Otto: Acht Euro neunzig. Brauchen Sie sonst noch etwas?
+A Herr Lindner: Ja, eine Packung Taschentücher, bitte.
+Q Was ist für Herrn Lindner besonders unangenehm?|Er hat hohes Fieber.|*Er kann nachts nicht schlafen.|Er hat Bauchschmerzen.||„nachts huste ich so viel, dass ich nicht schlafen kann“.
+Q Warum empfiehlt Frau Otto einen anderen Saft?|Der erste ist zu teuer.|Er hat eine Allergie.|*Er nimmt schon ein Medikament.||Ông đang uống thuốc huyết áp, nên cô chọn loại „passt besser zu Ihrer Tablette“.
+F Herr Lindner soll den Saft vor dem Essen nehmen.||„immer nach dem Essen“: sau bữa ăn.
+R Nach dem Saft darf Herr Lindner Auto fahren.||„Dieser Saft macht nicht müde“.
+Q Wann soll Herr Lindner zum Arzt gehen?|*Wenn es nach einer Woche nicht besser ist|Morgen früh|Wenn er müde wird||„Wenn der Husten nach einer Woche nicht besser ist, gehen Sie aber bitte zum Arzt“.
+C Können Sie mir etwas [empfehlen]?
+C Den bekommen Sie ohne [Rezept].
+C Haben Sie eine Allergie, oder nehmen Sie andere [Medikamente]?
+C Er ist aus [Pflanzen] und passt besser zu Ihrer Tablette.
+C Trinken Sie [außerdem] viel Wasser oder Tee.
+
+# c9|Anmeldung im Fitnessstudio|Sức khỏe
+I Sara hỏi thông tin về phòng tập thể dục.
+V Sara=3
+W der Vertrag|die Verträge|hợp đồng
+W kündigen|sie kündigt|hủy hợp đồng
+W das Gerät|die Geräte|máy, thiết bị
+W der Rücken|die Rücken|lưng
+W der Beitrag|die Beiträge|phí thành viên
+W enthalten||đã bao gồm
+A Herr Falk: Hallo und willkommen bei Fit und Fun! Kann ich dir helfen?
+A Sara: Hallo! Ich möchte mich über das Studio informieren. Ich sitze den ganzen Tag am Computer und habe oft Rückenschmerzen.
+A Herr Falk: Da bist du hier richtig. Wir haben jeden Dienstag und Donnerstag einen Rückenkurs. Außerdem zeigt dir unsere Trainerin am Anfang alle Geräte.
+A Sara: Klingt gut. Was kostet das im Monat?
+A Herr Falk: Normalerweise neunundzwanzig Euro. Studierende zahlen nur zweiundzwanzig Euro. Die Kurse sind im Beitrag schon enthalten.
+A Sara: Ich bin leider keine Studentin mehr. Und wie lange läuft der Vertrag?
+A Herr Falk: Ein Jahr. Danach kannst du jeden Monat kündigen.
+A Sara: Hm, ein Jahr ist lang. Ich weiß noch nicht, ob ich im Sommer hierbleibe.
+A Herr Falk: Dann ist vielleicht unsere Zehnerkarte besser für dich. Die kostet achtzig Euro, und du kannst sie sechs Monate lang benutzen.
+A Sara: Darf ich damit auch zum Rückenkurs?
+A Herr Falk: Ja, natürlich. Du musst dich nur vorher online anmelden, weil der Kurs oft voll ist.
+A Sara: Super. Kann ich das Studio zuerst einmal testen?
+A Herr Falk: Klar, das erste Training ist kostenlos. Komm doch morgen Abend vorbei. Bring bitte ein Handtuch und saubere Sportschuhe mit.
+A Sara: Perfekt, dann bis morgen!
+Q Warum möchte Sara Sport machen?|*Sie hat Rückenschmerzen.|Sie möchte abnehmen.|Sie sucht neue Freunde.||„Ich sitze den ganzen Tag am Computer und habe oft Rückenschmerzen“.
+Q Wie viel müsste Sara im Monat bezahlen?|22 Euro|*29 Euro|80 Euro||Sara không còn là sinh viên nên trả giá thường: „neunundzwanzig Euro“.
+F Für die Kurse muss man extra bezahlen.||„Die Kurse sind im Beitrag schon enthalten“.
+Q Warum ist der Vertrag nicht ideal für Sara?|Er ist zu teuer.|*Sie zieht vielleicht im Sommer weg.|Sie hat keine Zeit.||„Ich weiß noch nicht, ob ich im Sommer hierbleibe“.
+R Sara kann das erste Mal kostenlos trainieren.||„das erste Training ist kostenlos“.
+C Ich möchte mich über das Studio [informieren].
+C Danach kannst du jeden Monat [kündigen].
+C Ich weiß noch nicht, [ob] ich im Sommer hierbleibe.
+C Du musst dich nur vorher online [anmelden], weil der Kurs oft voll ist.
+C Bring bitte ein [Handtuch] und saubere Sportschuhe mit.
+
+# c10|Welcher Müll kommt wohin?|Môi trường
+I An mới chuyển đến Đức. Hàng xóm là cô Weber giải thích cách phân loại rác.
+V An=7
+W der Müll||rác
+W die Tonne|die Tonnen|thùng rác lớn
+W leer||rỗng, trống
+W die Verpackung|die Verpackungen|bao bì
+W das Pfand||tiền đặt cọc vỏ chai
+W der Behälter|die Behälter|thùng chứa
+A Frau Weber: Hallo An! Haben Sie sich schon gut eingelebt?
+A An: Hallo Frau Weber. Ja, danke. Aber mit dem Müll habe ich ein Problem. Vor dem Haus stehen vier Tonnen, und ich weiß nicht, was wohin kommt.
+A Frau Weber: Das ist am Anfang wirklich schwierig. Also: In die blaue Tonne kommt Papier, zum Beispiel Zeitungen und Kartons.
+A An: Und die gelbe?
+A Frau Weber: Da kommen Verpackungen aus Plastik und Metall hinein, zum Beispiel Joghurtbecher oder Dosen. Sie müssen sie nicht waschen, nur leer müssen sie sein.
+A An: Und das Essen, das übrig bleibt?
+A Frau Weber: Das gehört in die braune Tonne, aber bitte ohne Plastiktüte. Alles andere werfen Sie in die schwarze.
+A An: Ich habe auch viele leere Glasflaschen. Dafür sehe ich keine Tonne.
+A Frau Weber: Für Glas gibt es Behälter an der Straßenecke, gleich neben dem Supermarkt. Aber passen Sie auf: Werfen Sie dort sonntags nichts ein, weil das zu laut ist.
+A An: Gut zu wissen. Und Wasserflaschen aus Plastik?
+A Frau Weber: Die bringen Sie zurück in den Supermarkt. Für die meisten bekommen Sie fünfundzwanzig Cent Pfand zurück.
+A An: Oh! Dann habe ich ja in den letzten Wochen Geld weggeworfen.
+A Frau Weber: Das ist mir am Anfang auch passiert. Ich gebe Ihnen nachher einen Plan mit Bildern.
+A An: Das ist sehr nett, vielen Dank!
+Q Was kommt in die blaue Tonne?|Plastik|*Papier|Essen||„In die blaue Tonne kommt Papier“.
+F Joghurtbecher muss man vor dem Wegwerfen waschen.||„Sie müssen sie nicht waschen, nur leer müssen sie sein“.
+Q Wohin bringt man Glasflaschen ohne Pfand?|In die schwarze Tonne|Zur Nachbarin|*Zu den Behältern neben dem Supermarkt||„Für Glas gibt es Behälter an der Straßenecke, gleich neben dem Supermarkt“.
+Q Warum soll man sonntags kein Glas einwerfen?|*Es macht zu viel Lärm.|Der Supermarkt ist geschlossen.|Die Behälter sind voll.||„weil das zu laut ist“.
+R An hat Pfandflaschen in den Müll geworfen.||„Dann habe ich ja in den letzten Wochen Geld weggeworfen“: anh đã vứt chai có tiền cọc.
+C Vor dem Haus [stehen] vier Tonnen, und ich weiß nicht, was wohin kommt.
+C Das ist am Anfang wirklich [schwierig].
+C Das gehört in die [braune] Tonne, aber bitte ohne Plastiktüte.
+C Werfen Sie dort sonntags nichts ein, weil das zu [laut] ist.
+C Das ist mir am Anfang auch [passiert].
+
+# c11|Mit dem Fahrrad zur Arbeit|Môi trường, công việc
+I Hai đồng nghiệp nói chuyện về việc đi làm bằng xe đạp.
+W das Benzin||xăng
+W der Stau|die Staus|tắc đường
+W die Strecke|die Strecken|quãng đường
+W sich umziehen|sie zieht sich um|thay quần áo
+W das Elektrofahrrad|die Elektrofahrräder|xe đạp điện
+W der Zuschuss|die Zuschüsse|tiền hỗ trợ
+A Herr Maier: Guten Morgen, Frau Sander. Sie haben ja einen Helm in der Hand! Sind Sie mit dem Fahrrad gekommen?
+A Frau Sander: Ja, schon seit einem Monat. Früher bin ich mit dem Auto gefahren, aber ich stand jeden Morgen im Stau.
+A Herr Maier: Und wie lange brauchen Sie jetzt?
+A Frau Sander: Fünfunddreißig Minuten. Mit dem Auto war ich auch nicht schneller. Und ich spare viel Geld für Benzin.
+A Herr Maier: Das würde ich auch gern machen. Aber bei mir sind es achtzehn Kilometer, und die Strecke geht nur bergauf.
+A Frau Sander: Haben Sie schon einmal an ein Elektrofahrrad gedacht? Damit ist das kein Problem.
+A Herr Maier: Die sind mir ehrlich gesagt zu teuer.
+A Frau Sander: Wissen Sie nicht, dass unsere Firma einen Zuschuss gibt? Man bekommt dreihundert Euro, wenn man mindestens zweimal pro Woche mit dem Rad kommt.
+A Herr Maier: Wirklich? Das höre ich zum ersten Mal. Und was machen Sie, wenn es regnet?
+A Frau Sander: Dann nehme ich den Bus. Ich möchte ja nicht krank werden.
+A Herr Maier: Das ist vernünftig. Aber kommt man nicht verschwitzt im Büro an?
+A Frau Sander: Im Keller gibt es eine Dusche, und dort kann man sich auch umziehen.
+A Herr Maier: Dann frage ich gleich heute im Personalbüro nach dem Zuschuss.
+Q Warum fährt Frau Sander nicht mehr mit dem Auto?|Das Auto ist kaputt.|*Es gab morgens immer Stau.|Es gibt keine Parkplätze.||„ich stand jeden Morgen im Stau“.
+F Mit dem Fahrrad braucht Frau Sander viel länger als mit dem Auto.||„Mit dem Auto war ich auch nicht schneller“: thời gian như nhau.
+Q Was findet Herr Maier an Elektrofahrrädern schlecht?|*Den Preis|Das Gewicht|Das Tempo||„Die sind mir ehrlich gesagt zu teuer“.
+R Die Firma hilft Mitarbeitern, die mit dem Rad kommen, mit Geld.||„dass unsere Firma einen Zuschuss gibt“, 300 euro nếu đi xe đạp ít nhất hai lần mỗi tuần.
+Q Was macht Frau Sander bei Regen?|Sie bleibt zu Hause.|Sie fährt mit dem Auto.|*Sie fährt mit dem Bus.||„Dann nehme ich den Bus“.
+C Früher bin ich mit dem Auto gefahren, aber ich stand jeden Morgen im [Stau].
+C Und ich [spare] viel Geld für Benzin.
+C Haben Sie schon einmal [an] ein Elektrofahrrad gedacht?
+C Man bekommt dreihundert Euro, [wenn] man mindestens zweimal pro Woche mit dem Rad kommt.
+C Dort kann man sich auch [umziehen].
+
+# c12|Die Kleidertauschparty|Môi trường
+I Phóng viên đài phát thanh phỏng vấn Hanna về buổi đổi quần áo cũ.
+V Reporter=8 Hanna=4
+W tauschen|man tauscht|đổi, trao đổi
+W die Kleidung||quần áo
+W der Schrank|die Schränke|tủ
+W wegwerfen|man wirft weg|vứt đi
+W spenden|sie spendet|quyên tặng
+W aufräumen|sie räumt auf|dọn dẹp
+A Reporter: Ich stehe hier in einem Jugendzentrum. Überall hängen Hosen, Kleider und Jacken, aber niemand bezahlt etwas. Hanna, du hast diese Party organisiert. Wie funktioniert das?
+A Hanna: Ganz einfach. Jeder bringt bis zu zehn Kleidungsstücke mit, die er nicht mehr trägt. Dafür darf man genauso viele andere Sachen mitnehmen.
+A Reporter: Wie bist du auf die Idee gekommen?
+A Hanna: Ich habe meinen Schrank aufgeräumt und gemerkt, dass ich die Hälfte nie anziehe. Zum Wegwerfen waren die Sachen aber viel zu schade.
+A Reporter: Du hättest sie doch im Internet verkaufen können.
+A Hanna: Das habe ich früher gemacht. Aber man muss Fotos machen, Pakete packen und zur Post gehen. Das hat mich genervt. Hier treffe ich nette Leute, und es macht viel mehr Spaß.
+A Reporter: Welche Regeln gibt es?
+A Hanna: Die Kleidung muss sauber sein und darf nicht kaputt sein. Unterwäsche und Socken nehmen wir nicht an.
+A Reporter: Und was passiert mit den Sachen, die am Ende übrig bleiben?
+A Hanna: Die spenden wir einem Kaufhaus für Menschen mit wenig Geld. So wird nichts weggeworfen.
+A Reporter: Wann findet die nächste Party statt?
+A Hanna: Am letzten Samstag im April. Wir suchen übrigens noch Helfer, die mit uns aufbauen. Wer Lust hat, kann mir einfach schreiben.
+Q Wie viele Kleidungsstücke darf man mitnehmen?|Immer zehn|*So viele, wie man mitgebracht hat|So viele, wie man möchte||„genauso viele andere Sachen“: mang đến bao nhiêu thì lấy về bấy nhiêu.
+Q Warum verkauft Hanna ihre Kleidung nicht mehr im Internet?|Sie bekommt zu wenig Geld.|Niemand hat etwas gekauft.|*Es war ihr zu viel Arbeit.||Phải chụp ảnh, đóng gói, ra bưu điện: „Das hat mich genervt“.
+F Man darf auch kaputte Kleidung mitbringen.||„darf nicht kaputt sein“.
+R Am Ende bekommen Menschen mit wenig Geld die restlichen Sachen.||„Die spenden wir einem Kaufhaus für Menschen mit wenig Geld“.
+Q Wen sucht Hanna noch?|*Leute, die beim Aufbauen helfen|Leute, die Fotos machen|Leute, die Kleidung verkaufen||„Wir suchen übrigens noch Helfer, die mit uns aufbauen“.
+C Überall hängen Hosen, Kleider und Jacken, aber [niemand] bezahlt etwas.
+C Ich habe meinen Schrank [aufgeräumt] und gemerkt, dass ich die Hälfte nie anziehe.
+C Hier treffe ich nette Leute, und es macht viel mehr [Spaß].
+C Die Kleidung muss [sauber] sein und darf nicht kaputt sein.
+C Wann [findet] die nächste Party statt?
+
+# c13|Der Zug hat Verspätung|Du lịch
+I Một hành khách hỏi nhân viên nhà ga vì tàu bị trễ.
+W die Verspätung|die Verspätungen|sự trễ giờ
+W der Anschluss|die Anschlüsse|chuyến nối tiếp
+W umsteigen|er steigt um|đổi tàu
+W das Gleis|die Gleise|đường ray, sân ga
+W die Reservierung|die Reservierungen|việc đặt chỗ
+W gültig||có hiệu lực
+A Herr Braun: Entschuldigung, können Sie mir helfen? Auf der Anzeige steht, dass mein Zug nach Hamburg fünfzig Minuten Verspätung hat.
+A Frau Jansen: Ja, das stimmt leider. Es gibt eine Störung an der Strecke. Wohin müssen Sie denn genau?
+A Herr Braun: Nach Kiel. Ich muss in Hamburg umsteigen, und mein Anschluss fährt um achtzehn Uhr zehn.
+A Frau Jansen: Den schaffen Sie dann nicht mehr. Aber warten Sie, ich schaue im Computer nach. Es gibt eine andere Verbindung über Hannover.
+A Herr Braun: Wann fährt der Zug denn?
+A Frau Jansen: In zwölf Minuten von Gleis sieben. In Hannover haben Sie zwanzig Minuten Zeit zum Umsteigen, und Sie sind um neunzehn Uhr fünfundvierzig in Kiel.
+A Herr Braun: Das ist nur eine halbe Stunde später als geplant. Brauche ich eine neue Fahrkarte?
+A Frau Jansen: Nein, bei so einer großen Verspätung ist Ihre Fahrkarte auch in anderen Zügen gültig. Nur Ihre Reservierung gilt nicht mehr.
+A Herr Braun: Dann muss ich vielleicht stehen?
+A Frau Jansen: Ich glaube nicht. Der Zug ist heute nicht sehr voll. Im hinteren Teil finden Sie bestimmt einen Platz.
+A Herr Braun: Vielen Dank! Dann muss ich nur noch meine Tochter anrufen. Sie holt mich am Bahnhof ab.
+A Frau Jansen: Gute Reise!
+Q Was ist das Ziel von Herrn Braun?|Hamburg|Hannover|*Kiel||„Nach Kiel“. Hamburg chỉ là nơi đổi tàu.
+Q Warum hat der Zug Verspätung?|*Es gibt eine Störung an der Strecke.|Das Wetter ist schlecht.|Es fehlt Personal.||„Es gibt eine Störung an der Strecke“.
+F Herr Braun muss eine neue Fahrkarte kaufen.||„ist Ihre Fahrkarte auch in anderen Zügen gültig“.
+R Herr Braun hat im neuen Zug keinen reservierten Platz.||„Nur Ihre Reservierung gilt nicht mehr“.
+Q Wer wartet auf Herrn Braun am Bahnhof?|Seine Frau|*Seine Tochter|Eine Kollegin||„Sie holt mich am Bahnhof ab“, nói về con gái.
+C … dass mein Zug nach Hamburg fünfzig Minuten [Verspätung] hat.
+C Ich muss in Hamburg [umsteigen], und mein Anschluss fährt um achtzehn Uhr zehn.
+C Es gibt eine andere [Verbindung] über Hannover.
+C Das ist nur eine halbe Stunde [später] als geplant.
+C Im hinteren Teil finden Sie [bestimmt] einen Platz.
+
+# c14|Eine Beschwerde im Hotel|Du lịch
+I Cô Albrecht không hài lòng với phòng khách sạn và xuống quầy lễ tân.
+W sich beschweren|sie beschwert sich|phàn nàn
+W die Klimaanlage|die Klimaanlagen|điều hòa
+W der Blick|die Blicke|tầm nhìn
+W die Baustelle|die Baustellen|công trường xây dựng
+W der Aufpreis|die Aufpreise|tiền phụ thêm
+W das Frühstück|die Frühstücke|bữa sáng
+A Herr Seidel: Guten Abend. Ist mit Ihrem Zimmer alles in Ordnung?
+A Frau Albrecht: Leider nicht. Ich möchte mich beschweren. Ich habe ein ruhiges Zimmer mit Blick auf das Meer gebucht. Aber vor meinem Fenster ist eine Baustelle!
+A Herr Seidel: Oh, das tut mir sehr leid. Welche Zimmernummer haben Sie?
+A Frau Albrecht: Zweihundertvierzehn. Außerdem funktioniert die Klimaanlage nicht. Es ist furchtbar heiß.
+A Herr Seidel: Einen Moment, bitte. Ich schaue nach, ob noch ein anderes Zimmer frei ist. Hm, Zimmer mit Meerblick sind heute leider alle belegt.
+A Frau Albrecht: Das kann doch nicht sein! Ich habe das Zimmer schon vor drei Monaten bezahlt.
+A Herr Seidel: Ich verstehe Ihren Ärger. Ich kann Ihnen Folgendes anbieten: Heute Nacht schlafen Sie in einem ruhigen Zimmer zum Garten. Und morgen ab zwölf Uhr bekommen Sie eine größere Wohnung mit Balkon und Meerblick, ohne Aufpreis.
+A Frau Albrecht: Funktioniert in dem Gartenzimmer wenigstens die Klimaanlage?
+A Herr Seidel: Ja, die haben wir gestern erst kontrolliert. Und das Frühstück ist für Sie während des ganzen Aufenthalts kostenlos.
+A Frau Albrecht: Gut, damit bin ich einverstanden. Muss ich meine Koffer selbst tragen?
+A Herr Seidel: Nein, mein Kollege bringt Ihr Gepäck sofort in das neue Zimmer.
+Q Was stört Frau Albrecht?|Das Zimmer ist schmutzig.|*Vor dem Fenster wird gebaut.|Das Bett ist zu klein.||„vor meinem Fenster ist eine Baustelle“.
+R In ihrem Zimmer ist es zu warm.||Điều hòa hỏng: „Es ist furchtbar heiß“.
+Q Wo schläft Frau Albrecht in der ersten Nacht?|*In einem Zimmer zum Garten|In einem anderen Hotel|In einem Zimmer mit Meerblick||„Heute Nacht schlafen Sie in einem ruhigen Zimmer zum Garten“.
+F Für die größere Wohnung muss sie mehr bezahlen.||„ohne Aufpreis“: không phải trả thêm.
+Q Was bekommt Frau Albrecht außerdem?|Einen Ausflug|Ein Abendessen|*Kostenloses Frühstück||„das Frühstück ist für Sie während des ganzen Aufenthalts kostenlos“.
+C Ich möchte mich [beschweren].
+C Ich schaue nach, [ob] noch ein anderes Zimmer frei ist.
+C Zimmer mit Meerblick sind heute leider alle [belegt].
+C Ich kann Ihnen Folgendes [anbieten].
+C Gut, damit bin ich [einverstanden].
+
+# c15|Berge oder Meer?|Du lịch
+I Vợ chồng Paul và Eva bàn kế hoạch đi nghỉ hè.
+V Paul=6 Eva=2
+W der Urlaub|die Urlaube|kỳ nghỉ
+W wandern|er wandert|đi bộ đường dài
+W die Ferienwohnung|die Ferienwohnungen|căn hộ nghỉ dưỡng
+W der Strand|die Strände|bãi biển
+W sich langweilen|er langweilt sich|thấy chán
+W verbinden|man verbindet|kết hợp
+A Eva: Paul, wir müssen endlich unseren Sommerurlaub planen. Sonst sind alle günstigen Wohnungen weg.
+A Paul: Stimmt. Ich würde gern wieder in die Berge fahren. Letztes Jahr war das Wandern so schön!
+A Eva: Für dich vielleicht. Mir haben jeden Abend die Füße wehgetan. Ich möchte dieses Mal ans Meer und einfach nur am Strand liegen.
+A Paul: Zwei Wochen am Strand? Da langweile ich mich nach drei Tagen.
+A Eva: Und wenn wir beides verbinden? Meine Kollegin war auf einer Insel, auf der es Strände und kleine Berge gibt.
+A Paul: Das klingt interessant. Aber müssen wir da nicht fliegen? Das finde ich nicht gut für die Umwelt.
+A Eva: Nein, man fährt mit dem Zug und dann noch zwei Stunden mit dem Schiff.
+A Paul: Okay, das gefällt mir. Wie viel kostet eine Ferienwohnung dort?
+A Eva: Im August ungefähr neunhundert Euro pro Woche. Im September ist es fast ein Drittel billiger.
+A Paul: Dann lass uns im September fahren. Da ist es auch nicht mehr so voll.
+A Eva: Einverstanden. Ich frage morgen meine Chefin, ob ich in der zweiten Septemberwoche Urlaub bekomme.
+A Paul: Und ich suche heute Abend schon mal eine Wohnung.
+Q Was hat Eva im letzten Urlaub nicht gefallen?|Das Wetter|*Das viele Wandern|Das Essen||„Mir haben jeden Abend die Füße wehgetan“.
+Q Was denkt Paul über einen Strandurlaub?|Er ist zu teuer.|Er ist zu weit.|*Er wird schnell langweilig.||„Da langweile ich mich nach drei Tagen“.
+F Paul und Eva fliegen auf die Insel.||„man fährt mit dem Zug und dann noch zwei Stunden mit dem Schiff“.
+Q Warum möchten sie im September fahren?|*Es ist billiger und es gibt weniger Leute.|Das Wetter ist besser.|Die Kinder haben Ferien.||„fast ein Drittel billiger“ và „nicht mehr so voll“.
+R Eva weiß noch nicht sicher, ob sie im September Urlaub bekommt.||Mai cô mới hỏi sếp: „Ich frage morgen meine Chefin“.
+C Ich [würde] gern wieder in die Berge fahren.
+C Mir haben jeden Abend die Füße [wehgetan].
+C Und wenn wir beides [verbinden]?
+C Dann [lass] uns im September fahren.
+C Ich frage morgen meine Chefin, ob ich in der zweiten Septemberwoche [Urlaub] bekomme.
+
+# c16|Der Koffer ist weg|Du lịch
+I Anh Santos đến quầy hành lý thất lạc ở sân bay.
+W der Koffer|die Koffer|va-li
+W das Gepäck||hành lý
+W der Schalter|die Schalter|quầy
+W das Band|die Bänder|dải băng
+W liefern|man liefert|giao đến
+W die Quittung|die Quittungen|hóa đơn, biên lai
+A Frau Reuter: Guten Abend. Wie kann ich Ihnen helfen?
+A Herr Santos: Guten Abend. Ich bin gerade aus Lissabon gekommen und habe eine Dreiviertelstunde auf meinen Koffer gewartet. Aber er ist nicht da.
+A Frau Reuter: Das tut mir leid. Haben Sie noch Ihren Gepäckschein?
+A Herr Santos: Ja, hier bitte.
+A Frau Reuter: Danke. Wie sieht der Koffer denn aus?
+A Herr Santos: Er ist mittelgroß und dunkelgrün. Am Griff habe ich ein rotes Band festgemacht, damit ich ihn schnell erkenne.
+A Frau Reuter: Einen Moment. Ah, ich sehe es im System. Ihr Koffer ist noch in Lissabon. Er kommt morgen früh mit der ersten Maschine.
+A Herr Santos: Ein Glück! Muss ich dann noch einmal zum Flughafen kommen?
+A Frau Reuter: Nein, wir liefern ihn morgen zu Ihnen, zwischen zwölf und sechzehn Uhr. Schreiben Sie hier bitte Ihre Adresse und Telefonnummer auf.
+A Herr Santos: Ich wohne im Hotel am Park. Aber morgen um neun habe ich ein wichtiges Gespräch, und mein Anzug ist im Koffer!
+A Frau Reuter: Das ist natürlich ärgerlich. Sie dürfen sich das Nötigste kaufen. Heben Sie die Quittungen auf, dann bekommen Sie das Geld zurück.
+A Herr Santos: Auch für einen Anzug?
+A Frau Reuter: Das muss die Fluggesellschaft entscheiden. Rufen Sie dort am besten gleich an. Die Nummer steht auf diesem Blatt.
+Q Wo ist der Koffer jetzt?|Im Hotel|*In Lissabon|Im Flugzeug||„Ihr Koffer ist noch in Lissabon“.
+Q Woran erkennt Herr Santos seinen Koffer?|An einem Aufkleber|An der Größe|*An einem roten Band||„ein rotes Band festgemacht, damit ich ihn schnell erkenne“.
+F Herr Santos muss den Koffer am Flughafen abholen.||„wir liefern ihn morgen zu Ihnen“.
+Q Warum braucht Herr Santos seinen Koffer so dringend?|*Er hat am Morgen einen wichtigen Termin.|Seine Medikamente sind im Koffer.|Er fliegt morgen weiter.||„morgen um neun habe ich ein wichtiges Gespräch, und mein Anzug ist im Koffer“.
+F Die Fluggesellschaft bezahlt sicher einen neuen Anzug.||Chưa chắc: „Das muss die Fluggesellschaft entscheiden“.
+C … und habe eine Dreiviertelstunde [auf] meinen Koffer gewartet.
+C Am Griff habe ich ein rotes Band festgemacht, [damit] ich ihn schnell erkenne.
+C Er kommt morgen früh mit der ersten [Maschine].
+C Schreiben Sie hier bitte Ihre [Adresse] und Telefonnummer auf.
+C Heben Sie die [Quittungen] auf, dann bekommen Sie das Geld zurück.
+
+# c17|Anmeldung zum Deutschkurs|Học tập
+I Cô Rossi đăng ký khóa học tiếng Đức ở một trường ngoại ngữ.
+W der Kurs|die Kurse|khóa học
+W der Einstufungstest|die Einstufungstests|bài kiểm tra xếp lớp
+W die Gebühr|die Gebühren|lệ phí
+W die Rate|die Raten|khoản trả góp
+W das Lehrbuch|die Lehrbücher|giáo trình
+W der Teilnehmer|die Teilnehmer|người tham gia
+A Herr Kern: Sprachschule am Markt, guten Tag. Mein Name ist Kern.
+A Frau Rossi: Guten Tag. Ich möchte mich für einen Deutschkurs anmelden. In Italien habe ich schon Deutsch gelernt, bis A zwei.
+A Herr Kern: Schön. Wie lange ist das her?
+A Frau Rossi: Etwa drei Jahre. Ich habe leider viel vergessen.
+A Herr Kern: Dann machen Sie am besten zuerst einen Einstufungstest. Der dauert dreißig Minuten und kostet nichts. Danach wissen wir, welcher Kurs für Sie passt.
+A Frau Rossi: Gut. Wann finden die Kurse statt? Ich arbeite nämlich bis siebzehn Uhr.
+A Herr Kern: Wir haben Abendkurse, montags und mittwochs von achtzehn bis zwanzig Uhr dreißig. Der nächste beginnt am zweiten Mai.
+A Frau Rossi: Das passt mir gut. Wie viele Leute sind in einer Gruppe?
+A Herr Kern: Höchstens zwölf Teilnehmer. Der Kurs dauert drei Monate und kostet vierhundertzwanzig Euro. Das Lehrbuch müssen Sie selbst kaufen.
+A Frau Rossi: Das ist viel Geld auf einmal. Kann ich auch in Raten zahlen?
+A Herr Kern: Ja, in drei Raten, jeweils am Anfang des Monats.
+A Frau Rossi: Super. Wann kann ich den Test machen?
+A Herr Kern: Diesen Donnerstag oder Freitag, immer um sechzehn Uhr. Oder Sie machen ihn online von zu Hause.
+A Frau Rossi: Dann mache ich ihn lieber online. Um sechzehn Uhr bin ich ja noch bei der Arbeit.
+R Frau Rossi hat vor drei Jahren zum letzten Mal Deutsch gelernt.||„Etwa drei Jahre“, trả lời câu hỏi việc học đã cách đây bao lâu.
+Q Was soll Frau Rossi zuerst machen?|Ein Buch kaufen|*Einen Test machen|Die Gebühr bezahlen||„zuerst einen Einstufungstest“.
+Q Wann ist der Kurs?|*Am Abend, zweimal pro Woche|Jeden Vormittag|Am Wochenende||„montags und mittwochs von achtzehn bis zwanzig Uhr dreißig“.
+F Das Lehrbuch ist im Preis enthalten.||„Das Lehrbuch müssen Sie selbst kaufen“.
+Q Warum macht Frau Rossi den Test online?|Das ist billiger.|Sie wohnt weit weg.|*Sie arbeitet zu der Zeit noch.||„Um sechzehn Uhr bin ich ja noch bei der Arbeit“.
+C Ich möchte mich [für] einen Deutschkurs anmelden.
+C Ich habe leider viel [vergessen].
+C Danach wissen wir, [welcher] Kurs für Sie passt.
+C Höchstens zwölf [Teilnehmer].
+C Kann ich auch in [Raten] zahlen?
+
+# c18|Zusammen für die Prüfung lernen|Học tập
+I Linh và Max cùng học một lớp và chuẩn bị thi.
+V Linh=3 Max=5
+W die Prüfung|die Prüfungen|kỳ thi
+W durchfallen|er fällt durch|thi trượt
+W die Lerngruppe|die Lerngruppen|nhóm học
+W wiederholen|sie wiederholt|ôn lại
+W die Zusammenfassung|die Zusammenfassungen|bản tóm tắt
+W sich konzentrieren|er konzentriert sich|tập trung
+A Max: Hey Linh, wie läuft es mit dem Lernen? In drei Wochen ist schon die Prüfung.
+A Linh: Hallo Max. Ehrlich gesagt nicht so gut. Ich lerne jeden Tag bis Mitternacht, aber am nächsten Morgen habe ich die Hälfte wieder vergessen.
+A Max: Das ging mir im letzten Jahr auch so. Ich bin sogar durchgefallen.
+A Linh: Wirklich? Das wusste ich nicht. Und was machst du jetzt anders?
+A Max: Ich lerne nie länger als eine Dreiviertelstunde am Stück. Dann mache ich zehn Minuten Pause und gehe kurz raus. So kann ich mich viel besser konzentrieren.
+A Linh: Hm, das könnte ich auch versuchen. Zu Hause lenkt mich außerdem mein Handy ab.
+A Max: Dann komm doch in unsere Lerngruppe. Wir treffen uns montags und donnerstags in der Bibliothek. Die Handys bleiben in der Tasche.
+A Linh: Wie viele seid ihr denn?
+A Max: Bis jetzt drei. Jeder bereitet ein Thema vor und erklärt es den anderen. Wenn man etwas erklären muss, versteht man es selbst viel besser.
+A Linh: Das gefällt mir. Ich habe schon eine Zusammenfassung zum Thema Statistik geschrieben.
+A Max: Perfekt! Genau das versteht bei uns niemand. Kommst du am Donnerstag um vier?
+A Linh: Um vier habe ich noch Sport. Aber um fünf könnte ich da sein.
+A Max: Kein Problem, dann fangen wir mit einem anderen Thema an, und du kommst später dazu.
+Q Welches Problem hat Linh?|Sie hat keine Zeit zum Lernen.|*Sie vergisst schnell, was sie gelernt hat.|Sie versteht den Lehrer nicht.||„am nächsten Morgen habe ich die Hälfte wieder vergessen“.
+R Max hat die Prüfung im letzten Jahr nicht bestanden.||„Ich bin sogar durchgefallen“.
+Q Wie lernt Max jetzt?|*Mit regelmäßigen Pausen|Nur in der Nacht|Immer allein||Học không quá 45 phút một lần, rồi „zehn Minuten Pause“.
+Q Was macht man in der Lerngruppe?|Man lernt mit dem Handy.|Man schreibt gemeinsam Tests.|*Man erklärt den anderen ein Thema.||„Jeder bereitet ein Thema vor und erklärt es den anderen“.
+F Linh kommt am Donnerstag um vier Uhr.||Lúc 4 giờ cô có giờ thể thao, „um fünf könnte ich da sein“.
+C Wie [läuft] es mit dem Lernen?
+C So kann ich mich viel besser [konzentrieren].
+C Zu Hause lenkt mich außerdem mein Handy [ab].
+C Wenn man etwas erklären muss, [versteht] man es selbst viel besser.
+C Kein Problem, dann [fangen] wir mit einem anderen Thema an.
+
+# c19|Ausbildung oder Studium?|Học tập, công việc
+I Tom nói chuyện với cô tư vấn hướng nghiệp ở trường.
+V Tom=8
+W die Ausbildung|die Ausbildungen|đào tạo nghề
+W das Abitur||bằng tốt nghiệp trung học (để vào đại học)
+W das Praktikum|die Praktika|kỳ thực tập
+W der Betrieb|die Betriebe|doanh nghiệp, xưởng
+W herausfinden|er findet heraus|tìm hiểu ra
+W die Berufsschule|die Berufsschulen|trường dạy nghề
+A Frau Hoffmann: Hallo Tom, setz dich. Du machst im Mai dein Abitur, richtig? Weißt du schon, was du danach machen möchtest?
+A Tom: Nein, und das ist mein Problem. Meine Eltern möchten, dass ich studiere. Aber ich habe keine Lust, noch einmal jahrelang nur zu lernen.
+A Frau Hoffmann: Was machst du denn gern in deiner Freizeit?
+A Tom: Ich baue Möbel. Letzten Winter habe ich einen Tisch für meine Schwester gemacht. Das war toll, weil man am Ende sieht, was man geschafft hat.
+A Frau Hoffmann: Dann wäre vielleicht eine Ausbildung als Tischler etwas für dich. Man arbeitet im Betrieb, besucht außerdem die Berufsschule und verdient von Anfang an Geld.
+A Tom: Das klingt gut. Aber kann ich später trotzdem noch studieren?
+A Frau Hoffmann: Natürlich. Mit dem Abitur kannst du das jederzeit. Viele machen zuerst eine Ausbildung und studieren danach zum Beispiel Architektur.
+A Tom: Das muss ich meinen Eltern erzählen! Und wie finde ich heraus, ob mir der Beruf wirklich gefällt?
+A Frau Hoffmann: Mach doch in den Osterferien ein Praktikum. Ich kenne eine kleine Tischlerei hier in der Nähe. Die Chefin nimmt gern Schüler.
+A Tom: Super! Soll ich dort eine Bewerbung hinschicken?
+A Frau Hoffmann: Nein, geh lieber persönlich vorbei. Das macht einen besseren Eindruck.
+Q Was wünschen sich Toms Eltern?|*Er soll studieren.|Er soll Möbel bauen.|Er soll sofort Geld verdienen.||„Meine Eltern möchten, dass ich studiere“.
+Q Was gefällt Tom am Möbelbauen?|Man verdient viel.|*Man sieht am Ende ein Ergebnis.|Man arbeitet allein.||„weil man am Ende sieht, was man geschafft hat“.
+F In der Ausbildung bekommt man am Anfang kein Geld.||„verdient von Anfang an Geld“.
+R Nach der Ausbildung könnte Tom noch studieren.||„Mit dem Abitur kannst du das jederzeit“.
+Q Wie soll Tom nach dem Praktikum fragen?|Per E-Mail|Am Telefon|*Direkt in der Tischlerei||„geh lieber persönlich vorbei“.
+C Meine Eltern möchten, dass ich [studiere].
+C Man arbeitet im Betrieb, besucht außerdem die [Berufsschule] und verdient von Anfang an Geld.
+C Aber kann ich später [trotzdem] noch studieren?
+C Mach doch in den Osterferien ein [Praktikum].
+C Das macht einen besseren [Eindruck].
+
+# c20|Der erste Tag im Büro|Công việc
+I Cô Haas đón nhân viên mới là anh Yilmaz trong ngày làm việc đầu tiên.
+W die Technik||bộ phận kỹ thuật
+W das Passwort|die Passwörter|mật khẩu
+W die Kantine|die Kantinen|nhà ăn của công ty
+W die Überstunde|die Überstunden|giờ làm thêm
+W die Besprechung|die Besprechungen|cuộc họp
+W duzen|man duzt|xưng hô thân mật (du)
+A Frau Haas: Guten Morgen, Sie müssen Herr Yilmaz sein. Herzlich willkommen! Ich bin Julia Haas und zeige Ihnen heute alles.
+A Herr Yilmaz: Guten Morgen, Frau Haas. Vielen Dank.
+A Frau Haas: Hier im Büro duzen wir uns übrigens alle. Ist das für Sie in Ordnung?
+A Herr Yilmaz: Ja, gern. Ich heiße Kerem.
+A Frau Haas: Prima, ich bin Julia. Also, Kerem, das hier ist dein Schreibtisch. Der Computer ist schon fertig, aber dein Passwort bekommst du erst am Nachmittag von der Technik.
+A Herr Yilmaz: Okay. Wann beginnt hier normalerweise die Arbeit?
+A Frau Haas: Du kannst zwischen sieben und neun Uhr anfangen. Wichtig ist nur, dass du von zehn bis fünfzehn Uhr da bist. Dann finden nämlich die Besprechungen statt.
+A Herr Yilmaz: Das ist praktisch, denn ich muss meinen Sohn morgens in den Kindergarten bringen.
+A Frau Haas: Das machen hier viele so. Mittags gehen wir meistens zusammen in die Kantine. Das Essen ist gut und kostet nur fünf Euro. Heute lade ich dich ein.
+A Herr Yilmaz: Oh, das ist nett! Muss man hier oft Überstunden machen?
+A Frau Haas: Selten. Nur im Dezember haben wir sehr viel zu tun. Dafür kannst du im Januar mehr freinehmen.
+A Herr Yilmaz: Klingt fair. Und wen frage ich, wenn ich Hilfe brauche?
+A Frau Haas: In den ersten Wochen immer mich. Ich sitze direkt nebenan.
+R Die Kollegen sagen „du“ zueinander.||„Hier im Büro duzen wir uns übrigens alle“.
+Q Wann kann Kerem am Computer arbeiten?|Sofort|*Am Nachmittag|Am nächsten Tag||Mật khẩu có vào buổi chiều: „erst am Nachmittag“.
+Q Wann müssen alle im Büro sein?|Ab sieben Uhr|Bis siebzehn Uhr|*Von zehn bis fünfzehn Uhr||„dass du von zehn bis fünfzehn Uhr da bist“.
+F In der Firma macht man das ganze Jahr viele Überstunden.||„Selten. Nur im Dezember haben wir sehr viel zu tun“.
+Q Wen soll Kerem am Anfang fragen?|*Julia|Den Chef|Die Technik||„In den ersten Wochen immer mich“, người nói là Julia Haas.
+C Der Computer ist schon fertig, aber dein [Passwort] bekommst du erst am Nachmittag von der Technik.
+C Du kannst zwischen sieben und neun Uhr [anfangen].
+C Ich muss meinen Sohn morgens in den Kindergarten [bringen].
+C Muss man hier oft [Überstunden] machen?
+C Nur im [Dezember] haben wir sehr viel zu tun.

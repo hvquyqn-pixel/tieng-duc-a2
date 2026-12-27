@@ -131,3 +131,6 @@ dialog{border:0;border-radius:12px;padding:22px;max-width:420px;background:var(-
 .pick button span{font-size:15px;color:var(--mut)}
 .pick button[aria-pressed=true]{border-color:var(--blue);background:var(--soft)}
 .cloze{display:block;line-height:2.4}.cloze input{width:160px;min-height:40px;padding:6px 10px;margin:0 4px}
+.lines{display:grid;gap:2px}
+.lines button{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px;text-align:left;background:none;border:0;border-radius:8px;padding:9px 8px;min-height:44px;line-height:1.5}
+.lines button:hover{background:var(--soft)}.lines button>span:first-child{color:var(--blue);font-size:14px;line-height:1.8}

@@ -1,5 +1,5 @@
 /* Trang và dữ liệu: ưu tiên mạng, mất mạng thì dùng bản đã lưu. Âm thanh: ưu tiên bản đã lưu. */
-const APP='app-4',AUD='audio-1',SHELL=['./','app.css','fonts.css','app.js','cards.json','data/exams.json','data/extra.json','data/lessons.json','data/more.json','manifest.webmanifest','icon-192.png'];
+const APP='app-5',AUD='audio-1',SHELL=['./','app.css','fonts.css','app.js','cards.json','data/exams.json','data/extra.json','data/lessons.json','data/more.json','manifest.webmanifest','icon-192.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(APP).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==APP&&x!==AUD).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 /* Safari xin âm thanh theo từng khúc (Range), nên phải tự cắt */

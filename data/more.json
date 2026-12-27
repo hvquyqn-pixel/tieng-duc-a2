@@ -170,7 +170,23 @@
 ]
 ],
 "du": 87,
-"au": "m/c1"
+"au": "m/c1-2",
+"ts": [
+0.3,
+5.65,
+11.1,
+19.33,
+23.72,
+31.87,
+35.55,
+41.86,
+49.37,
+56.85,
+60.98,
+69.44,
+74.01,
+82.48
+]
 },
 {
 "id": "b1",
@@ -312,7 +328,6059 @@
 ]
 ],
 "du": 105,
-"au": "m/b1"
+"au": "m/b1-2",
+"ts": [
+0.3,
+33.03,
+52.54,
+69.5,
+88.31
+]
+},
+{
+"id": "c2",
+"lv": 2,
+"t": "Vorstellungsgespräch im Café",
+"vi": "Lina đến phỏng vấn để làm thêm ở một quán cà phê.",
+"topic": "Công việc",
+"speed": 0.92,
+"w": [
+[
+"die Stelle",
+"die Stellen",
+"vị trí, chỗ làm"
+],
+[
+"die Erfahrung",
+"die Erfahrungen",
+"kinh nghiệm"
+],
+[
+"kellnern",
+"sie kellnert",
+"phục vụ bàn"
+],
+[
+"der Lohn",
+"die Löhne",
+"tiền công"
+],
+[
+"das Trinkgeld",
+"die Trinkgelder",
+"tiền boa"
+],
+[
+"pünktlich",
+"",
+"đúng giờ"
+]
+],
+"a": [
+[
+"Herr Wolf",
+"Guten Tag, Frau Peters. Schön, dass Sie da sind. Sie möchten also bei uns im Café arbeiten?"
+],
+[
+"Lina",
+"Ja, genau. Ich habe Ihre Anzeige im Internet gelesen und suche eine Stelle neben dem Studium."
+],
+[
+"Herr Wolf",
+"Haben Sie schon einmal in einem Café gearbeitet?"
+],
+[
+"Lina",
+"In einem Café noch nicht. Aber letzten Sommer habe ich zwei Monate lang in einem Restaurant gekellnert."
+],
+[
+"Herr Wolf",
+"Sehr gut, dann haben Sie ja schon Erfahrung. An welchen Tagen könnten Sie denn arbeiten?"
+],
+[
+"Lina",
+"Unter der Woche habe ich leider viele Kurse. Nur am Freitag habe ich nachmittags frei. Und am Wochenende kann ich den ganzen Tag."
+],
+[
+"Herr Wolf",
+"Das passt gut, denn am Samstag und am Sonntag haben wir die meisten Gäste. Der Lohn ist vierzehn Euro pro Stunde. Das Trinkgeld dürfen Sie natürlich behalten."
+],
+[
+"Lina",
+"Das klingt gut. Muss ich eine besondere Kleidung tragen?"
+],
+[
+"Herr Wolf",
+"Eine schwarze Hose bringen Sie bitte selbst mit. Das T-Shirt bekommen Sie von uns."
+],
+[
+"Lina",
+"Kein Problem. Und wann könnte ich anfangen?"
+],
+[
+"Herr Wolf",
+"Kommen Sie doch am nächsten Samstag um neun Uhr zum Probearbeiten. Danach entscheiden wir. Mir ist nur wichtig, dass Sie pünktlich sind."
+],
+[
+"Lina",
+"Natürlich. Vielen Dank, dann bis Samstag!"
+]
+],
+"voice": {
+"Lina": 0
+},
+"i": [
+{
+"q": "Woher weiß Lina von der Stelle?",
+"o": [
+"Von einer Freundin",
+"Aus dem Internet",
+"Aus der Zeitung"
+],
+"a": 1,
+"w": "„Ich habe Ihre Anzeige im Internet gelesen“."
+},
+{
+"q": "Lina hat noch nie als Kellnerin gearbeitet.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Cô chưa làm ở quán cà phê, nhưng đã phục vụ ở nhà hàng: „in einem Restaurant gekellnert“."
+},
+{
+"q": "Wann kann Lina den ganzen Tag arbeiten?",
+"o": [
+"Am Freitag",
+"Am Wochenende",
+"Unter der Woche"
+],
+"a": 1,
+"w": "„am Wochenende kann ich den ganzen Tag“. Thứ Sáu chỉ rảnh buổi chiều."
+},
+{
+"q": "Was muss Lina selbst mitbringen?",
+"o": [
+"Eine schwarze Hose",
+"Eine Schürze",
+"Ein T-Shirt"
+],
+"a": 0,
+"w": "„Eine schwarze Hose bringen Sie bitte selbst mit“, còn áo thì quán phát."
+},
+{
+"q": "Am Samstag arbeitet Lina zuerst nur zur Probe.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„zum Probearbeiten. Danach entscheiden wir“: làm thử trước, rồi mới quyết định."
+}
+],
+"c": [
+[
+"… und suche eine ___ neben dem Studium.",
+"Stelle"
+],
+[
+"Dann haben Sie ja schon ___.",
+"Erfahrung"
+],
+[
+"Das passt gut, ___ am Samstag und am Sonntag haben wir die meisten Gäste.",
+"denn"
+],
+[
+"Das ___ dürfen Sie natürlich behalten.",
+"Trinkgeld"
+],
+[
+"Mir ist nur wichtig, ___ Sie pünktlich sind.",
+"dass"
+]
+],
+"au": "m/c2",
+"du": 88,
+"ts": [
+0.3,
+8.03,
+15.91,
+19.94,
+28.12,
+34.99,
+45.46,
+57.22,
+62.32,
+68.89,
+73.13,
+83.73
+]
+},
+{
+"id": "c3",
+"lv": 2,
+"t": "Krankmeldung am Telefon",
+"vi": "Anh Demir gọi đến công ty để báo ốm.",
+"topic": "Công việc, sức khỏe",
+"speed": 0.92,
+"w": [
+[
+"die Krankmeldung",
+"die Krankmeldungen",
+"giấy báo ốm, việc báo ốm"
+],
+[
+"das Fieber",
+"",
+"sốt"
+],
+[
+"die Besprechung",
+"die Besprechungen",
+"cuộc họp"
+],
+[
+"verschieben",
+"sie verschiebt",
+"dời lại"
+],
+[
+"der Kollege",
+"die Kollegen",
+"đồng nghiệp"
+],
+[
+"sich ausruhen",
+"er ruht sich aus",
+"nghỉ ngơi"
+]
+],
+"a": [
+[
+"Frau Schulz",
+"Firma Hartmann, Schulz am Apparat. Guten Morgen!"
+],
+[
+"Herr Demir",
+"Guten Morgen, Frau Schulz. Hier ist Emre Demir. Ich kann heute leider nicht zur Arbeit kommen. Ich bin krank."
+],
+[
+"Frau Schulz",
+"Oh, das tut mir leid. Was haben Sie denn?"
+],
+[
+"Herr Demir",
+"Ich habe seit gestern Abend Fieber und starke Halsschmerzen. Ich habe kaum geschlafen."
+],
+[
+"Frau Schulz",
+"Dann bleiben Sie auf jeden Fall im Bett. Waren Sie schon beim Arzt?"
+],
+[
+"Herr Demir",
+"Noch nicht. Ich habe um elf Uhr einen Termin. Danach weiß ich, wie lange ich zu Hause bleiben muss."
+],
+[
+"Frau Schulz",
+"Gut. Rufen Sie mich bitte nach dem Termin noch einmal an. Dann kann ich besser planen."
+],
+[
+"Herr Demir",
+"Das mache ich. Es gibt aber noch ein Problem. Heute Nachmittag habe ich eine Besprechung mit einem Kunden, mit Herrn Vogt."
+],
+[
+"Frau Schulz",
+"Kann das vielleicht ein Kollege übernehmen?"
+],
+[
+"Herr Demir",
+"Das ist schwierig, weil nur ich das Projekt kenne. Könnten Sie Herrn Vogt anrufen und den Termin auf nächste Woche verschieben?"
+],
+[
+"Frau Schulz",
+"Natürlich, das erledige ich gleich. Haben Sie seine Nummer?"
+],
+[
+"Herr Demir",
+"Ja, ich schicke sie Ihnen sofort per E-Mail."
+],
+[
+"Frau Schulz",
+"Prima. Dann ruhen Sie sich aus, und gute Besserung!"
+],
+[
+"Herr Demir",
+"Danke schön. Auf Wiederhören!"
+]
+],
+"i": [
+{
+"q": "Seit wann ist Herr Demir krank?",
+"o": [
+"Seit heute Morgen",
+"Seit einer Woche",
+"Seit gestern Abend"
+],
+"a": 2,
+"w": "„seit gestern Abend Fieber“."
+},
+{
+"q": "Herr Demir war schon beim Arzt.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Noch nicht. Ich habe um elf Uhr einen Termin“."
+},
+{
+"q": "Was soll Herr Demir nach dem Termin machen?",
+"o": [
+"Noch einmal in der Firma anrufen",
+"Eine E-Mail an den Kunden schreiben",
+"Zur Arbeit kommen"
+],
+"a": 0,
+"w": "„Rufen Sie mich bitte nach dem Termin noch einmal an“."
+},
+{
+"q": "Warum kann kein Kollege die Besprechung übernehmen?",
+"o": [
+"Alle Kollegen sind krank.",
+"Nur Herr Demir kennt das Projekt.",
+"Der Kunde möchte das nicht."
+],
+"a": 1,
+"w": "„weil nur ich das Projekt kenne“."
+},
+{
+"q": "Frau Schulz verschiebt den Termin mit Herrn Vogt.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "Cô nhận việc gọi khách để dời hẹn: „das erledige ich gleich“."
+}
+],
+"c": [
+[
+"Ich habe seit gestern Abend ___ und starke Halsschmerzen.",
+"Fieber"
+],
+[
+"Danach weiß ich, wie ___ ich zu Hause bleiben muss.",
+"lange"
+],
+[
+"Heute Nachmittag habe ich eine ___ mit einem Kunden.",
+"Besprechung"
+],
+[
+"… und den Termin auf nächste Woche ___?",
+"verschieben"
+],
+[
+"Dann ruhen Sie sich aus, und gute ___!",
+"Besserung"
+]
+],
+"au": "m/c3",
+"du": 84,
+"ts": [
+0.3,
+5.24,
+13.85,
+17.69,
+24.64,
+30.38,
+38.0,
+45.0,
+53.83,
+57.29,
+66.54,
+71.44,
+75.51,
+80.15
+]
+},
+{
+"id": "c4",
+"lv": 2,
+"t": "Die laute Musik",
+"vi": "Cô Krüger sang gõ cửa nhà hàng xóm vì tiếng nhạc quá to.",
+"topic": "Nhà ở",
+"speed": 0.92,
+"w": [
+[
+"stören",
+"es stört",
+"làm phiền"
+],
+[
+"der Lärm",
+"",
+"tiếng ồn"
+],
+[
+"das Schlagzeug",
+"",
+"bộ trống"
+],
+[
+"leise",
+"",
+"khẽ, nhỏ tiếng"
+],
+[
+"üben",
+"er übt",
+"luyện tập"
+],
+[
+"die Lösung",
+"die Lösungen",
+"giải pháp"
+]
+],
+"a": [
+[
+"Jonas",
+"Hallo, Frau Krüger! Was kann ich für Sie tun?"
+],
+[
+"Frau Krüger",
+"Guten Abend, Jonas. Entschuldigen Sie, dass ich störe. Aber könnten Sie die Musik bitte etwas leiser machen? Ich höre in meinem Schlafzimmer jeden Ton."
+],
+[
+"Jonas",
+"Oh, das tut mir leid! Das ist keine Musik aus dem Radio. Ich spiele Schlagzeug und übe für ein Konzert."
+],
+[
+"Frau Krüger",
+"Ach so. Wissen Sie, normalerweise habe ich nichts gegen Musik. Aber ich arbeite zurzeit im Krankenhaus und muss morgen schon um fünf Uhr aufstehen."
+],
+[
+"Jonas",
+"Das wusste ich nicht. Ich höre sofort auf. Das Konzert ist schon in zwei Wochen, deshalb übe ich im Moment jeden Tag."
+],
+[
+"Frau Krüger",
+"Vielleicht finden wir eine Lösung. Wann üben Sie denn normalerweise?"
+],
+[
+"Jonas",
+"Meistens nach der Uni, so ab acht Uhr abends."
+],
+[
+"Frau Krüger",
+"Könnten Sie auch früher üben? Bis achtzehn Uhr stört es mich nicht, weil ich dann oft noch nicht zu Hause bin."
+],
+[
+"Jonas",
+"Dienstags und donnerstags geht das. An den anderen Tagen kann ich im Proberaum von einem Freund spielen."
+],
+[
+"Frau Krüger",
+"Das wäre wirklich nett von Ihnen."
+],
+[
+"Jonas",
+"Gern. Und als Entschuldigung möchte ich Sie zum Konzert einladen. Haben Sie Lust?"
+],
+[
+"Frau Krüger",
+"Oh, wie schön! Da komme ich gern. Vielen Dank und gute Nacht!"
+]
+],
+"voice": {
+"Jonas": 7
+},
+"i": [
+{
+"q": "Warum kommt Frau Krüger zu Jonas?",
+"o": [
+"Sie möchte ihn einladen.",
+"Sie kann den Lärm in ihrer Wohnung hören.",
+"Sie möchte ein Instrument lernen."
+],
+"a": 1,
+"w": "„Ich höre in meinem Schlafzimmer jeden Ton“."
+},
+{
+"q": "Was macht Jonas?",
+"o": [
+"Er feiert eine Party.",
+"Er übt für ein Konzert.",
+"Er hört Radio."
+],
+"a": 1,
+"w": "„Ich spiele Schlagzeug und übe für ein Konzert“."
+},
+{
+"q": "Frau Krüger muss am nächsten Tag früh aufstehen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„muss morgen schon um fünf Uhr aufstehen“."
+},
+{
+"q": "Wann kann Jonas in Zukunft zu Hause üben?",
+"o": [
+"Jeden Abend ab acht Uhr",
+"Nur am Wochenende",
+"Dienstags und donnerstags vor achtzehn Uhr"
+],
+"a": 2,
+"w": "Trước 18 giờ thì không phiền, và „Dienstags und donnerstags geht das“."
+},
+{
+"q": "Frau Krüger möchte nicht zum Konzert gehen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Da komme ich gern“: cô vui vẻ nhận lời."
+}
+],
+"c": [
+[
+"Könnten Sie die Musik bitte etwas ___ machen?",
+"leiser"
+],
+[
+"Normalerweise habe ich nichts ___ Musik.",
+"gegen"
+],
+[
+"Das Konzert ist schon in zwei Wochen, ___ übe ich im Moment jeden Tag.",
+"deshalb"
+],
+[
+"Vielleicht finden wir eine ___.",
+"Lösung"
+],
+[
+"Und als Entschuldigung möchte ich Sie zum Konzert ___.",
+"einladen"
+]
+],
+"au": "m/c4",
+"du": 84,
+"ts": [
+0.3,
+4.73,
+16.28,
+24.49,
+35.78,
+43.58,
+49.4,
+53.03,
+61.23,
+68.48,
+71.5,
+77.55
+]
+},
+{
+"id": "c5",
+"lv": 2,
+"t": "Hilfe beim Umzug",
+"vi": "Mia gọi cho bạn là Felix để nhờ giúp chuyển nhà.",
+"topic": "Nhà ở",
+"speed": 0.92,
+"w": [
+[
+"umziehen",
+"sie zieht um",
+"chuyển nhà"
+],
+[
+"der Umzug",
+"die Umzüge",
+"việc chuyển nhà"
+],
+[
+"der Karton",
+"die Kartons",
+"thùng giấy"
+],
+[
+"der Transporter",
+"die Transporter",
+"xe tải nhỏ"
+],
+[
+"der Aufzug",
+"die Aufzüge",
+"thang máy"
+],
+[
+"der Führerschein",
+"die Führerscheine",
+"bằng lái xe"
+]
+],
+"a": [
+[
+"Mia",
+"Hallo Felix, hier ist Mia. Hast du kurz Zeit?"
+],
+[
+"Felix",
+"Klar, was gibt es denn?"
+],
+[
+"Mia",
+"Ich ziehe nächsten Samstag um und brauche dringend Hilfe. Mein Bruder wollte mir helfen, aber er muss jetzt doch arbeiten."
+],
+[
+"Felix",
+"Nächsten Samstag? Da habe ich vormittags Fußballtraining. Aber ab ein Uhr könnte ich kommen."
+],
+[
+"Mia",
+"Das wäre super! Die Kartons kann ich am Morgen mit meiner Mitbewohnerin tragen. Nur für das Sofa und den Schrank brauchen wir einen starken Mann."
+],
+[
+"Felix",
+"Gibt es in dem neuen Haus einen Aufzug?"
+],
+[
+"Mia",
+"Leider nicht. Und die Wohnung ist im dritten Stock."
+],
+[
+"Felix",
+"Oje! Dann bringe ich noch meinen Freund Tim mit. Zu zweit ist das viel leichter. Hast du schon ein Auto?"
+],
+[
+"Mia",
+"Ja, ich habe einen Transporter gemietet. Aber ich fahre nicht gern so große Autos. Du hast doch einen Führerschein, oder?"
+],
+[
+"Felix",
+"Ja, und ich bin schon oft Transporter gefahren. Das mache ich gern."
+],
+[
+"Mia",
+"Du bist ein Schatz! Als Dankeschön koche ich am Abend für alle. Isst du eigentlich Fleisch?"
+],
+[
+"Felix",
+"Ja, aber Tim ist Vegetarier. Mach doch einfach eine große Pizza mit Gemüse."
+],
+[
+"Mia",
+"Gute Idee. Dann bis Samstag um eins!"
+]
+],
+"voice": {
+"Mia": 1,
+"Felix": 8
+},
+"i": [
+{
+"q": "Warum hilft Mias Bruder nicht?",
+"o": [
+"Er muss arbeiten.",
+"Er hat Training.",
+"Er ist krank."
+],
+"a": 0,
+"w": "„er muss jetzt doch arbeiten“. Người có buổi tập là Felix."
+},
+{
+"q": "Wann kann Felix kommen?",
+"o": [
+"Am Vormittag",
+"Ab ein Uhr",
+"Am Abend"
+],
+"a": 1,
+"w": "„ab ein Uhr könnte ich kommen“."
+},
+{
+"q": "Die neue Wohnung hat einen Aufzug.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Trả lời của Mia: „Leider nicht. Und die Wohnung ist im dritten Stock“."
+},
+{
+"q": "Wer fährt den Transporter?",
+"o": [
+"Mia",
+"Felix",
+"Tim"
+],
+"a": 1,
+"w": "Mia không thích lái xe to. Felix nói „Das mache ich gern“."
+},
+{
+"q": "Was gibt es am Abend zu essen?",
+"o": [
+"Fleisch vom Grill",
+"Pizza mit Gemüse",
+"Nudelsalat"
+],
+"a": 1,
+"w": "Vì Tim ăn chay, Felix đề nghị „eine große Pizza mit Gemüse“, và Mia đồng ý."
+}
+],
+"c": [
+[
+"Ich ziehe nächsten Samstag um und brauche ___ Hilfe.",
+"dringend"
+],
+[
+"Da habe ich ___ Fußballtraining.",
+"vormittags"
+],
+[
+"Zu zweit ist das viel ___.",
+"leichter"
+],
+[
+"Ja, ich habe einen Transporter ___.",
+"gemietet"
+],
+[
+"Ja, aber Tim ist ___.",
+"Vegetarier"
+]
+],
+"au": "m/c5",
+"du": 86,
+"ts": [
+0.3,
+4.48,
+6.95,
+16.19,
+23.8,
+35.76,
+39.07,
+43.62,
+52.78,
+61.91,
+67.59,
+75.79,
+82.24
+]
+},
+{
+"id": "c6",
+"lv": 2,
+"t": "Die Heizung ist kaputt",
+"vi": "Cô Nguyen gọi cho người quản lý tòa nhà vì lò sưởi bị hỏng.",
+"topic": "Nhà ở",
+"speed": 0.92,
+"w": [
+[
+"die Heizung",
+"die Heizungen",
+"hệ thống sưởi"
+],
+[
+"der Hausmeister",
+"die Hausmeister",
+"người trông coi tòa nhà"
+],
+[
+"der Techniker",
+"die Techniker",
+"kỹ thuật viên"
+],
+[
+"das Ersatzteil",
+"die Ersatzteile",
+"phụ tùng thay thế"
+],
+[
+"reparieren",
+"er repariert",
+"sửa chữa"
+],
+[
+"der Heizlüfter",
+"die Heizlüfter",
+"quạt sưởi"
+]
+],
+"a": [
+[
+"Herr Pohl",
+"Hausmeisterdienst Pohl, guten Morgen!"
+],
+[
+"Frau Nguyen",
+"Guten Morgen, Herr Pohl. Hier spricht Nguyen aus der Gartenstraße acht. In meiner Wohnung funktioniert die Heizung nicht mehr."
+],
+[
+"Herr Pohl",
+"Seit wann ist sie denn kalt?"
+],
+[
+"Frau Nguyen",
+"Seit gestern Nachmittag. Zuerst war sie nur ein bisschen warm, und heute Morgen war sie ganz kalt. In der Wohnung sind es nur noch fünfzehn Grad."
+],
+[
+"Herr Pohl",
+"Haben Sie auch kein warmes Wasser?"
+],
+[
+"Frau Nguyen",
+"Doch, warmes Wasser habe ich noch. Und meine Nachbarin im ersten Stock hat das gleiche Problem. Bei ihr ist auch alles kalt."
+],
+[
+"Herr Pohl",
+"Dann liegt es nicht an Ihrer Wohnung, sondern an der Heizung im Keller. Ich komme in einer Stunde und schaue mir das an."
+],
+[
+"Frau Nguyen",
+"Vielen Dank. Können Sie sie heute noch reparieren?"
+],
+[
+"Herr Pohl",
+"Das kann ich nicht versprechen. Vielleicht brauchen wir ein Ersatzteil. Dann muss ich einen Techniker rufen, und der kommt frühestens morgen."
+],
+[
+"Frau Nguyen",
+"Oh nein. Ich habe ein kleines Kind. Was mache ich dann in der Nacht?"
+],
+[
+"Herr Pohl",
+"Keine Sorge. Ich habe zwei elektrische Heizlüfter im Büro. Einen davon bringe ich Ihnen nachher mit."
+],
+[
+"Frau Nguyen",
+"Das ist sehr nett. Ich bin den ganzen Vormittag zu Hause."
+],
+[
+"Herr Pohl",
+"Gut, dann bis gleich!"
+]
+],
+"voice": {
+"Herr Pohl": 9
+},
+"i": [
+{
+"q": "Seit wann hat Frau Nguyen das Problem?",
+"o": [
+"Seit gestern Nachmittag",
+"Seit drei Tagen",
+"Seit heute Mittag"
+],
+"a": 0,
+"w": "„Seit gestern Nachmittag“."
+},
+{
+"q": "Frau Nguyen hat auch kein warmes Wasser.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Doch, warmes Wasser habe ich noch“. „Doch“ dùng để phản bác một câu hỏi phủ định."
+},
+{
+"q": "Wo ist wahrscheinlich das Problem?",
+"o": [
+"In der Wohnung von Frau Nguyen",
+"Bei der Nachbarin",
+"Im Keller"
+],
+"a": 2,
+"w": "„an der Heizung im Keller“, vì hàng xóm cũng bị."
+},
+{
+"q": "Wann kann ein Techniker kommen?",
+"o": [
+"In einer Stunde",
+"Nächste Woche",
+"Frühestens morgen"
+],
+"a": 2,
+"w": "„der kommt frühestens morgen“. Một giờ nữa là lúc ông Pohl đến."
+},
+{
+"q": "Herr Pohl bringt Frau Nguyen einen Heizlüfter.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Einen davon bringe ich Ihnen nachher mit“."
+}
+],
+"c": [
+[
+"In meiner Wohnung ___ die Heizung nicht mehr.",
+"funktioniert"
+],
+[
+"Meine Nachbarin im ersten Stock hat das ___ Problem.",
+"gleiche"
+],
+[
+"Dann liegt es nicht an Ihrer Wohnung, ___ an der Heizung im Keller.",
+"sondern"
+],
+[
+"Das kann ich nicht ___.",
+"versprechen"
+],
+[
+"Vielleicht brauchen wir ein ___.",
+"Ersatzteil"
+]
+],
+"au": "m/c6",
+"du": 86,
+"ts": [
+0.3,
+3.84,
+12.77,
+15.61,
+26.44,
+29.66,
+38.98,
+48.51,
+52.91,
+63.98,
+69.89,
+78.22,
+83.22
+]
+},
+{
+"id": "c7",
+"lv": 2,
+"t": "Ein Termin beim Zahnarzt",
+"vi": "Anh Kowalski gọi đến phòng khám nha khoa để hẹn lịch.",
+"topic": "Sức khỏe",
+"speed": 0.92,
+"w": [
+[
+"der Zahn",
+"die Zähne",
+"răng"
+],
+[
+"die Praxis",
+"die Praxen",
+"phòng khám tư"
+],
+[
+"der Patient",
+"die Patienten",
+"bệnh nhân"
+],
+[
+"die Versichertenkarte",
+"die Versichertenkarten",
+"thẻ bảo hiểm y tế"
+],
+[
+"das Schmerzmittel",
+"die Schmerzmittel",
+"thuốc giảm đau"
+],
+[
+"das Wartezimmer",
+"die Wartezimmer",
+"phòng chờ"
+]
+],
+"a": [
+[
+"Frau Blum",
+"Zahnarztpraxis Doktor Lenz, mein Name ist Blum. Was kann ich für Sie tun?"
+],
+[
+"Herr Kowalski",
+"Guten Tag, hier ist Kowalski. Ich habe starke Zahnschmerzen und brauche schnell einen Termin."
+],
+[
+"Frau Blum",
+"Waren Sie schon einmal bei uns?"
+],
+[
+"Herr Kowalski",
+"Nein, ich bin erst vor zwei Monaten nach Kassel gezogen."
+],
+[
+"Frau Blum",
+"Verstehe. Seit wann haben Sie die Schmerzen?"
+],
+[
+"Herr Kowalski",
+"Seit dem Wochenende. Wenn ich etwas Kaltes trinke, wird es besonders schlimm."
+],
+[
+"Frau Blum",
+"Einen normalen Termin hätte ich erst in drei Wochen. Aber mit Schmerzen müssen Sie natürlich nicht so lange warten. Können Sie heute um halb vier kommen?"
+],
+[
+"Herr Kowalski",
+"Um halb vier arbeite ich leider noch. Geht es auch etwas später?"
+],
+[
+"Frau Blum",
+"Dann kommen Sie um Viertel nach fünf. Es kann aber sein, dass Sie ein bisschen warten müssen, weil heute viele Patienten da sind."
+],
+[
+"Herr Kowalski",
+"Das macht nichts. Was muss ich mitbringen?"
+],
+[
+"Frau Blum",
+"Nur Ihre Versichertenkarte. Und kommen Sie bitte zehn Minuten früher, denn neue Patienten müssen ein Formular ausfüllen."
+],
+[
+"Herr Kowalski",
+"In Ordnung. Darf ich bis dahin ein Schmerzmittel nehmen?"
+],
+[
+"Frau Blum",
+"Ja, aber sagen Sie es bitte später der Ärztin."
+],
+[
+"Herr Kowalski",
+"Das mache ich. Vielen Dank!"
+]
+],
+"i": [
+{
+"q": "Herr Kowalski war schon einmal in dieser Praxis.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Anh trả lời „Nein“ vì mới chuyển đến Kassel hai tháng trước."
+},
+{
+"q": "Wann sind die Schmerzen besonders stark?",
+"o": [
+"In der Nacht",
+"Beim Sprechen",
+"Beim Trinken von kalten Getränken"
+],
+"a": 2,
+"w": "„Wenn ich etwas Kaltes trinke, wird es besonders schlimm“."
+},
+{
+"q": "Wann soll Herr Kowalski in der Praxis sein?",
+"o": [
+"Um halb vier",
+"Um fünf nach fünf",
+"Um Viertel nach fünf"
+],
+"a": 1,
+"w": "Hẹn lúc 17 giờ 15 nhưng phải đến sớm mười phút: „kommen Sie bitte zehn Minuten früher“."
+},
+{
+"q": "Warum soll er früher kommen?",
+"o": [
+"Die Praxis schließt bald.",
+"Er muss ein Formular ausfüllen.",
+"Er bekommt ein Schmerzmittel."
+],
+"a": 1,
+"w": "„neue Patienten müssen ein Formular ausfüllen“."
+},
+{
+"q": "Herr Kowalski darf vor dem Termin ein Schmerzmittel nehmen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "Được uống, nhưng phải nói lại với bác sĩ."
+}
+],
+"c": [
+[
+"Ich habe starke ___ und brauche schnell einen Termin.",
+"Zahnschmerzen"
+],
+[
+"Einen normalen Termin ___ ich erst in drei Wochen.",
+"hätte"
+],
+[
+"Aber mit Schmerzen müssen Sie ___ nicht so lange warten.",
+"natürlich"
+],
+[
+"Neue Patienten müssen ein ___ ausfüllen.",
+"Formular"
+],
+[
+"Darf ich bis dahin ein ___ nehmen?",
+"Schmerzmittel"
+]
+],
+"au": "m/c7",
+"du": 83,
+"ts": [
+0.3,
+6.7,
+13.94,
+16.83,
+21.63,
+25.54,
+31.97,
+43.27,
+48.57,
+58.28,
+62.14,
+71.22,
+76.0,
+80.18
+]
+},
+{
+"id": "c8",
+"lv": 2,
+"t": "In der Apotheke",
+"vi": "Một khách hàng hỏi mua thuốc ho và cảm ở hiệu thuốc.",
+"topic": "Sức khỏe",
+"speed": 0.92,
+"w": [
+[
+"der Husten",
+"",
+"ho"
+],
+[
+"der Schnupfen",
+"",
+"sổ mũi"
+],
+[
+"das Rezept",
+"die Rezepte",
+"đơn thuốc"
+],
+[
+"der Saft",
+"die Säfte",
+"si-rô, nước ép"
+],
+[
+"die Allergie",
+"die Allergien",
+"dị ứng"
+],
+[
+"der Blutdruck",
+"",
+"huyết áp"
+]
+],
+"a": [
+[
+"Frau Otto",
+"Guten Tag, was kann ich für Sie tun?"
+],
+[
+"Herr Lindner",
+"Guten Tag. Ich habe seit ein paar Tagen Husten und Schnupfen. Können Sie mir etwas empfehlen?"
+],
+[
+"Frau Otto",
+"Haben Sie auch Fieber?"
+],
+[
+"Herr Lindner",
+"Nein, Fieber habe ich nicht. Aber nachts huste ich so viel, dass ich nicht schlafen kann."
+],
+[
+"Frau Otto",
+"Dann empfehle ich Ihnen diesen Hustensaft. Den bekommen Sie ohne Rezept. Haben Sie eine Allergie, oder nehmen Sie andere Medikamente?"
+],
+[
+"Herr Lindner",
+"Eine Allergie habe ich nicht. Ich nehme nur morgens eine Tablette gegen hohen Blutdruck."
+],
+[
+"Frau Otto",
+"Gut, dass Sie das sagen. Dann nehmen Sie besser diesen Saft hier. Er ist aus Pflanzen und passt besser zu Ihrer Tablette."
+],
+[
+"Herr Lindner",
+"Und wie oft muss ich ihn nehmen?"
+],
+[
+"Frau Otto",
+"Dreimal am Tag, immer nach dem Essen. Trinken Sie außerdem viel Wasser oder Tee."
+],
+[
+"Herr Lindner",
+"Kann ich danach noch Auto fahren?"
+],
+[
+"Frau Otto",
+"Ja, das ist kein Problem. Dieser Saft macht nicht müde. Wenn der Husten nach einer Woche nicht besser ist, gehen Sie aber bitte zum Arzt."
+],
+[
+"Herr Lindner",
+"Das mache ich. Was kostet der Saft?"
+],
+[
+"Frau Otto",
+"Acht Euro neunzig. Brauchen Sie sonst noch etwas?"
+],
+[
+"Herr Lindner",
+"Ja, eine Packung Taschentücher, bitte."
+]
+],
+"i": [
+{
+"q": "Was ist für Herrn Lindner besonders unangenehm?",
+"o": [
+"Er hat hohes Fieber.",
+"Er hat Bauchschmerzen.",
+"Er kann nachts nicht schlafen."
+],
+"a": 2,
+"w": "„nachts huste ich so viel, dass ich nicht schlafen kann“."
+},
+{
+"q": "Warum empfiehlt Frau Otto einen anderen Saft?",
+"o": [
+"Er hat eine Allergie.",
+"Der erste ist zu teuer.",
+"Er nimmt schon ein Medikament."
+],
+"a": 2,
+"w": "Ông đang uống thuốc huyết áp, nên cô chọn loại „passt besser zu Ihrer Tablette“."
+},
+{
+"q": "Herr Lindner soll den Saft vor dem Essen nehmen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„immer nach dem Essen“: sau bữa ăn."
+},
+{
+"q": "Nach dem Saft darf Herr Lindner Auto fahren.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Dieser Saft macht nicht müde“."
+},
+{
+"q": "Wann soll Herr Lindner zum Arzt gehen?",
+"o": [
+"Wenn er müde wird",
+"Wenn es nach einer Woche nicht besser ist",
+"Morgen früh"
+],
+"a": 1,
+"w": "„Wenn der Husten nach einer Woche nicht besser ist, gehen Sie aber bitte zum Arzt“."
+}
+],
+"c": [
+[
+"Können Sie mir etwas ___?",
+"empfehlen"
+],
+[
+"Den bekommen Sie ohne ___.",
+"Rezept"
+],
+[
+"Haben Sie eine Allergie, oder nehmen Sie andere ___?",
+"Medikamente"
+],
+[
+"Er ist aus ___ und passt besser zu Ihrer Tablette.",
+"Pflanzen"
+],
+[
+"Trinken Sie ___ viel Wasser oder Tee.",
+"außerdem"
+]
+],
+"au": "m/c8",
+"du": 80,
+"ts": [
+0.3,
+3.43,
+10.76,
+13.22,
+20.1,
+29.61,
+36.14,
+45.64,
+48.42,
+55.17,
+58.02,
+68.3,
+71.76,
+76.29
+]
+},
+{
+"id": "c9",
+"lv": 2,
+"t": "Anmeldung im Fitnessstudio",
+"vi": "Sara hỏi thông tin về phòng tập thể dục.",
+"topic": "Sức khỏe",
+"speed": 0.92,
+"w": [
+[
+"der Vertrag",
+"die Verträge",
+"hợp đồng"
+],
+[
+"kündigen",
+"sie kündigt",
+"hủy hợp đồng"
+],
+[
+"das Gerät",
+"die Geräte",
+"máy, thiết bị"
+],
+[
+"der Rücken",
+"die Rücken",
+"lưng"
+],
+[
+"der Beitrag",
+"die Beiträge",
+"phí thành viên"
+],
+[
+"enthalten",
+"",
+"đã bao gồm"
+]
+],
+"a": [
+[
+"Herr Falk",
+"Hallo und willkommen bei Fit und Fun! Kann ich dir helfen?"
+],
+[
+"Sara",
+"Hallo! Ich möchte mich über das Studio informieren. Ich sitze den ganzen Tag am Computer und habe oft Rückenschmerzen."
+],
+[
+"Herr Falk",
+"Da bist du hier richtig. Wir haben jeden Dienstag und Donnerstag einen Rückenkurs. Außerdem zeigt dir unsere Trainerin am Anfang alle Geräte."
+],
+[
+"Sara",
+"Klingt gut. Was kostet das im Monat?"
+],
+[
+"Herr Falk",
+"Normalerweise neunundzwanzig Euro. Studierende zahlen nur zweiundzwanzig Euro. Die Kurse sind im Beitrag schon enthalten."
+],
+[
+"Sara",
+"Ich bin leider keine Studentin mehr. Und wie lange läuft der Vertrag?"
+],
+[
+"Herr Falk",
+"Ein Jahr. Danach kannst du jeden Monat kündigen."
+],
+[
+"Sara",
+"Hm, ein Jahr ist lang. Ich weiß noch nicht, ob ich im Sommer hierbleibe."
+],
+[
+"Herr Falk",
+"Dann ist vielleicht unsere Zehnerkarte besser für dich. Die kostet achtzig Euro, und du kannst sie sechs Monate lang benutzen."
+],
+[
+"Sara",
+"Darf ich damit auch zum Rückenkurs?"
+],
+[
+"Herr Falk",
+"Ja, natürlich. Du musst dich nur vorher online anmelden, weil der Kurs oft voll ist."
+],
+[
+"Sara",
+"Super. Kann ich das Studio zuerst einmal testen?"
+],
+[
+"Herr Falk",
+"Klar, das erste Training ist kostenlos. Komm doch morgen Abend vorbei. Bring bitte ein Handtuch und saubere Sportschuhe mit."
+],
+[
+"Sara",
+"Perfekt, dann bis morgen!"
+]
+],
+"voice": {
+"Sara": 3
+},
+"i": [
+{
+"q": "Warum möchte Sara Sport machen?",
+"o": [
+"Sie hat Rückenschmerzen.",
+"Sie möchte abnehmen.",
+"Sie sucht neue Freunde."
+],
+"a": 0,
+"w": "„Ich sitze den ganzen Tag am Computer und habe oft Rückenschmerzen“."
+},
+{
+"q": "Wie viel müsste Sara im Monat bezahlen?",
+"o": [
+"29 Euro",
+"80 Euro",
+"22 Euro"
+],
+"a": 0,
+"w": "Sara không còn là sinh viên nên trả giá thường: „neunundzwanzig Euro“."
+},
+{
+"q": "Für die Kurse muss man extra bezahlen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Die Kurse sind im Beitrag schon enthalten“."
+},
+{
+"q": "Warum ist der Vertrag nicht ideal für Sara?",
+"o": [
+"Sie hat keine Zeit.",
+"Er ist zu teuer.",
+"Sie zieht vielleicht im Sommer weg."
+],
+"a": 2,
+"w": "„Ich weiß noch nicht, ob ich im Sommer hierbleibe“."
+},
+{
+"q": "Sara kann das erste Mal kostenlos trainieren.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„das erste Training ist kostenlos“."
+}
+],
+"c": [
+[
+"Ich möchte mich über das Studio ___.",
+"informieren"
+],
+[
+"Danach kannst du jeden Monat ___.",
+"kündigen"
+],
+[
+"Ich weiß noch nicht, ___ ich im Sommer hierbleibe.",
+"ob"
+],
+[
+"Du musst dich nur vorher online ___, weil der Kurs oft voll ist.",
+"anmelden"
+],
+[
+"Bring bitte ein ___ und saubere Sportschuhe mit.",
+"Handtuch"
+]
+],
+"au": "m/c9",
+"du": 89,
+"ts": [
+0.3,
+5.77,
+14.93,
+25.67,
+29.43,
+39.07,
+44.1,
+48.38,
+54.03,
+63.28,
+66.36,
+72.97,
+77.15,
+86.55
+]
+},
+{
+"id": "c10",
+"lv": 2,
+"t": "Welcher Müll kommt wohin?",
+"vi": "An mới chuyển đến Đức. Hàng xóm là cô Weber giải thích cách phân loại rác.",
+"topic": "Môi trường",
+"speed": 0.92,
+"w": [
+[
+"der Müll",
+"",
+"rác"
+],
+[
+"die Tonne",
+"die Tonnen",
+"thùng rác lớn"
+],
+[
+"leer",
+"",
+"rỗng, trống"
+],
+[
+"die Verpackung",
+"die Verpackungen",
+"bao bì"
+],
+[
+"das Pfand",
+"",
+"tiền đặt cọc vỏ chai"
+],
+[
+"der Behälter",
+"die Behälter",
+"thùng chứa"
+]
+],
+"a": [
+[
+"Frau Weber",
+"Hallo An! Haben Sie sich schon gut eingelebt?"
+],
+[
+"An",
+"Hallo Frau Weber. Ja, danke. Aber mit dem Müll habe ich ein Problem. Vor dem Haus stehen vier Tonnen, und ich weiß nicht, was wohin kommt."
+],
+[
+"Frau Weber",
+"Das ist am Anfang wirklich schwierig. Also: In die blaue Tonne kommt Papier, zum Beispiel Zeitungen und Kartons."
+],
+[
+"An",
+"Und die gelbe?"
+],
+[
+"Frau Weber",
+"Da kommen Verpackungen aus Plastik und Metall hinein, zum Beispiel Joghurtbecher oder Dosen. Sie müssen sie nicht waschen, nur leer müssen sie sein."
+],
+[
+"An",
+"Und das Essen, das übrig bleibt?"
+],
+[
+"Frau Weber",
+"Das gehört in die braune Tonne, aber bitte ohne Plastiktüte. Alles andere werfen Sie in die schwarze."
+],
+[
+"An",
+"Ich habe auch viele leere Glasflaschen. Dafür sehe ich keine Tonne."
+],
+[
+"Frau Weber",
+"Für Glas gibt es Behälter an der Straßenecke, gleich neben dem Supermarkt. Aber passen Sie auf: Werfen Sie dort sonntags nichts ein, weil das zu laut ist."
+],
+[
+"An",
+"Gut zu wissen. Und Wasserflaschen aus Plastik?"
+],
+[
+"Frau Weber",
+"Die bringen Sie zurück in den Supermarkt. Für die meisten bekommen Sie fünfundzwanzig Cent Pfand zurück."
+],
+[
+"An",
+"Oh! Dann habe ich ja in den letzten Wochen Geld weggeworfen."
+],
+[
+"Frau Weber",
+"Das ist mir am Anfang auch passiert. Ich gebe Ihnen nachher einen Plan mit Bildern."
+],
+[
+"An",
+"Das ist sehr nett, vielen Dank!"
+]
+],
+"voice": {
+"An": 7
+},
+"i": [
+{
+"q": "Was kommt in die blaue Tonne?",
+"o": [
+"Papier",
+"Plastik",
+"Essen"
+],
+"a": 0,
+"w": "„In die blaue Tonne kommt Papier“."
+},
+{
+"q": "Joghurtbecher muss man vor dem Wegwerfen waschen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Sie müssen sie nicht waschen, nur leer müssen sie sein“."
+},
+{
+"q": "Wohin bringt man Glasflaschen ohne Pfand?",
+"o": [
+"Zur Nachbarin",
+"In die schwarze Tonne",
+"Zu den Behältern neben dem Supermarkt"
+],
+"a": 2,
+"w": "„Für Glas gibt es Behälter an der Straßenecke, gleich neben dem Supermarkt“."
+},
+{
+"q": "Warum soll man sonntags kein Glas einwerfen?",
+"o": [
+"Der Supermarkt ist geschlossen.",
+"Es macht zu viel Lärm.",
+"Die Behälter sind voll."
+],
+"a": 1,
+"w": "„weil das zu laut ist“."
+},
+{
+"q": "An hat Pfandflaschen in den Müll geworfen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Dann habe ich ja in den letzten Wochen Geld weggeworfen“: anh đã vứt chai có tiền cọc."
+}
+],
+"c": [
+[
+"Vor dem Haus ___ vier Tonnen, und ich weiß nicht, was wohin kommt.",
+"stehen"
+],
+[
+"Das ist am Anfang wirklich ___.",
+"schwierig"
+],
+[
+"Das gehört in die ___ Tonne, aber bitte ohne Plastiktüte.",
+"braune"
+],
+[
+"Werfen Sie dort sonntags nichts ein, weil das zu ___ ist.",
+"laut"
+],
+[
+"Das ist mir am Anfang auch ___.",
+"passiert"
+]
+],
+"au": "m/c10",
+"du": 90,
+"ts": [
+0.3,
+4.69,
+13.89,
+23.28,
+25.16,
+36.25,
+39.24,
+46.96,
+51.92,
+63.61,
+67.7,
+75.73,
+80.69,
+87.18
+]
+},
+{
+"id": "c11",
+"lv": 2,
+"t": "Mit dem Fahrrad zur Arbeit",
+"vi": "Hai đồng nghiệp nói chuyện về việc đi làm bằng xe đạp.",
+"topic": "Môi trường, công việc",
+"speed": 0.92,
+"w": [
+[
+"das Benzin",
+"",
+"xăng"
+],
+[
+"der Stau",
+"die Staus",
+"tắc đường"
+],
+[
+"die Strecke",
+"die Strecken",
+"quãng đường"
+],
+[
+"sich umziehen",
+"sie zieht sich um",
+"thay quần áo"
+],
+[
+"das Elektrofahrrad",
+"die Elektrofahrräder",
+"xe đạp điện"
+],
+[
+"der Zuschuss",
+"die Zuschüsse",
+"tiền hỗ trợ"
+]
+],
+"a": [
+[
+"Herr Maier",
+"Guten Morgen, Frau Sander. Sie haben ja einen Helm in der Hand! Sind Sie mit dem Fahrrad gekommen?"
+],
+[
+"Frau Sander",
+"Ja, schon seit einem Monat. Früher bin ich mit dem Auto gefahren, aber ich stand jeden Morgen im Stau."
+],
+[
+"Herr Maier",
+"Und wie lange brauchen Sie jetzt?"
+],
+[
+"Frau Sander",
+"Fünfunddreißig Minuten. Mit dem Auto war ich auch nicht schneller. Und ich spare viel Geld für Benzin."
+],
+[
+"Herr Maier",
+"Das würde ich auch gern machen. Aber bei mir sind es achtzehn Kilometer, und die Strecke geht nur bergauf."
+],
+[
+"Frau Sander",
+"Haben Sie schon einmal an ein Elektrofahrrad gedacht? Damit ist das kein Problem."
+],
+[
+"Herr Maier",
+"Die sind mir ehrlich gesagt zu teuer."
+],
+[
+"Frau Sander",
+"Wissen Sie nicht, dass unsere Firma einen Zuschuss gibt? Man bekommt dreihundert Euro, wenn man mindestens zweimal pro Woche mit dem Rad kommt."
+],
+[
+"Herr Maier",
+"Wirklich? Das höre ich zum ersten Mal. Und was machen Sie, wenn es regnet?"
+],
+[
+"Frau Sander",
+"Dann nehme ich den Bus. Ich möchte ja nicht krank werden."
+],
+[
+"Herr Maier",
+"Das ist vernünftig. Aber kommt man nicht verschwitzt im Büro an?"
+],
+[
+"Frau Sander",
+"Im Keller gibt es eine Dusche, und dort kann man sich auch umziehen."
+],
+[
+"Herr Maier",
+"Dann frage ich gleich heute im Personalbüro nach dem Zuschuss."
+]
+],
+"i": [
+{
+"q": "Warum fährt Frau Sander nicht mehr mit dem Auto?",
+"o": [
+"Es gibt keine Parkplätze.",
+"Das Auto ist kaputt.",
+"Es gab morgens immer Stau."
+],
+"a": 2,
+"w": "„ich stand jeden Morgen im Stau“."
+},
+{
+"q": "Mit dem Fahrrad braucht Frau Sander viel länger als mit dem Auto.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Mit dem Auto war ich auch nicht schneller“: thời gian như nhau."
+},
+{
+"q": "Was findet Herr Maier an Elektrofahrrädern schlecht?",
+"o": [
+"Den Preis",
+"Das Gewicht",
+"Das Tempo"
+],
+"a": 0,
+"w": "„Die sind mir ehrlich gesagt zu teuer“."
+},
+{
+"q": "Die Firma hilft Mitarbeitern, die mit dem Rad kommen, mit Geld.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„dass unsere Firma einen Zuschuss gibt“, 300 euro nếu đi xe đạp ít nhất hai lần mỗi tuần."
+},
+{
+"q": "Was macht Frau Sander bei Regen?",
+"o": [
+"Sie fährt mit dem Auto.",
+"Sie fährt mit dem Bus.",
+"Sie bleibt zu Hause."
+],
+"a": 1,
+"w": "„Dann nehme ich den Bus“."
+}
+],
+"c": [
+[
+"Früher bin ich mit dem Auto gefahren, aber ich stand jeden Morgen im ___.",
+"Stau"
+],
+[
+"Und ich ___ viel Geld für Benzin.",
+"spare"
+],
+[
+"Haben Sie schon einmal ___ ein Elektrofahrrad gedacht?",
+"an"
+],
+[
+"Man bekommt dreihundert Euro, ___ man mindestens zweimal pro Woche mit dem Rad kommt.",
+"wenn"
+],
+[
+"Dort kann man sich auch ___.",
+"umziehen"
+]
+],
+"au": "m/c11",
+"du": 84,
+"ts": [
+0.3,
+9.2,
+17.12,
+20.1,
+28.35,
+36.38,
+42.7,
+46.0,
+56.52,
+62.58,
+67.42,
+72.99,
+78.51
+]
+},
+{
+"id": "c12",
+"lv": 2,
+"t": "Die Kleidertauschparty",
+"vi": "Phóng viên đài phát thanh phỏng vấn Hanna về buổi đổi quần áo cũ.",
+"topic": "Môi trường",
+"speed": 0.92,
+"w": [
+[
+"tauschen",
+"man tauscht",
+"đổi, trao đổi"
+],
+[
+"die Kleidung",
+"",
+"quần áo"
+],
+[
+"der Schrank",
+"die Schränke",
+"tủ"
+],
+[
+"wegwerfen",
+"man wirft weg",
+"vứt đi"
+],
+[
+"spenden",
+"sie spendet",
+"quyên tặng"
+],
+[
+"aufräumen",
+"sie räumt auf",
+"dọn dẹp"
+]
+],
+"a": [
+[
+"Reporter",
+"Ich stehe hier in einem Jugendzentrum. Überall hängen Hosen, Kleider und Jacken, aber niemand bezahlt etwas. Hanna, du hast diese Party organisiert. Wie funktioniert das?"
+],
+[
+"Hanna",
+"Ganz einfach. Jeder bringt bis zu zehn Kleidungsstücke mit, die er nicht mehr trägt. Dafür darf man genauso viele andere Sachen mitnehmen."
+],
+[
+"Reporter",
+"Wie bist du auf die Idee gekommen?"
+],
+[
+"Hanna",
+"Ich habe meinen Schrank aufgeräumt und gemerkt, dass ich die Hälfte nie anziehe. Zum Wegwerfen waren die Sachen aber viel zu schade."
+],
+[
+"Reporter",
+"Du hättest sie doch im Internet verkaufen können."
+],
+[
+"Hanna",
+"Das habe ich früher gemacht. Aber man muss Fotos machen, Pakete packen und zur Post gehen. Das hat mich genervt. Hier treffe ich nette Leute, und es macht viel mehr Spaß."
+],
+[
+"Reporter",
+"Welche Regeln gibt es?"
+],
+[
+"Hanna",
+"Die Kleidung muss sauber sein und darf nicht kaputt sein. Unterwäsche und Socken nehmen wir nicht an."
+],
+[
+"Reporter",
+"Und was passiert mit den Sachen, die am Ende übrig bleiben?"
+],
+[
+"Hanna",
+"Die spenden wir einem Kaufhaus für Menschen mit wenig Geld. So wird nichts weggeworfen."
+],
+[
+"Reporter",
+"Wann findet die nächste Party statt?"
+],
+[
+"Hanna",
+"Am letzten Samstag im April. Wir suchen übrigens noch Helfer, die mit uns aufbauen. Wer Lust hat, kann mir einfach schreiben."
+]
+],
+"voice": {
+"Reporter": 8,
+"Hanna": 4
+},
+"i": [
+{
+"q": "Wie viele Kleidungsstücke darf man mitnehmen?",
+"o": [
+"So viele, wie man mitgebracht hat",
+"So viele, wie man möchte",
+"Immer zehn"
+],
+"a": 0,
+"w": "„genauso viele andere Sachen“: mang đến bao nhiêu thì lấy về bấy nhiêu."
+},
+{
+"q": "Warum verkauft Hanna ihre Kleidung nicht mehr im Internet?",
+"o": [
+"Sie bekommt zu wenig Geld.",
+"Es war ihr zu viel Arbeit.",
+"Niemand hat etwas gekauft."
+],
+"a": 1,
+"w": "Phải chụp ảnh, đóng gói, ra bưu điện: „Das hat mich genervt“."
+},
+{
+"q": "Man darf auch kaputte Kleidung mitbringen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„darf nicht kaputt sein“."
+},
+{
+"q": "Am Ende bekommen Menschen mit wenig Geld die restlichen Sachen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Die spenden wir einem Kaufhaus für Menschen mit wenig Geld“."
+},
+{
+"q": "Wen sucht Hanna noch?",
+"o": [
+"Leute, die Kleidung verkaufen",
+"Leute, die beim Aufbauen helfen",
+"Leute, die Fotos machen"
+],
+"a": 1,
+"w": "„Wir suchen übrigens noch Helfer, die mit uns aufbauen“."
+}
+],
+"c": [
+[
+"Überall hängen Hosen, Kleider und Jacken, aber ___ bezahlt etwas.",
+"niemand"
+],
+[
+"Ich habe meinen Schrank ___ und gemerkt, dass ich die Hälfte nie anziehe.",
+"aufgeräumt"
+],
+[
+"Hier treffe ich nette Leute, und es macht viel mehr ___.",
+"Spaß"
+],
+[
+"Die Kleidung muss ___ sein und darf nicht kaputt sein.",
+"sauber"
+],
+[
+"Wann ___ die nächste Party statt?",
+"findet"
+]
+],
+"au": "m/c12",
+"du": 88,
+"ts": [
+0.3,
+13.23,
+23.49,
+26.42,
+36.59,
+40.59,
+53.0,
+55.35,
+63.4,
+68.16,
+75.11,
+78.22
+]
+},
+{
+"id": "c13",
+"lv": 2,
+"t": "Der Zug hat Verspätung",
+"vi": "Một hành khách hỏi nhân viên nhà ga vì tàu bị trễ.",
+"topic": "Du lịch",
+"speed": 0.92,
+"w": [
+[
+"die Verspätung",
+"die Verspätungen",
+"sự trễ giờ"
+],
+[
+"der Anschluss",
+"die Anschlüsse",
+"chuyến nối tiếp"
+],
+[
+"umsteigen",
+"er steigt um",
+"đổi tàu"
+],
+[
+"das Gleis",
+"die Gleise",
+"đường ray, sân ga"
+],
+[
+"die Reservierung",
+"die Reservierungen",
+"việc đặt chỗ"
+],
+[
+"gültig",
+"",
+"có hiệu lực"
+]
+],
+"a": [
+[
+"Herr Braun",
+"Entschuldigung, können Sie mir helfen? Auf der Anzeige steht, dass mein Zug nach Hamburg fünfzig Minuten Verspätung hat."
+],
+[
+"Frau Jansen",
+"Ja, das stimmt leider. Es gibt eine Störung an der Strecke. Wohin müssen Sie denn genau?"
+],
+[
+"Herr Braun",
+"Nach Kiel. Ich muss in Hamburg umsteigen, und mein Anschluss fährt um achtzehn Uhr zehn."
+],
+[
+"Frau Jansen",
+"Den schaffen Sie dann nicht mehr. Aber warten Sie, ich schaue im Computer nach. Es gibt eine andere Verbindung über Hannover."
+],
+[
+"Herr Braun",
+"Wann fährt der Zug denn?"
+],
+[
+"Frau Jansen",
+"In zwölf Minuten von Gleis sieben. In Hannover haben Sie zwanzig Minuten Zeit zum Umsteigen, und Sie sind um neunzehn Uhr fünfundvierzig in Kiel."
+],
+[
+"Herr Braun",
+"Das ist nur eine halbe Stunde später als geplant. Brauche ich eine neue Fahrkarte?"
+],
+[
+"Frau Jansen",
+"Nein, bei so einer großen Verspätung ist Ihre Fahrkarte auch in anderen Zügen gültig. Nur Ihre Reservierung gilt nicht mehr."
+],
+[
+"Herr Braun",
+"Dann muss ich vielleicht stehen?"
+],
+[
+"Frau Jansen",
+"Ich glaube nicht. Der Zug ist heute nicht sehr voll. Im hinteren Teil finden Sie bestimmt einen Platz."
+],
+[
+"Herr Braun",
+"Vielen Dank! Dann muss ich nur noch meine Tochter anrufen. Sie holt mich am Bahnhof ab."
+],
+[
+"Frau Jansen",
+"Gute Reise!"
+]
+],
+"i": [
+{
+"q": "Was ist das Ziel von Herrn Braun?",
+"o": [
+"Hamburg",
+"Kiel",
+"Hannover"
+],
+"a": 1,
+"w": "„Nach Kiel“. Hamburg chỉ là nơi đổi tàu."
+},
+{
+"q": "Warum hat der Zug Verspätung?",
+"o": [
+"Das Wetter ist schlecht.",
+"Es fehlt Personal.",
+"Es gibt eine Störung an der Strecke."
+],
+"a": 2,
+"w": "„Es gibt eine Störung an der Strecke“."
+},
+{
+"q": "Herr Braun muss eine neue Fahrkarte kaufen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„ist Ihre Fahrkarte auch in anderen Zügen gültig“."
+},
+{
+"q": "Herr Braun hat im neuen Zug keinen reservierten Platz.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Nur Ihre Reservierung gilt nicht mehr“."
+},
+{
+"q": "Wer wartet auf Herrn Braun am Bahnhof?",
+"o": [
+"Seine Tochter",
+"Seine Frau",
+"Eine Kollegin"
+],
+"a": 0,
+"w": "„Sie holt mich am Bahnhof ab“, nói về con gái."
+}
+],
+"c": [
+[
+"… dass mein Zug nach Hamburg fünfzig Minuten ___ hat.",
+"Verspätung"
+],
+[
+"Ich muss in Hamburg ___, und mein Anschluss fährt um achtzehn Uhr zehn.",
+"umsteigen"
+],
+[
+"Es gibt eine andere ___ über Hannover.",
+"Verbindung"
+],
+[
+"Das ist nur eine halbe Stunde ___ als geplant.",
+"später"
+],
+[
+"Im hinteren Teil finden Sie ___ einen Platz.",
+"bestimmt"
+]
+],
+"au": "m/c13",
+"du": 83,
+"ts": [
+0.3,
+9.22,
+16.55,
+23.73,
+32.9,
+35.31,
+46.54,
+53.01,
+62.36,
+65.23,
+72.92,
+80.61
+]
+},
+{
+"id": "c14",
+"lv": 2,
+"t": "Eine Beschwerde im Hotel",
+"vi": "Cô Albrecht không hài lòng với phòng khách sạn và xuống quầy lễ tân.",
+"topic": "Du lịch",
+"speed": 0.92,
+"w": [
+[
+"sich beschweren",
+"sie beschwert sich",
+"phàn nàn"
+],
+[
+"die Klimaanlage",
+"die Klimaanlagen",
+"điều hòa"
+],
+[
+"der Blick",
+"die Blicke",
+"tầm nhìn"
+],
+[
+"die Baustelle",
+"die Baustellen",
+"công trường xây dựng"
+],
+[
+"der Aufpreis",
+"die Aufpreise",
+"tiền phụ thêm"
+],
+[
+"das Frühstück",
+"die Frühstücke",
+"bữa sáng"
+]
+],
+"a": [
+[
+"Herr Seidel",
+"Guten Abend. Ist mit Ihrem Zimmer alles in Ordnung?"
+],
+[
+"Frau Albrecht",
+"Leider nicht. Ich möchte mich beschweren. Ich habe ein ruhiges Zimmer mit Blick auf das Meer gebucht. Aber vor meinem Fenster ist eine Baustelle!"
+],
+[
+"Herr Seidel",
+"Oh, das tut mir sehr leid. Welche Zimmernummer haben Sie?"
+],
+[
+"Frau Albrecht",
+"Zweihundertvierzehn. Außerdem funktioniert die Klimaanlage nicht. Es ist furchtbar heiß."
+],
+[
+"Herr Seidel",
+"Einen Moment, bitte. Ich schaue nach, ob noch ein anderes Zimmer frei ist. Hm, Zimmer mit Meerblick sind heute leider alle belegt."
+],
+[
+"Frau Albrecht",
+"Das kann doch nicht sein! Ich habe das Zimmer schon vor drei Monaten bezahlt."
+],
+[
+"Herr Seidel",
+"Ich verstehe Ihren Ärger. Ich kann Ihnen Folgendes anbieten: Heute Nacht schlafen Sie in einem ruhigen Zimmer zum Garten. Und morgen ab zwölf Uhr bekommen Sie eine größere Wohnung mit Balkon und Meerblick, ohne Aufpreis."
+],
+[
+"Frau Albrecht",
+"Funktioniert in dem Gartenzimmer wenigstens die Klimaanlage?"
+],
+[
+"Herr Seidel",
+"Ja, die haben wir gestern erst kontrolliert. Und das Frühstück ist für Sie während des ganzen Aufenthalts kostenlos."
+],
+[
+"Frau Albrecht",
+"Gut, damit bin ich einverstanden. Muss ich meine Koffer selbst tragen?"
+],
+[
+"Herr Seidel",
+"Nein, mein Kollege bringt Ihr Gepäck sofort in das neue Zimmer."
+]
+],
+"i": [
+{
+"q": "Was stört Frau Albrecht?",
+"o": [
+"Vor dem Fenster wird gebaut.",
+"Das Bett ist zu klein.",
+"Das Zimmer ist schmutzig."
+],
+"a": 0,
+"w": "„vor meinem Fenster ist eine Baustelle“."
+},
+{
+"q": "In ihrem Zimmer ist es zu warm.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "Điều hòa hỏng: „Es ist furchtbar heiß“."
+},
+{
+"q": "Wo schläft Frau Albrecht in der ersten Nacht?",
+"o": [
+"In einem Zimmer zum Garten",
+"In einem Zimmer mit Meerblick",
+"In einem anderen Hotel"
+],
+"a": 0,
+"w": "„Heute Nacht schlafen Sie in einem ruhigen Zimmer zum Garten“."
+},
+{
+"q": "Für die größere Wohnung muss sie mehr bezahlen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„ohne Aufpreis“: không phải trả thêm."
+},
+{
+"q": "Was bekommt Frau Albrecht außerdem?",
+"o": [
+"Einen Ausflug",
+"Kostenloses Frühstück",
+"Ein Abendessen"
+],
+"a": 1,
+"w": "„das Frühstück ist für Sie während des ganzen Aufenthalts kostenlos“."
+}
+],
+"c": [
+[
+"Ich möchte mich ___.",
+"beschweren"
+],
+[
+"Ich schaue nach, ___ noch ein anderes Zimmer frei ist.",
+"ob"
+],
+[
+"Zimmer mit Meerblick sind heute leider alle ___.",
+"belegt"
+],
+[
+"Ich kann Ihnen Folgendes ___.",
+"anbieten"
+],
+[
+"Gut, damit bin ich ___.",
+"einverstanden"
+]
+],
+"au": "m/c14",
+"du": 85,
+"ts": [
+0.3,
+4.92,
+15.51,
+20.34,
+27.52,
+37.3,
+44.28,
+60.39,
+65.32,
+74.1,
+79.88
+]
+},
+{
+"id": "c15",
+"lv": 2,
+"t": "Berge oder Meer?",
+"vi": "Vợ chồng Paul và Eva bàn kế hoạch đi nghỉ hè.",
+"topic": "Du lịch",
+"speed": 0.92,
+"w": [
+[
+"der Urlaub",
+"die Urlaube",
+"kỳ nghỉ"
+],
+[
+"wandern",
+"er wandert",
+"đi bộ đường dài"
+],
+[
+"die Ferienwohnung",
+"die Ferienwohnungen",
+"căn hộ nghỉ dưỡng"
+],
+[
+"der Strand",
+"die Strände",
+"bãi biển"
+],
+[
+"sich langweilen",
+"er langweilt sich",
+"thấy chán"
+],
+[
+"verbinden",
+"man verbindet",
+"kết hợp"
+]
+],
+"a": [
+[
+"Eva",
+"Paul, wir müssen endlich unseren Sommerurlaub planen. Sonst sind alle günstigen Wohnungen weg."
+],
+[
+"Paul",
+"Stimmt. Ich würde gern wieder in die Berge fahren. Letztes Jahr war das Wandern so schön!"
+],
+[
+"Eva",
+"Für dich vielleicht. Mir haben jeden Abend die Füße wehgetan. Ich möchte dieses Mal ans Meer und einfach nur am Strand liegen."
+],
+[
+"Paul",
+"Zwei Wochen am Strand? Da langweile ich mich nach drei Tagen."
+],
+[
+"Eva",
+"Und wenn wir beides verbinden? Meine Kollegin war auf einer Insel, auf der es Strände und kleine Berge gibt."
+],
+[
+"Paul",
+"Das klingt interessant. Aber müssen wir da nicht fliegen? Das finde ich nicht gut für die Umwelt."
+],
+[
+"Eva",
+"Nein, man fährt mit dem Zug und dann noch zwei Stunden mit dem Schiff."
+],
+[
+"Paul",
+"Okay, das gefällt mir. Wie viel kostet eine Ferienwohnung dort?"
+],
+[
+"Eva",
+"Im August ungefähr neunhundert Euro pro Woche. Im September ist es fast ein Drittel billiger."
+],
+[
+"Paul",
+"Dann lass uns im September fahren. Da ist es auch nicht mehr so voll."
+],
+[
+"Eva",
+"Einverstanden. Ich frage morgen meine Chefin, ob ich in der zweiten Septemberwoche Urlaub bekomme."
+],
+[
+"Paul",
+"Und ich suche heute Abend schon mal eine Wohnung."
+]
+],
+"voice": {
+"Paul": 6,
+"Eva": 2
+},
+"i": [
+{
+"q": "Was hat Eva im letzten Urlaub nicht gefallen?",
+"o": [
+"Das viele Wandern",
+"Das Wetter",
+"Das Essen"
+],
+"a": 0,
+"w": "„Mir haben jeden Abend die Füße wehgetan“."
+},
+{
+"q": "Was denkt Paul über einen Strandurlaub?",
+"o": [
+"Er wird schnell langweilig.",
+"Er ist zu weit.",
+"Er ist zu teuer."
+],
+"a": 0,
+"w": "„Da langweile ich mich nach drei Tagen“."
+},
+{
+"q": "Paul und Eva fliegen auf die Insel.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„man fährt mit dem Zug und dann noch zwei Stunden mit dem Schiff“."
+},
+{
+"q": "Warum möchten sie im September fahren?",
+"o": [
+"Die Kinder haben Ferien.",
+"Es ist billiger und es gibt weniger Leute.",
+"Das Wetter ist besser."
+],
+"a": 1,
+"w": "„fast ein Drittel billiger“ và „nicht mehr so voll“."
+},
+{
+"q": "Eva weiß noch nicht sicher, ob sie im September Urlaub bekommt.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "Mai cô mới hỏi sếp: „Ich frage morgen meine Chefin“."
+}
+],
+"c": [
+[
+"Ich ___ gern wieder in die Berge fahren.",
+"würde"
+],
+[
+"Mir haben jeden Abend die Füße ___.",
+"wehgetan"
+],
+[
+"Und wenn wir beides ___?",
+"verbinden"
+],
+[
+"Dann ___ uns im September fahren.",
+"lass"
+],
+[
+"Ich frage morgen meine Chefin, ob ich in der zweiten Septemberwoche ___ bekomme.",
+"Urlaub"
+]
+],
+"au": "m/c15",
+"du": 88,
+"ts": [
+0.3,
+8.41,
+16.18,
+26.57,
+32.1,
+41.18,
+49.11,
+55.2,
+60.94,
+69.1,
+75.08,
+83.45
+]
+},
+{
+"id": "c16",
+"lv": 2,
+"t": "Der Koffer ist weg",
+"vi": "Anh Santos đến quầy hành lý thất lạc ở sân bay.",
+"topic": "Du lịch",
+"speed": 0.92,
+"w": [
+[
+"der Koffer",
+"die Koffer",
+"va-li"
+],
+[
+"das Gepäck",
+"",
+"hành lý"
+],
+[
+"der Schalter",
+"die Schalter",
+"quầy"
+],
+[
+"das Band",
+"die Bänder",
+"dải băng"
+],
+[
+"liefern",
+"man liefert",
+"giao đến"
+],
+[
+"die Quittung",
+"die Quittungen",
+"hóa đơn, biên lai"
+]
+],
+"a": [
+[
+"Frau Reuter",
+"Guten Abend. Wie kann ich Ihnen helfen?"
+],
+[
+"Herr Santos",
+"Guten Abend. Ich bin gerade aus Lissabon gekommen und habe eine Dreiviertelstunde auf meinen Koffer gewartet. Aber er ist nicht da."
+],
+[
+"Frau Reuter",
+"Das tut mir leid. Haben Sie noch Ihren Gepäckschein?"
+],
+[
+"Herr Santos",
+"Ja, hier bitte."
+],
+[
+"Frau Reuter",
+"Danke. Wie sieht der Koffer denn aus?"
+],
+[
+"Herr Santos",
+"Er ist mittelgroß und dunkelgrün. Am Griff habe ich ein rotes Band festgemacht, damit ich ihn schnell erkenne."
+],
+[
+"Frau Reuter",
+"Einen Moment. Ah, ich sehe es im System. Ihr Koffer ist noch in Lissabon. Er kommt morgen früh mit der ersten Maschine."
+],
+[
+"Herr Santos",
+"Ein Glück! Muss ich dann noch einmal zum Flughafen kommen?"
+],
+[
+"Frau Reuter",
+"Nein, wir liefern ihn morgen zu Ihnen, zwischen zwölf und sechzehn Uhr. Schreiben Sie hier bitte Ihre Adresse und Telefonnummer auf."
+],
+[
+"Herr Santos",
+"Ich wohne im Hotel am Park. Aber morgen um neun habe ich ein wichtiges Gespräch, und mein Anzug ist im Koffer!"
+],
+[
+"Frau Reuter",
+"Das ist natürlich ärgerlich. Sie dürfen sich das Nötigste kaufen. Heben Sie die Quittungen auf, dann bekommen Sie das Geld zurück."
+],
+[
+"Herr Santos",
+"Auch für einen Anzug?"
+],
+[
+"Frau Reuter",
+"Das muss die Fluggesellschaft entscheiden. Rufen Sie dort am besten gleich an. Die Nummer steht auf diesem Blatt."
+]
+],
+"i": [
+{
+"q": "Wo ist der Koffer jetzt?",
+"o": [
+"Im Hotel",
+"Im Flugzeug",
+"In Lissabon"
+],
+"a": 2,
+"w": "„Ihr Koffer ist noch in Lissabon“."
+},
+{
+"q": "Woran erkennt Herr Santos seinen Koffer?",
+"o": [
+"An einem Aufkleber",
+"An der Größe",
+"An einem roten Band"
+],
+"a": 2,
+"w": "„ein rotes Band festgemacht, damit ich ihn schnell erkenne“."
+},
+{
+"q": "Herr Santos muss den Koffer am Flughafen abholen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„wir liefern ihn morgen zu Ihnen“."
+},
+{
+"q": "Warum braucht Herr Santos seinen Koffer so dringend?",
+"o": [
+"Seine Medikamente sind im Koffer.",
+"Er fliegt morgen weiter.",
+"Er hat am Morgen einen wichtigen Termin."
+],
+"a": 2,
+"w": "„morgen um neun habe ich ein wichtiges Gespräch, und mein Anzug ist im Koffer“."
+},
+{
+"q": "Die Fluggesellschaft bezahlt sicher einen neuen Anzug.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Chưa chắc: „Das muss die Fluggesellschaft entscheiden“."
+}
+],
+"c": [
+[
+"… und habe eine Dreiviertelstunde ___ meinen Koffer gewartet.",
+"auf"
+],
+[
+"Am Griff habe ich ein rotes Band festgemacht, ___ ich ihn schnell erkenne.",
+"damit"
+],
+[
+"Er kommt morgen früh mit der ersten ___.",
+"Maschine"
+],
+[
+"Schreiben Sie hier bitte Ihre ___ und Telefonnummer auf.",
+"Adresse"
+],
+[
+"Heben Sie die ___ auf, dann bekommen Sie das Geld zurück.",
+"Quittungen"
+]
+],
+"au": "m/c16",
+"du": 87,
+"ts": [
+0.3,
+3.95,
+13.74,
+18.09,
+20.15,
+23.72,
+32.24,
+41.61,
+47.1,
+56.92,
+65.53,
+75.31,
+77.74
+]
+},
+{
+"id": "c17",
+"lv": 2,
+"t": "Anmeldung zum Deutschkurs",
+"vi": "Cô Rossi đăng ký khóa học tiếng Đức ở một trường ngoại ngữ.",
+"topic": "Học tập",
+"speed": 0.92,
+"w": [
+[
+"der Kurs",
+"die Kurse",
+"khóa học"
+],
+[
+"der Einstufungstest",
+"die Einstufungstests",
+"bài kiểm tra xếp lớp"
+],
+[
+"die Gebühr",
+"die Gebühren",
+"lệ phí"
+],
+[
+"die Rate",
+"die Raten",
+"khoản trả góp"
+],
+[
+"das Lehrbuch",
+"die Lehrbücher",
+"giáo trình"
+],
+[
+"der Teilnehmer",
+"die Teilnehmer",
+"người tham gia"
+]
+],
+"a": [
+[
+"Herr Kern",
+"Sprachschule am Markt, guten Tag. Mein Name ist Kern."
+],
+[
+"Frau Rossi",
+"Guten Tag. Ich möchte mich für einen Deutschkurs anmelden. In Italien habe ich schon Deutsch gelernt, bis A zwei."
+],
+[
+"Herr Kern",
+"Schön. Wie lange ist das her?"
+],
+[
+"Frau Rossi",
+"Etwa drei Jahre. Ich habe leider viel vergessen."
+],
+[
+"Herr Kern",
+"Dann machen Sie am besten zuerst einen Einstufungstest. Der dauert dreißig Minuten und kostet nichts. Danach wissen wir, welcher Kurs für Sie passt."
+],
+[
+"Frau Rossi",
+"Gut. Wann finden die Kurse statt? Ich arbeite nämlich bis siebzehn Uhr."
+],
+[
+"Herr Kern",
+"Wir haben Abendkurse, montags und mittwochs von achtzehn bis zwanzig Uhr dreißig. Der nächste beginnt am zweiten Mai."
+],
+[
+"Frau Rossi",
+"Das passt mir gut. Wie viele Leute sind in einer Gruppe?"
+],
+[
+"Herr Kern",
+"Höchstens zwölf Teilnehmer. Der Kurs dauert drei Monate und kostet vierhundertzwanzig Euro. Das Lehrbuch müssen Sie selbst kaufen."
+],
+[
+"Frau Rossi",
+"Das ist viel Geld auf einmal. Kann ich auch in Raten zahlen?"
+],
+[
+"Herr Kern",
+"Ja, in drei Raten, jeweils am Anfang des Monats."
+],
+[
+"Frau Rossi",
+"Super. Wann kann ich den Test machen?"
+],
+[
+"Herr Kern",
+"Diesen Donnerstag oder Freitag, immer um sechzehn Uhr. Oder Sie machen ihn online von zu Hause."
+],
+[
+"Frau Rossi",
+"Dann mache ich ihn lieber online. Um sechzehn Uhr bin ich ja noch bei der Arbeit."
+]
+],
+"i": [
+{
+"q": "Frau Rossi hat vor drei Jahren zum letzten Mal Deutsch gelernt.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Etwa drei Jahre“, trả lời câu hỏi việc học đã cách đây bao lâu."
+},
+{
+"q": "Was soll Frau Rossi zuerst machen?",
+"o": [
+"Ein Buch kaufen",
+"Einen Test machen",
+"Die Gebühr bezahlen"
+],
+"a": 1,
+"w": "„zuerst einen Einstufungstest“."
+},
+{
+"q": "Wann ist der Kurs?",
+"o": [
+"Am Wochenende",
+"Jeden Vormittag",
+"Am Abend, zweimal pro Woche"
+],
+"a": 2,
+"w": "„montags und mittwochs von achtzehn bis zwanzig Uhr dreißig“."
+},
+{
+"q": "Das Lehrbuch ist im Preis enthalten.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Das Lehrbuch müssen Sie selbst kaufen“."
+},
+{
+"q": "Warum macht Frau Rossi den Test online?",
+"o": [
+"Sie wohnt weit weg.",
+"Das ist billiger.",
+"Sie arbeitet zu der Zeit noch."
+],
+"a": 2,
+"w": "„Um sechzehn Uhr bin ich ja noch bei der Arbeit“."
+}
+],
+"c": [
+[
+"Ich möchte mich ___ einen Deutschkurs anmelden.",
+"für"
+],
+[
+"Ich habe leider viel ___.",
+"vergessen"
+],
+[
+"Danach wissen wir, ___ Kurs für Sie passt.",
+"welcher"
+],
+[
+"Höchstens zwölf ___.",
+"Teilnehmer"
+],
+[
+"Kann ich auch in ___ zahlen?",
+"Raten"
+]
+],
+"au": "m/c17",
+"du": 90,
+"ts": [
+0.3,
+5.34,
+13.99,
+17.19,
+21.6,
+32.63,
+38.8,
+47.73,
+52.68,
+62.62,
+67.62,
+71.89,
+75.56,
+83.12
+]
+},
+{
+"id": "c18",
+"lv": 2,
+"t": "Zusammen für die Prüfung lernen",
+"vi": "Linh và Max cùng học một lớp và chuẩn bị thi.",
+"topic": "Học tập",
+"speed": 0.92,
+"w": [
+[
+"die Prüfung",
+"die Prüfungen",
+"kỳ thi"
+],
+[
+"durchfallen",
+"er fällt durch",
+"thi trượt"
+],
+[
+"die Lerngruppe",
+"die Lerngruppen",
+"nhóm học"
+],
+[
+"wiederholen",
+"sie wiederholt",
+"ôn lại"
+],
+[
+"die Zusammenfassung",
+"die Zusammenfassungen",
+"bản tóm tắt"
+],
+[
+"sich konzentrieren",
+"er konzentriert sich",
+"tập trung"
+]
+],
+"a": [
+[
+"Max",
+"Hey Linh, wie läuft es mit dem Lernen? In drei Wochen ist schon die Prüfung."
+],
+[
+"Linh",
+"Hallo Max. Ehrlich gesagt nicht so gut. Ich lerne jeden Tag bis Mitternacht, aber am nächsten Morgen habe ich die Hälfte wieder vergessen."
+],
+[
+"Max",
+"Das ging mir im letzten Jahr auch so. Ich bin sogar durchgefallen."
+],
+[
+"Linh",
+"Wirklich? Das wusste ich nicht. Und was machst du jetzt anders?"
+],
+[
+"Max",
+"Ich lerne nie länger als eine Dreiviertelstunde am Stück. Dann mache ich zehn Minuten Pause und gehe kurz raus. So kann ich mich viel besser konzentrieren."
+],
+[
+"Linh",
+"Hm, das könnte ich auch versuchen. Zu Hause lenkt mich außerdem mein Handy ab."
+],
+[
+"Max",
+"Dann komm doch in unsere Lerngruppe. Wir treffen uns montags und donnerstags in der Bibliothek. Die Handys bleiben in der Tasche."
+],
+[
+"Linh",
+"Wie viele seid ihr denn?"
+],
+[
+"Max",
+"Bis jetzt drei. Jeder bereitet ein Thema vor und erklärt es den anderen. Wenn man etwas erklären muss, versteht man es selbst viel besser."
+],
+[
+"Linh",
+"Das gefällt mir. Ich habe schon eine Zusammenfassung zum Thema Statistik geschrieben."
+],
+[
+"Max",
+"Perfekt! Genau das versteht bei uns niemand. Kommst du am Donnerstag um vier?"
+],
+[
+"Linh",
+"Um vier habe ich noch Sport. Aber um fünf könnte ich da sein."
+],
+[
+"Max",
+"Kein Problem, dann fangen wir mit einem anderen Thema an, und du kommst später dazu."
+]
+],
+"voice": {
+"Linh": 3,
+"Max": 5
+},
+"i": [
+{
+"q": "Welches Problem hat Linh?",
+"o": [
+"Sie vergisst schnell, was sie gelernt hat.",
+"Sie versteht den Lehrer nicht.",
+"Sie hat keine Zeit zum Lernen."
+],
+"a": 0,
+"w": "„am nächsten Morgen habe ich die Hälfte wieder vergessen“."
+},
+{
+"q": "Max hat die Prüfung im letzten Jahr nicht bestanden.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Ich bin sogar durchgefallen“."
+},
+{
+"q": "Wie lernt Max jetzt?",
+"o": [
+"Immer allein",
+"Mit regelmäßigen Pausen",
+"Nur in der Nacht"
+],
+"a": 1,
+"w": "Học không quá 45 phút một lần, rồi „zehn Minuten Pause“."
+},
+{
+"q": "Was macht man in der Lerngruppe?",
+"o": [
+"Man lernt mit dem Handy.",
+"Man schreibt gemeinsam Tests.",
+"Man erklärt den anderen ein Thema."
+],
+"a": 2,
+"w": "„Jeder bereitet ein Thema vor und erklärt es den anderen“."
+},
+{
+"q": "Linh kommt am Donnerstag um vier Uhr.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Lúc 4 giờ cô có giờ thể thao, „um fünf könnte ich da sein“."
+}
+],
+"c": [
+[
+"Wie ___ es mit dem Lernen?",
+"läuft"
+],
+[
+"So kann ich mich viel besser ___.",
+"konzentrieren"
+],
+[
+"Zu Hause lenkt mich außerdem mein Handy ___.",
+"ab"
+],
+[
+"Wenn man etwas erklären muss, ___ man es selbst viel besser.",
+"versteht"
+],
+[
+"Kein Problem, dann ___ wir mit einem anderen Thema an.",
+"fangen"
+]
+],
+"au": "m/c18",
+"du": 95,
+"ts": [
+0.3,
+6.96,
+16.36,
+22.16,
+27.01,
+39.33,
+45.32,
+55.69,
+58.09,
+69.21,
+75.51,
+83.2,
+88.34
+]
+},
+{
+"id": "c19",
+"lv": 2,
+"t": "Ausbildung oder Studium?",
+"vi": "Tom nói chuyện với cô tư vấn hướng nghiệp ở trường.",
+"topic": "Học tập, công việc",
+"speed": 0.92,
+"w": [
+[
+"die Ausbildung",
+"die Ausbildungen",
+"đào tạo nghề"
+],
+[
+"das Abitur",
+"",
+"bằng tốt nghiệp trung học (để vào đại học)"
+],
+[
+"das Praktikum",
+"die Praktika",
+"kỳ thực tập"
+],
+[
+"der Betrieb",
+"die Betriebe",
+"doanh nghiệp, xưởng"
+],
+[
+"herausfinden",
+"er findet heraus",
+"tìm hiểu ra"
+],
+[
+"die Berufsschule",
+"die Berufsschulen",
+"trường dạy nghề"
+]
+],
+"a": [
+[
+"Frau Hoffmann",
+"Hallo Tom, setz dich. Du machst im Mai dein Abitur, richtig? Weißt du schon, was du danach machen möchtest?"
+],
+[
+"Tom",
+"Nein, und das ist mein Problem. Meine Eltern möchten, dass ich studiere. Aber ich habe keine Lust, noch einmal jahrelang nur zu lernen."
+],
+[
+"Frau Hoffmann",
+"Was machst du denn gern in deiner Freizeit?"
+],
+[
+"Tom",
+"Ich baue Möbel. Letzten Winter habe ich einen Tisch für meine Schwester gemacht. Das war toll, weil man am Ende sieht, was man geschafft hat."
+],
+[
+"Frau Hoffmann",
+"Dann wäre vielleicht eine Ausbildung als Tischler etwas für dich. Man arbeitet im Betrieb, besucht außerdem die Berufsschule und verdient von Anfang an Geld."
+],
+[
+"Tom",
+"Das klingt gut. Aber kann ich später trotzdem noch studieren?"
+],
+[
+"Frau Hoffmann",
+"Natürlich. Mit dem Abitur kannst du das jederzeit. Viele machen zuerst eine Ausbildung und studieren danach zum Beispiel Architektur."
+],
+[
+"Tom",
+"Das muss ich meinen Eltern erzählen! Und wie finde ich heraus, ob mir der Beruf wirklich gefällt?"
+],
+[
+"Frau Hoffmann",
+"Mach doch in den Osterferien ein Praktikum. Ich kenne eine kleine Tischlerei hier in der Nähe. Die Chefin nimmt gern Schüler."
+],
+[
+"Tom",
+"Super! Soll ich dort eine Bewerbung hinschicken?"
+],
+[
+"Frau Hoffmann",
+"Nein, geh lieber persönlich vorbei. Das macht einen besseren Eindruck."
+]
+],
+"voice": {
+"Tom": 8
+},
+"i": [
+{
+"q": "Was wünschen sich Toms Eltern?",
+"o": [
+"Er soll studieren.",
+"Er soll sofort Geld verdienen.",
+"Er soll Möbel bauen."
+],
+"a": 0,
+"w": "„Meine Eltern möchten, dass ich studiere“."
+},
+{
+"q": "Was gefällt Tom am Möbelbauen?",
+"o": [
+"Man verdient viel.",
+"Man sieht am Ende ein Ergebnis.",
+"Man arbeitet allein."
+],
+"a": 1,
+"w": "„weil man am Ende sieht, was man geschafft hat“."
+},
+{
+"q": "In der Ausbildung bekommt man am Anfang kein Geld.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„verdient von Anfang an Geld“."
+},
+{
+"q": "Nach der Ausbildung könnte Tom noch studieren.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Mit dem Abitur kannst du das jederzeit“."
+},
+{
+"q": "Wie soll Tom nach dem Praktikum fragen?",
+"o": [
+"Per E-Mail",
+"Am Telefon",
+"Direkt in der Tischlerei"
+],
+"a": 2,
+"w": "„geh lieber persönlich vorbei“."
+}
+],
+"c": [
+[
+"Meine Eltern möchten, dass ich ___.",
+"studiere"
+],
+[
+"Man arbeitet im Betrieb, besucht außerdem die ___ und verdient von Anfang an Geld.",
+"Berufsschule"
+],
+[
+"Aber kann ich später ___ noch studieren?",
+"trotzdem"
+],
+[
+"Mach doch in den Osterferien ein ___.",
+"Praktikum"
+],
+[
+"Das macht einen besseren ___.",
+"Eindruck"
+]
+],
+"au": "m/c19",
+"du": 88,
+"ts": [
+0.3,
+8.84,
+19.03,
+22.61,
+32.57,
+44.09,
+49.38,
+59.74,
+68.18,
+77.6,
+82.3
+]
+},
+{
+"id": "c20",
+"lv": 2,
+"t": "Der erste Tag im Büro",
+"vi": "Cô Haas đón nhân viên mới là anh Yilmaz trong ngày làm việc đầu tiên.",
+"topic": "Công việc",
+"speed": 0.92,
+"w": [
+[
+"die Technik",
+"",
+"bộ phận kỹ thuật"
+],
+[
+"das Passwort",
+"die Passwörter",
+"mật khẩu"
+],
+[
+"die Kantine",
+"die Kantinen",
+"nhà ăn của công ty"
+],
+[
+"die Überstunde",
+"die Überstunden",
+"giờ làm thêm"
+],
+[
+"die Besprechung",
+"die Besprechungen",
+"cuộc họp"
+],
+[
+"duzen",
+"man duzt",
+"xưng hô thân mật (du)"
+]
+],
+"a": [
+[
+"Frau Haas",
+"Guten Morgen, Sie müssen Herr Yilmaz sein. Herzlich willkommen! Ich bin Julia Haas und zeige Ihnen heute alles."
+],
+[
+"Herr Yilmaz",
+"Guten Morgen, Frau Haas. Vielen Dank."
+],
+[
+"Frau Haas",
+"Hier im Büro duzen wir uns übrigens alle. Ist das für Sie in Ordnung?"
+],
+[
+"Herr Yilmaz",
+"Ja, gern. Ich heiße Kerem."
+],
+[
+"Frau Haas",
+"Prima, ich bin Julia. Also, Kerem, das hier ist dein Schreibtisch. Der Computer ist schon fertig, aber dein Passwort bekommst du erst am Nachmittag von der Technik."
+],
+[
+"Herr Yilmaz",
+"Okay. Wann beginnt hier normalerweise die Arbeit?"
+],
+[
+"Frau Haas",
+"Du kannst zwischen sieben und neun Uhr anfangen. Wichtig ist nur, dass du von zehn bis fünfzehn Uhr da bist. Dann finden nämlich die Besprechungen statt."
+],
+[
+"Herr Yilmaz",
+"Das ist praktisch, denn ich muss meinen Sohn morgens in den Kindergarten bringen."
+],
+[
+"Frau Haas",
+"Das machen hier viele so. Mittags gehen wir meistens zusammen in die Kantine. Das Essen ist gut und kostet nur fünf Euro. Heute lade ich dich ein."
+],
+[
+"Herr Yilmaz",
+"Oh, das ist nett! Muss man hier oft Überstunden machen?"
+],
+[
+"Frau Haas",
+"Selten. Nur im Dezember haben wir sehr viel zu tun. Dafür kannst du im Januar mehr freinehmen."
+],
+[
+"Herr Yilmaz",
+"Klingt fair. Und wen frage ich, wenn ich Hilfe brauche?"
+],
+[
+"Frau Haas",
+"In den ersten Wochen immer mich. Ich sitze direkt nebenan."
+]
+],
+"i": [
+{
+"q": "Die Kollegen sagen „du“ zueinander.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Hier im Büro duzen wir uns übrigens alle“."
+},
+{
+"q": "Wann kann Kerem am Computer arbeiten?",
+"o": [
+"Am Nachmittag",
+"Am nächsten Tag",
+"Sofort"
+],
+"a": 0,
+"w": "Mật khẩu có vào buổi chiều: „erst am Nachmittag“."
+},
+{
+"q": "Wann müssen alle im Büro sein?",
+"o": [
+"Bis siebzehn Uhr",
+"Von zehn bis fünfzehn Uhr",
+"Ab sieben Uhr"
+],
+"a": 1,
+"w": "„dass du von zehn bis fünfzehn Uhr da bist“."
+},
+{
+"q": "In der Firma macht man das ganze Jahr viele Überstunden.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Selten. Nur im Dezember haben wir sehr viel zu tun“."
+},
+{
+"q": "Wen soll Kerem am Anfang fragen?",
+"o": [
+"Julia",
+"Die Technik",
+"Den Chef"
+],
+"a": 0,
+"w": "„In den ersten Wochen immer mich“, người nói là Julia Haas."
+}
+],
+"c": [
+[
+"Der Computer ist schon fertig, aber dein ___ bekommst du erst am Nachmittag von der Technik.",
+"Passwort"
+],
+[
+"Du kannst zwischen sieben und neun Uhr ___.",
+"anfangen"
+],
+[
+"Ich muss meinen Sohn morgens in den Kindergarten ___.",
+"bringen"
+],
+[
+"Muss man hier oft ___ machen?",
+"Überstunden"
+],
+[
+"Nur im ___ haben wir sehr viel zu tun.",
+"Dezember"
+]
+],
+"au": "m/c20",
+"du": 90,
+"ts": [
+0.3,
+9.93,
+13.77,
+19.69,
+22.71,
+34.74,
+39.41,
+50.71,
+56.85,
+67.66,
+73.02,
+80.75,
+85.36
+]
+},
+{
+"id": "b2",
+"lv": 3,
+"t": "Führung für neue Auszubildende",
+"vi": "Dạng Hören Teil 2. Bạn là học viên điều dưỡng mới và dự buổi giới thiệu bệnh viện. Trong bài thi chỉ được nghe một lần.",
+"topic": "Sức khỏe, công việc",
+"speed": 1.0,
+"w": [
+[
+"die Pflege",
+"",
+"điều dưỡng, chăm sóc"
+],
+[
+"die Station",
+"die Stationen",
+"khoa, khu điều trị"
+],
+[
+"die Schicht",
+"die Schichten",
+"ca làm việc"
+],
+[
+"der Dienstplan",
+"die Dienstpläne",
+"lịch trực"
+],
+[
+"die Notaufnahme",
+"die Notaufnahmen",
+"khoa cấp cứu"
+],
+[
+"das Wohnheim",
+"die Wohnheime",
+"ký túc xá"
+]
+],
+"a": [
+[
+"Frau Conrad",
+"Guten Morgen und herzlich willkommen im Stadtkrankenhaus! Ich heiße Birgit Conrad und bin für die Auszubildenden in der Pflege verantwortlich. Vor zwanzig Jahren stand ich selbst genau hier, wo Sie jetzt stehen, und war schrecklich aufgeregt. Sie müssen also keine Angst haben, wenn heute noch alles neu und kompliziert ist."
+],
+[
+"Frau Conrad",
+"Zuerst ein paar Worte zum Ablauf der Ausbildung. In den ersten sechs Wochen sind Sie nur in der Schule, die gleich hinter dem Parkplatz liegt. Erst danach beginnen Sie mit der Arbeit auf den Stationen. Sie wechseln alle drei Monate die Abteilung, damit Sie möglichst viele Bereiche kennenlernen."
+],
+[
+"Frau Conrad",
+"Viele fragen mich nach den Arbeitszeiten. Ja, es gibt Schichten, auch am Wochenende. Im ersten Jahr arbeiten Sie aber nur am Tag. Nachtdienste machen Sie erst später und nie allein. Ihren Dienstplan bekommen Sie immer vier Wochen vorher. Wenn Sie an einem bestimmten Tag freihaben möchten, sagen Sie bitte früh genug Bescheid."
+],
+[
+"Frau Conrad",
+"Einige von Ihnen haben mir geschrieben, weil sie noch kein Zimmer gefunden haben. Unser Wohnheim ist im Moment leider voll. Es gibt aber eine Liste mit privaten Vermietern, die gern an unsere Auszubildenden vermieten. Diese Liste bekommen Sie nachher im Büro im ersten Stock."
+],
+[
+"Frau Conrad",
+"Jetzt machen wir einen Rundgang durch das Haus. In der Notaufnahme müssen wir leise sein und dürfen nicht stehen bleiben. Fotografieren ist im ganzen Krankenhaus verboten, denn wir müssen die Patienten schützen. Zum Schluss treffen wir uns in der Cafeteria. Dort warten einige Auszubildende aus dem zweiten Jahr auf Sie. Fragen Sie sie alles, was Sie mich vielleicht nicht fragen möchten!"
+]
+],
+"voice": {
+"Frau Conrad": 4
+},
+"i": [
+{
+"q": "Frau Conrad …",
+"o": [
+"hat früher selbst dort angefangen.",
+"arbeitet als Ärztin.",
+"ist neu im Krankenhaus."
+],
+"a": 0,
+"w": "„Vor zwanzig Jahren stand ich selbst genau hier“: chính cô cũng bắt đầu ở đây."
+},
+{
+"q": "In den ersten sechs Wochen …",
+"o": [
+"arbeiten die Auszubildenden auf einer Station.",
+"haben sie nur Unterricht.",
+"lernen sie alle Abteilungen kennen."
+],
+"a": 1,
+"w": "„In den ersten sechs Wochen sind Sie nur in der Schule“. Sau đó mới xuống các khoa."
+},
+{
+"q": "Im ersten Jahr müssen die Auszubildenden …",
+"o": [
+"nicht am Wochenende arbeiten.",
+"jeden Samstag arbeiten.",
+"nicht in der Nacht arbeiten."
+],
+"a": 2,
+"w": "„Im ersten Jahr arbeiten Sie aber nur am Tag“. Cuối tuần thì vẫn có ca."
+},
+{
+"q": "Wer noch ein Zimmer sucht, …",
+"o": [
+"soll Frau Conrad schreiben.",
+"bekommt eine Liste mit Vermietern.",
+"kann sofort ins Wohnheim ziehen."
+],
+"a": 1,
+"w": "Ký túc xá đã đầy, nhưng có „eine Liste mit privaten Vermietern“."
+},
+{
+"q": "Während des Rundgangs darf man …",
+"o": [
+"die Patienten besuchen.",
+"keine Fotos machen.",
+"in der Notaufnahme nicht sprechen."
+],
+"a": 1,
+"w": "„Fotografieren ist im ganzen Krankenhaus verboten“. Ở khoa cấp cứu chỉ cần nói khẽ („leise“)."
+}
+],
+"c": [
+[
+"Sie wechseln alle drei Monate die ___, damit Sie möglichst viele Bereiche kennenlernen.",
+"Abteilung"
+],
+[
+"Ihren ___ bekommen Sie immer vier Wochen vorher.",
+"Dienstplan"
+],
+[
+"Unser ___ ist im Moment leider voll.",
+"Wohnheim"
+],
+[
+"Fotografieren ist im ganzen Krankenhaus ___.",
+"verboten"
+],
+[
+"Wir müssen die Patienten ___.",
+"schützen"
+]
+],
+"au": "m/b2",
+"du": 110,
+"ts": [
+0.3,
+23.11,
+42.17,
+64.79,
+83.04
+]
+},
+{
+"id": "b3",
+"lv": 3,
+"t": "Informationen zum Auslandssemester",
+"vi": "Dạng Hören Teil 2. Bạn dự buổi thông tin về học kỳ ở nước ngoài tại trường đại học. Trong bài thi chỉ được nghe một lần.",
+"topic": "Học tập",
+"speed": 1.0,
+"w": [
+[
+"das Auslandssemester",
+"die Auslandssemester",
+"học kỳ ở nước ngoài"
+],
+[
+"die Frist",
+"die Fristen",
+"thời hạn"
+],
+[
+"der Lebenslauf",
+"die Lebensläufe",
+"sơ yếu lý lịch"
+],
+[
+"die Studiengebühren",
+"",
+"học phí"
+],
+[
+"anerkennen",
+"man erkennt an",
+"công nhận"
+],
+[
+"der Zeitpunkt",
+"die Zeitpunkte",
+"thời điểm"
+]
+],
+"a": [
+[
+"Herr Winter",
+"Guten Tag, liebe Studierende! Ich bin Martin Winter vom Büro für Internationales. Schön, dass so viele gekommen sind, obwohl draußen die Sonne scheint. In den nächsten zwanzig Minuten erkläre ich Ihnen, wie Sie ein Semester im Ausland verbringen können."
+],
+[
+"Herr Winter",
+"Die wichtigste Frage zuerst: Wann ist der richtige Zeitpunkt? Theoretisch können Sie schon ab dem dritten Semester gehen. Aus meiner Erfahrung empfehle ich aber das fünfte. Dann haben Sie die schwierigsten Prüfungen hinter sich und wissen besser, was Sie fachlich interessiert."
+],
+[
+"Herr Winter",
+"Unsere Universität hat ungefähr sechzig Partner in ganz Europa. Dort zahlen Sie keine Studiengebühren. Wer lieber an eine andere Hochschule möchte, darf das natürlich, muss sich dann aber um alles selbst kümmern. Das kostet Zeit und oft auch Geld."
+],
+[
+"Herr Winter",
+"Viele von Ihnen haben Angst, dass ihre Sprachkenntnisse nicht reichen. Machen Sie sich keine Sorgen: An den meisten Partneruniversitäten gibt es Kurse auf Englisch, und die Universität bietet vor der Abreise kostenlose Sprachkurse an. Sie müssen die Landessprache also nicht perfekt können."
+],
+[
+"Herr Winter",
+"Nun zur Bewerbung. Die Frist für das nächste Wintersemester endet am fünfzehnten Februar. Sie brauchen einen Lebenslauf, eine Liste Ihrer Noten und einen Brief, in dem Sie Ihre Gründe erklären. Glauben Sie mir: Dieser Brief ist wichtiger als die Noten, denn wir möchten verstehen, was Sie vorhaben."
+],
+[
+"Herr Winter",
+"Und noch ein Tipp. Klären Sie vor der Reise mit Ihren Professoren, welche Kurse später anerkannt werden. Letztes Jahr hat das eine Studentin vergessen, und sie musste zwei Prüfungen noch einmal machen. Das ist wirklich ärgerlich."
+],
+[
+"Herr Winter",
+"So, jetzt berichtet Aylin von ihrer Zeit in Portugal. Ihre Fragen beantworten wir danach gemeinsam."
+]
+],
+"voice": {
+"Herr Winter": 6
+},
+"i": [
+{
+"q": "Herr Winter findet, man sollte …",
+"o": [
+"sofort im ersten Jahr ins Ausland gehen.",
+"erst nach dem Studium ins Ausland gehen.",
+"im fünften Semester ins Ausland gehen."
+],
+"a": 2,
+"w": "Từ học kỳ ba đã đi được, nhưng ông khuyên: „Aus meiner Erfahrung empfehle ich aber das fünfte“."
+},
+{
+"q": "An den Partneruniversitäten …",
+"o": [
+"muss man alles selbst organisieren.",
+"ist das Studium kostenlos.",
+"gibt es nur sechzig Plätze."
+],
+"a": 1,
+"w": "„Dort zahlen Sie keine Studiengebühren“. 60 là số trường đối tác, không phải số chỗ."
+},
+{
+"q": "Vor der Reise kann man …",
+"o": [
+"Geld für einen Sprachkurs bekommen.",
+"eine Sprachprüfung machen.",
+"an der Universität kostenlos eine Sprache lernen."
+],
+"a": 2,
+"w": "„die Universität bietet vor der Abreise kostenlose Sprachkurse an“."
+},
+{
+"q": "Bei der Bewerbung ist besonders wichtig, …",
+"o": [
+"dass man sehr gute Noten hat.",
+"dass man schon im Ausland war.",
+"dass man seine Gründe gut erklärt."
+],
+"a": 2,
+"w": "„Dieser Brief ist wichtiger als die Noten“; đó là thư nêu lý do."
+},
+{
+"q": "Eine Studentin musste Prüfungen wiederholen, weil …",
+"o": [
+"sie zu wenig gelernt hatte.",
+"sie vorher nicht mit ihren Professoren gesprochen hatte.",
+"sie zu spät zurückgekommen ist."
+],
+"a": 1,
+"w": "Cô quên hỏi trước các giáo sư môn nào được công nhận: „Letztes Jahr hat das eine Studentin vergessen“."
+}
+],
+"c": [
+[
+"Theoretisch können Sie schon ___ dem dritten Semester gehen.",
+"ab"
+],
+[
+"… muss sich dann aber um alles selbst ___.",
+"kümmern"
+],
+[
+"Die ___ für das nächste Wintersemester endet am fünfzehnten Februar.",
+"Frist"
+],
+[
+"Dieser Brief ist ___ als die Noten.",
+"wichtiger"
+],
+[
+"Klären Sie vor der Reise mit Ihren Professoren, welche Kurse später ___ werden.",
+"anerkannt"
+]
+],
+"au": "m/b3",
+"du": 119,
+"ts": [
+0.3,
+18.28,
+37.56,
+54.58,
+75.12,
+96.15,
+112.1
+]
+},
+{
+"id": "b4",
+"lv": 3,
+"t": "Besuch in einem Wohnprojekt",
+"vi": "Dạng Hören Teil 2. Bạn tham quan một dự án nhà ở nhiều thế hệ. Trong bài thi chỉ được nghe một lần.",
+"topic": "Nhà ở",
+"speed": 1.0,
+"w": [
+[
+"die Generation",
+"die Generationen",
+"thế hệ"
+],
+[
+"gemeinsam",
+"",
+"chung, cùng nhau"
+],
+[
+"der Bewohner",
+"die Bewohner",
+"cư dân"
+],
+[
+"die Werkstatt",
+"die Werkstätten",
+"xưởng"
+],
+[
+"gegenseitig",
+"",
+"lẫn nhau"
+],
+[
+"die Warteliste",
+"die Wartelisten",
+"danh sách chờ"
+]
+],
+"a": [
+[
+"Frau Arnold",
+"Hallo zusammen und willkommen im Haus Lindenhof! Mein Name ist Gisela Arnold, ich bin einundsiebzig und wohne seit dem ersten Tag hier. Als mein Mann gestorben ist, war mir unser altes Haus viel zu groß und zu still. Meine Tochter hat mir dann von diesem Projekt erzählt, und ich habe es nie bereut."
+],
+[
+"Frau Arnold",
+"Was ist bei uns anders als in einem normalen Mietshaus? Hier leben fünfunddreißig Menschen, die jüngste Bewohnerin ist vier Monate alt, der älteste neunundachtzig Jahre. Jeder hat eine eigene Wohnung mit Küche und Bad. Darauf legen wir großen Wert, denn alle brauchen einen Ort für sich."
+],
+[
+"Frau Arnold",
+"Trotzdem machen wir vieles gemeinsam. Hier rechts sehen Sie die Werkstatt, und dahinter liegt der große Gemeinschaftsraum. Dort kochen wir jeden Mittwoch zusammen. Man muss nicht mitmachen, aber die meisten kommen gern."
+],
+[
+"Frau Arnold",
+"Das Wichtigste ist, dass wir uns gegenseitig helfen. Ich hole zum Beispiel zweimal in der Woche die Zwillinge aus dem zweiten Stock von der Schule ab. Dafür trägt mir ihr Vater die schweren Getränkekisten nach oben. Feste Regeln haben wir dafür nicht, das funktioniert einfach so."
+],
+[
+"Frau Arnold",
+"Natürlich gibt es auch mal Streit, meistens wegen der Fahrräder im Flur. Einmal im Monat setzen wir uns deshalb zusammen und sprechen über alle Probleme. Entscheidungen treffen wir nur, wenn alle zustimmen können. Das dauert manchmal lange, aber am Ende sind alle zufrieden."
+],
+[
+"Frau Arnold",
+"Vielleicht möchten Sie jetzt auch hier einziehen? Zurzeit ist leider keine Wohnung frei, und auf der Warteliste stehen schon vierzig Personen. In der Nachbarstadt wird aber gerade ein ähnliches Haus gebaut. Informationen darüber finden Sie auf dem Tisch am Eingang. So, und nun zeige ich Ihnen den Garten."
+]
+],
+"voice": {
+"Frau Arnold": 0
+},
+"i": [
+{
+"q": "Frau Arnold ist in das Haus gezogen, weil …",
+"o": [
+"ihr altes Haus zu teuer war.",
+"sie in der Nähe ihrer Tochter leben wollte.",
+"sie sich in ihrem alten Haus allein gefühlt hat."
+],
+"a": 2,
+"w": "Chồng mất, ngôi nhà cũ „viel zu groß und zu still“. Con gái chỉ là người kể cho bà về dự án."
+},
+{
+"q": "Die Bewohner …",
+"o": [
+"haben alle eine eigene Wohnung.",
+"sind alle über sechzig.",
+"teilen sich eine Küche."
+],
+"a": 0,
+"w": "„Jeder hat eine eigene Wohnung mit Küche und Bad“."
+},
+{
+"q": "Am Mittwoch …",
+"o": [
+"kann man zusammen kochen.",
+"müssen alle in der Werkstatt helfen.",
+"gibt es eine Besprechung."
+],
+"a": 0,
+"w": "„Dort kochen wir jeden Mittwoch zusammen“, không bắt buộc."
+},
+{
+"q": "Frau Arnold hilft einer Familie. Sie …",
+"o": [
+"holt die Kinder von der Schule ab.",
+"passt am Abend auf das Baby auf.",
+"trägt die Einkäufe nach oben."
+],
+"a": 0,
+"w": "„Ich hole zum Beispiel zweimal in der Woche die Zwillinge … von der Schule ab“. Người mang đồ nặng là bố của hai bé."
+},
+{
+"q": "Wer so wohnen möchte, …",
+"o": [
+"kann nächsten Monat einziehen.",
+"soll sich auf die Warteliste setzen.",
+"kann sich über ein neues Haus in einer anderen Stadt informieren."
+],
+"a": 2,
+"w": "Hiện không còn chỗ, nhưng ở thành phố bên „wird aber gerade ein ähnliches Haus gebaut“."
+}
+],
+"c": [
+[
+"Als mein Mann ___ ist, war mir unser altes Haus viel zu groß und zu still.",
+"gestorben"
+],
+[
+"Man ___ nicht mitmachen, aber die meisten kommen gern.",
+"muss"
+],
+[
+"Das Wichtigste ist, dass wir uns ___ helfen.",
+"gegenseitig"
+],
+[
+"Entscheidungen treffen wir nur, wenn alle ___ können.",
+"zustimmen"
+],
+[
+"Auf der ___ stehen schon vierzig Personen.",
+"Warteliste"
+]
+],
+"au": "m/b4",
+"du": 117,
+"ts": [
+0.3,
+21.46,
+41.19,
+56.17,
+75.81,
+94.91
+]
+},
+{
+"id": "b5",
+"lv": 3,
+"t": "Zurück aus dem Wanderurlaub",
+"vi": "Dạng Hören Teil 3. Bạn nghe hai người bạn nói chuyện trên xe buýt. Trong bài thi chỉ được nghe một lần.",
+"topic": "Du lịch",
+"speed": 1.0,
+"w": [
+[
+"die Hütte",
+"die Hütten",
+"nhà nghỉ trên núi"
+],
+[
+"die Aussicht",
+"die Aussichten",
+"khung cảnh nhìn từ trên cao"
+],
+[
+"das Gewitter",
+"die Gewitter",
+"giông bão"
+],
+[
+"der Muskelkater",
+"",
+"đau cơ sau khi vận động"
+],
+[
+"übernachten",
+"sie übernachtet",
+"ngủ lại qua đêm"
+],
+[
+"die Blase",
+"die Blasen",
+"vết phồng rộp"
+]
+],
+"a": [
+[
+"Sophie",
+"Lukas! Dich habe ich ja lange nicht gesehen. Du bist ja richtig braun geworden!"
+],
+[
+"Lukas",
+"Hallo Sophie! Ja, ich war zwei Wochen in den Alpen. Ich bin erst gestern Abend zurückgekommen."
+],
+[
+"Sophie",
+"Du und wandern? Früher bist du doch sogar die zwei Stationen zur Uni mit dem Bus gefahren!"
+],
+[
+"Lukas",
+"Stimmt. Meine Schwester hat mich überredet. Eigentlich wollte sie mit ihrem Freund fahren, aber der hat sich kurz vorher den Fuß gebrochen."
+],
+[
+"Sophie",
+"Oh, der Arme. Und, wie war es?"
+],
+[
+"Lukas",
+"Die ersten drei Tage waren schrecklich. Ich hatte Muskelkater und dazu Blasen an den Füßen, weil meine Schuhe ganz neu waren. Ich wollte am liebsten wieder nach Hause."
+],
+[
+"Sophie",
+"Und warum bist du geblieben?"
+],
+[
+"Lukas",
+"Am vierten Tag haben wir auf einer Hütte übernachtet, auf über zweitausend Metern. Als ich morgens die Tür aufgemacht habe, lagen die Wolken unter uns. So eine Aussicht hatte ich noch nie gesehen. Ab da hat es mir richtig Spaß gemacht."
+],
+[
+"Sophie",
+"Schön! Sind die Hütten eigentlich teuer?"
+],
+[
+"Lukas",
+"Nein, viel billiger als ein Hotel. Man schläft aber mit zehn oder zwölf Leuten in einem Raum. Ich habe fast jede Nacht schlecht geschlafen, weil immer jemand geschnarcht hat."
+],
+[
+"Sophie",
+"Das wäre nichts für mich. Hattet ihr wenigstens gutes Wetter?"
+],
+[
+"Lukas",
+"Meistens schon. Einmal sind wir in ein Gewitter gekommen. Das war gefährlich, denn wir waren noch weit oben. Zum Glück haben wir eine kleine Kapelle gefunden und dort gewartet, bis es vorbei war."
+],
+[
+"Sophie",
+"Da hätte ich große Angst gehabt! Würdest du trotzdem noch einmal fahren?"
+],
+[
+"Lukas",
+"Auf jeden Fall. Meine Schwester und ich planen schon die nächste Tour, für September. Komm doch mit!"
+],
+[
+"Sophie",
+"Im September schreibe ich meine Abschlussarbeit. Aber nächstes Jahr könnte ich mir das vorstellen. Ein Einzelzimmer müsste es aber schon sein!"
+],
+[
+"Lukas",
+"Auf manchen Hütten gibt es das sogar. So, ich muss hier aussteigen. Ich schicke dir nachher ein paar Fotos!"
+],
+[
+"Sophie",
+"Ja, unbedingt! Tschüss!"
+]
+],
+"voice": {
+"Sophie": 2,
+"Lukas": 8
+},
+"i": [
+{
+"q": "Lukas ist früher nicht gern zu Fuß gegangen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "Trước đây chỉ hai trạm anh cũng đi xe buýt: „die zwei Stationen zur Uni mit dem Bus“."
+},
+{
+"q": "Lukas ist mit seiner Schwester und ihrem Freund gewandert.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Bạn trai của chị gãy chân nên không đi, Lukas đi thay."
+},
+{
+"q": "Am Anfang wollte Lukas den Urlaub abbrechen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Ich wollte am liebsten wieder nach Hause“."
+},
+{
+"q": "Auf den Hütten hat Lukas sehr gut geschlafen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Ich habe fast jede Nacht schlecht geschlafen“, vì có người ngáy."
+},
+{
+"q": "Während des Gewitters waren sie auf einer Hütte.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Họ trú trong một nhà nguyện nhỏ: „eine kleine Kapelle“."
+},
+{
+"q": "Lukas möchte wieder eine Wanderreise machen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Meine Schwester und ich planen schon die nächste Tour“."
+},
+{
+"q": "Sophie möchte im September mitfahren.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Tháng 9 cô phải viết luận văn tốt nghiệp. Năm sau thì có thể."
+}
+],
+"c": [
+[
+"Eigentlich wollte sie mit ihrem Freund fahren, aber der hat sich kurz vorher den Fuß ___.",
+"gebrochen"
+],
+[
+"Am vierten Tag haben wir auf einer Hütte ___.",
+"übernachtet"
+],
+[
+"So eine ___ hatte ich noch nie gesehen.",
+"Aussicht"
+],
+[
+"Zum Glück haben wir eine kleine Kapelle gefunden und dort gewartet, ___ es vorbei war.",
+"bis"
+],
+[
+"Aber nächstes Jahr könnte ich mir das ___.",
+"vorstellen"
+]
+],
+"au": "m/b5",
+"du": 134,
+"ts": [
+0.3,
+7.5,
+15.41,
+22.92,
+32.34,
+35.58,
+46.75,
+49.44,
+64.88,
+69.25,
+80.77,
+85.6,
+98.64,
+105.05,
+112.32,
+123.42,
+131.24
+]
+},
+{
+"id": "b6",
+"lv": 3,
+"t": "Eine neue Stelle",
+"vi": "Dạng Hören Teil 3. Bạn nghe hai đồng nghiệp cũ gặp lại nhau ở quán cà phê. Trong bài thi chỉ được nghe một lần.",
+"topic": "Công việc",
+"speed": 1.0,
+"w": [
+[
+"leiten",
+"sie leitet",
+"lãnh đạo, quản lý"
+],
+[
+"der Nachfolger",
+"die Nachfolger",
+"người kế nhiệm"
+],
+[
+"die Verantwortung",
+"",
+"trách nhiệm"
+],
+[
+"ungewohnt",
+"",
+"chưa quen, lạ"
+],
+[
+"das Team",
+"die Teams",
+"nhóm, đội"
+],
+[
+"die Rente",
+"die Renten",
+"lương hưu; in Rente gehen: nghỉ hưu"
+]
+],
+"a": [
+[
+"Oliver",
+"Katja, hallo! Wie schön, dich zu sehen! Seit du nicht mehr bei uns bist, ist es im Büro viel zu ruhig."
+],
+[
+"Katja",
+"Hallo Oliver! Ich vermisse euch auch. Setz dich doch. Hast du gerade Mittagspause?"
+],
+[
+"Oliver",
+"Ja, eine halbe Stunde. Erzähl mal, wie ist deine neue Stelle?"
+],
+[
+"Katja",
+"Insgesamt sehr gut. Ich leite jetzt ein Team von sechs Leuten. Am Anfang war das ungewohnt. Ich dachte immer, dass ich alles selbst machen muss."
+],
+[
+"Oliver",
+"Das kann ich mir bei dir gut vorstellen! Verdienst du denn auch mehr?"
+],
+[
+"Katja",
+"Ein bisschen, aber das war nicht der Grund für den Wechsel. Ich wollte einfach etwas Neues lernen. Nach acht Jahren kannte ich bei euch jede Aufgabe."
+],
+[
+"Oliver",
+"Und die Kollegen?"
+],
+[
+"Katja",
+"Die sind nett, aber alle noch sehr jung. Abends gehen sie oft zusammen aus. Ich fahre lieber nach Hause zu meiner Familie. Und bei euch? Hat Herr Lorenz immer noch so viel Stress?"
+],
+[
+"Oliver",
+"Du wirst es nicht glauben: Herr Lorenz hört im Sommer auf. Er geht in Rente und will mit seiner Frau ein Jahr lang durch Europa reisen."
+],
+[
+"Katja",
+"Nein! Der Mann hat doch nie Urlaub gemacht! Und wer wird sein Nachfolger?"
+],
+[
+"Oliver",
+"Das weiß noch niemand. Man hat mich gefragt, ob ich die Stelle haben möchte."
+],
+[
+"Katja",
+"Das ist ja toll! Du machst das doch, oder?"
+],
+[
+"Oliver",
+"Ich bin mir nicht sicher. Man hat viel mehr Verantwortung und muss oft am Wochenende arbeiten. Meine Kinder sind noch klein, und ich möchte sie nicht nur schlafend sehen."
+],
+[
+"Katja",
+"Das verstehe ich. Sprich doch offen mit der Geschäftsleitung. Vielleicht kannst du an zwei Tagen von zu Hause arbeiten. Bei mir geht das auch."
+],
+[
+"Oliver",
+"Das ist eine gute Idee. Daran habe ich noch gar nicht gedacht. Oh, schon zehn vor eins, ich muss los!"
+],
+[
+"Katja",
+"Ruf mich an, wenn du dich entschieden hast. Und grüß die anderen von mir!"
+]
+],
+"voice": {
+"Katja": 1,
+"Oliver": 9
+},
+"i": [
+{
+"q": "Katja und Oliver arbeiten in derselben Firma.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Katja đã nghỉ ở công ty của Oliver: „Seit du nicht mehr bei uns bist“."
+},
+{
+"q": "Katja hat jetzt eine leitende Aufgabe.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Ich leite jetzt ein Team von sechs Leuten“."
+},
+{
+"q": "Katja hat gewechselt, weil sie mehr Geld verdienen wollte.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„das war nicht der Grund für den Wechsel“; cô muốn học điều mới."
+},
+{
+"q": "Katja geht abends oft mit ihren neuen Kollegen aus.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Ich fahre lieber nach Hause zu meiner Familie“."
+},
+{
+"q": "Herr Lorenz möchte nach dem Ende seiner Arbeit reisen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "Ông nghỉ hưu và đi khắp châu Âu một năm."
+},
+{
+"q": "Oliver freut sich sehr auf die neue Aufgabe.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Anh còn phân vân: „Ich bin mir nicht sicher“, vì nhiều trách nhiệm và con còn nhỏ."
+},
+{
+"q": "Katja arbeitet manchmal zu Hause.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Bei mir geht das auch“, nói về việc làm hai ngày ở nhà."
+}
+],
+"c": [
+[
+"Ich wollte einfach etwas ___ lernen.",
+"Neues"
+],
+[
+"Er geht in ___ und will mit seiner Frau ein Jahr lang durch Europa reisen.",
+"Rente"
+],
+[
+"Man hat mich gefragt, ___ ich die Stelle haben möchte.",
+"ob"
+],
+[
+"Man hat viel mehr ___ und muss oft am Wochenende arbeiten.",
+"Verantwortung"
+],
+[
+"Ruf mich an, wenn du dich ___ hast.",
+"entschieden"
+]
+],
+"au": "m/b6",
+"du": 124,
+"ts": [
+0.3,
+10.01,
+17.03,
+22.24,
+32.07,
+38.15,
+48.27,
+50.28,
+62.44,
+72.64,
+79.09,
+85.03,
+88.89,
+101.11,
+111.01,
+118.67
+]
+},
+{
+"id": "b7",
+"lv": 3,
+"t": "Rückenschmerzen",
+"vi": "Dạng Hören Teil 3. Bạn nghe hai người hàng xóm nói chuyện ở cầu thang. Trong bài thi chỉ được nghe một lần.",
+"topic": "Sức khỏe",
+"speed": 1.0,
+"w": [
+[
+"die Bewegung",
+"die Bewegungen",
+"sự vận động"
+],
+[
+"verschreiben",
+"er verschreibt",
+"kê đơn"
+],
+[
+"die Krankenkasse",
+"die Krankenkassen",
+"quỹ bảo hiểm y tế"
+],
+[
+"untersuchen",
+"er untersucht",
+"khám"
+],
+[
+"die Praxis",
+"die Praxen",
+"phòng khám"
+],
+[
+"gießen",
+"sie gießt",
+"tưới"
+]
+],
+"a": [
+[
+"Frau Hahn",
+"Guten Tag, Herr Bergmann. Sie gehen ja ganz langsam die Treppe hoch. Ist alles in Ordnung?"
+],
+[
+"Herr Bergmann",
+"Ach, Frau Hahn, mein Rücken! Seit drei Wochen habe ich Schmerzen. Ich habe unserer Tochter beim Umzug geholfen und dabei eine Waschmaschine getragen."
+],
+[
+"Frau Hahn",
+"Eine Waschmaschine! In Ihrem Alter! Waren Sie beim Arzt?"
+],
+[
+"Herr Bergmann",
+"Ja, letzte Woche. Er hat mich untersucht und gesagt, dass es zum Glück nichts Schlimmes ist. Tabletten wollte er mir nicht geben. Ich soll mich viel bewegen."
+],
+[
+"Frau Hahn",
+"Da hat er recht. Ich hatte vor zwei Jahren das gleiche Problem. Zuerst habe ich nur im Bett gelegen, aber davon wurde es immer schlimmer."
+],
+[
+"Herr Bergmann",
+"Und was hat Ihnen geholfen?"
+],
+[
+"Frau Hahn",
+"Schwimmen und jeden Morgen zehn Minuten Gymnastik. Meine Krankenkasse hat sogar einen Kurs bezahlt. Fragen Sie doch mal bei Ihrer nach."
+],
+[
+"Herr Bergmann",
+"Das wusste ich gar nicht. Der Arzt hat mir außerdem Massagen verschrieben. Aber in der Praxis in der Bahnhofstraße bekomme ich erst in sechs Wochen einen Termin."
+],
+[
+"Frau Hahn",
+"Versuchen Sie es doch in der neuen Praxis neben der Post. Die hat erst im Januar geöffnet und noch nicht so viele Patienten."
+],
+[
+"Herr Bergmann",
+"Das ist ein guter Tipp. Da rufe ich gleich an."
+],
+[
+"Frau Hahn",
+"Und wie machen Sie das jetzt mit dem Einkaufen? Soll ich Ihnen etwas mitbringen? Ich gehe sowieso gleich zum Markt."
+],
+[
+"Herr Bergmann",
+"Das ist sehr freundlich, aber das macht zurzeit mein Sohn. Er kommt jeden zweiten Tag vorbei. Sie könnten mir aber einen anderen Gefallen tun. Nächste Woche fahre ich zu meiner Schwester. Könnten Sie so lange meine Blumen gießen?"
+],
+[
+"Frau Hahn",
+"Selbstverständlich. Sie haben ja im Sommer auch auf meine Katze aufgepasst. Werfen Sie mir den Schlüssel einfach in den Briefkasten."
+],
+[
+"Herr Bergmann",
+"Vielen Dank, das mache ich. Und jetzt muss ich mich ein bisschen hinsetzen."
+],
+[
+"Frau Hahn",
+"Aber nicht zu lange! Denken Sie an die Bewegung!"
+]
+],
+"i": [
+{
+"q": "Herr Bergmann hat Schmerzen, weil er etwas Schweres getragen hat.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "Ông khiêng máy giặt khi giúp con gái chuyển nhà."
+},
+{
+"q": "Der Arzt hat Herrn Bergmann Tabletten verschrieben.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Tabletten wollte er mir nicht geben“. Bác sĩ chỉ kê đơn mát-xa."
+},
+{
+"q": "Frau Hahn hatte früher auch Rückenschmerzen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„Ich hatte vor zwei Jahren das gleiche Problem“."
+},
+{
+"q": "Frau Hahn musste ihren Kurs selbst bezahlen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Meine Krankenkasse hat sogar einen Kurs bezahlt“."
+},
+{
+"q": "In der neuen Praxis bekommt man wahrscheinlich schneller einen Termin.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "Phòng khám mới mở, „noch nicht so viele Patienten“."
+},
+{
+"q": "Frau Hahn kauft für Herrn Bergmann ein.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„das macht zurzeit mein Sohn“."
+},
+{
+"q": "Frau Hahn passt nächste Woche auf eine Katze auf.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Cô sẽ tưới hoa. Con mèo là của cô, và ông đã trông giúp hồi mùa hè."
+}
+],
+"c": [
+[
+"Er hat mich ___ und gesagt, dass es zum Glück nichts Schlimmes ist.",
+"untersucht"
+],
+[
+"Zuerst habe ich nur im Bett gelegen, aber davon wurde es immer ___.",
+"schlimmer"
+],
+[
+"Der Arzt hat mir außerdem Massagen ___.",
+"verschrieben"
+],
+[
+"Könnten Sie so lange meine Blumen ___?",
+"gießen"
+],
+[
+"Sie haben ja im Sommer auch auf meine Katze ___.",
+"aufgepasst"
+]
+],
+"au": "m/b7",
+"du": 120,
+"ts": [
+0.3,
+6.94,
+17.91,
+23.79,
+34.38,
+43.66,
+46.01,
+55.3,
+65.9,
+74.18,
+78.06,
+86.28,
+101.42,
+110.54,
+116.09
+]
+},
+{
+"id": "b8",
+"lv": 3,
+"t": "Eine Innenstadt ohne Autos?",
+"vi": "Dạng Hören Teil 4. Thảo luận trên đài: có nên cấm ô tô trong trung tâm thành phố? Ai nói điều này? Trong bài thi được nghe hai lần.",
+"topic": "Môi trường",
+"speed": 1.0,
+"w": [
+[
+"die Innenstadt",
+"die Innenstädte",
+"trung tâm thành phố"
+],
+[
+"der Kunde",
+"die Kunden",
+"khách hàng"
+],
+[
+"die Luft",
+"",
+"không khí"
+],
+[
+"der Stadtrand",
+"die Stadtränder",
+"rìa thành phố"
+],
+[
+"der Handwerker",
+"die Handwerker",
+"thợ thủ công, thợ sửa chữa"
+],
+[
+"der Kompromiss",
+"die Kompromisse",
+"sự thỏa hiệp"
+]
+],
+"a": [
+[
+"Moderatorin",
+"Guten Abend, liebe Hörerinnen und Hörer! Seit Monaten wird in unserer Stadt gestritten: Sollen Autos aus der Innenstadt verschwinden? Darüber spreche ich heute mit der Ärztin Nora Stein, die sich in einer Bürgergruppe für eine autofreie Innenstadt engagiert, und mit Rolf Fuchs, der ein Möbelgeschäft in der Hauptstraße hat. Frau Stein, warum sind Sie für das Verbot?"
+],
+[
+"Frau Stein",
+"Vor allem wegen der Gesundheit. In meine Praxis kommen immer mehr Kinder mit Husten und Asthma. Viele von ihnen wohnen an der Hauptstraße. Außerdem ist es dort so laut, dass man kaum draußen sitzen kann."
+],
+[
+"Herr Fuchs",
+"Saubere Luft möchte ich natürlich auch. Aber wer kauft bei mir einen Schrank und fährt ihn dann mit dem Bus nach Hause? Wenn die Kunden nicht mehr parken können, fahren sie in das große Einkaufszentrum am Stadtrand."
+],
+[
+"Moderatorin",
+"Diese Sorge haben viele Geschäftsleute. Frau Stein, was antworten Sie Herrn Fuchs?"
+],
+[
+"Frau Stein",
+"Man kann doch Möbel auch liefern lassen. Und in anderen Städten hat man gesehen, dass die Leute länger bleiben und mehr einkaufen, wenn es Bäume, Bänke und Cafés gibt statt Parkplätze."
+],
+[
+"Herr Fuchs",
+"In großen Städten mit einer U-Bahn vielleicht. Bei uns fährt der Bus aber nur einmal in der Stunde, und nach zwanzig Uhr gar nicht mehr. Solange das so ist, brauchen die Leute vom Land ihr Auto."
+],
+[
+"Frau Stein",
+"Da gebe ich Ihnen recht. Der Busverkehr muss zuerst besser werden. Das fordern wir auch schon lange."
+],
+[
+"Moderatorin",
+"Interessant, da sind Sie sich also einig. Ich habe selbst letzte Woche fast vierzig Minuten auf einen Bus gewartet. Was ist denn mit älteren Menschen, die nicht gut laufen können?"
+],
+[
+"Frau Stein",
+"Für sie muss es natürlich Ausnahmen geben, genauso für Krankenwagen und Handwerker. Niemand möchte, dass jemand nicht mehr zum Arzt kommt."
+],
+[
+"Herr Fuchs",
+"Ich könnte mir einen Kompromiss vorstellen. Man könnte die Innenstadt zuerst nur am Samstag sperren und nach einem Jahr schauen, was sich verändert hat."
+],
+[
+"Frau Stein",
+"Ein Tag in der Woche ist mir eigentlich zu wenig. Aber als erster Schritt wäre das besser als nichts."
+],
+[
+"Moderatorin",
+"Ein Vorschlag, über den der Stadtrat vielleicht schon im März sprechen wird. Liebe Hörerinnen und Hörer, was meinen Sie? Schreiben Sie uns! Vielen Dank an meine Gäste."
+]
+],
+"voice": {
+"Moderatorin": 1,
+"Frau Stein": 3,
+"Herr Fuchs": 6
+},
+"i": [
+{
+"q": "Der Verkehr macht Kinder krank.",
+"o": [
+"Moderatorin",
+"Frau Stein",
+"Herr Fuchs"
+],
+"a": 1,
+"w": "Cô Stein là bác sĩ và gặp nhiều trẻ bị ho, hen suyễn."
+},
+{
+"q": "Ohne Parkplätze verlieren die Geschäfte Kunden.",
+"o": [
+"Moderatorin",
+"Frau Stein",
+"Herr Fuchs"
+],
+"a": 2,
+"w": "Ông Fuchs lo khách sẽ đến trung tâm mua sắm ở ngoại ô."
+},
+{
+"q": "In einer schönen Innenstadt geben die Menschen mehr Geld aus.",
+"o": [
+"Moderatorin",
+"Frau Stein",
+"Herr Fuchs"
+],
+"a": 1,
+"w": "„dass die Leute länger bleiben und mehr einkaufen“."
+},
+{
+"q": "Menschen aus den Dörfern brauchen zurzeit noch ein Auto.",
+"o": [
+"Moderatorin",
+"Frau Stein",
+"Herr Fuchs"
+],
+"a": 2,
+"w": "„brauchen die Leute vom Land ihr Auto“, vì xe buýt chạy quá ít."
+},
+{
+"q": "Ich musste vor Kurzem sehr lange auf den Bus warten.",
+"o": [
+"Moderatorin",
+"Frau Stein",
+"Herr Fuchs"
+],
+"a": 0,
+"w": "Người dẫn chương trình kể: „fast vierzig Minuten auf einen Bus gewartet“."
+},
+{
+"q": "Bestimmte Personen sollen weiterhin fahren dürfen.",
+"o": [
+"Moderatorin",
+"Frau Stein",
+"Herr Fuchs"
+],
+"a": 1,
+"w": "„Für sie muss es natürlich Ausnahmen geben“."
+},
+{
+"q": "Man sollte das Verbot zuerst an einem Tag in der Woche testen.",
+"o": [
+"Moderatorin",
+"Frau Stein",
+"Herr Fuchs"
+],
+"a": 2,
+"w": "„zuerst nur am Samstag sperren“."
+},
+{
+"q": "Die Politik diskutiert vielleicht bald über diese Idee.",
+"o": [
+"Moderatorin",
+"Frau Stein",
+"Herr Fuchs"
+],
+"a": 0,
+"w": "„über den der Stadtrat vielleicht schon im März sprechen wird“."
+}
+],
+"c": [
+[
+"Außerdem ist es dort so laut, dass man ___ draußen sitzen kann.",
+"kaum"
+],
+[
+"Man kann doch Möbel auch ___ lassen.",
+"liefern"
+],
+[
+"___ das so ist, brauchen die Leute vom Land ihr Auto.",
+"Solange"
+],
+[
+"Für sie muss es natürlich ___ geben.",
+"Ausnahmen"
+],
+[
+"Ich könnte mir einen ___ vorstellen.",
+"Kompromiss"
+]
+],
+"au": "m/b8",
+"du": 141,
+"ts": [
+0.3,
+25.92,
+38.22,
+52.85,
+58.99,
+70.36,
+83.71,
+90.17,
+101.81,
+110.6,
+121.48,
+128.2
+]
+},
+{
+"id": "b9",
+"lv": 3,
+"t": "Brauchen Kinder Hausaufgaben?",
+"vi": "Dạng Hören Teil 4. Thảo luận trên đài: có nên bỏ bài tập về nhà? Ai nói điều này? Trong bài thi được nghe hai lần.",
+"topic": "Học tập",
+"speed": 1.0,
+"w": [
+[
+"die Hausaufgabe",
+"die Hausaufgaben",
+"bài tập về nhà"
+],
+[
+"abschaffen",
+"man schafft ab",
+"bãi bỏ"
+],
+[
+"die Grundschule",
+"die Grundschulen",
+"trường tiểu học"
+],
+[
+"selbstständig",
+"",
+"tự lập"
+],
+[
+"der Unterschied",
+"die Unterschiede",
+"sự khác biệt"
+],
+[
+"der Unterricht",
+"",
+"giờ học"
+]
+],
+"a": [
+[
+"Moderator",
+"Herzlich willkommen zu unserer Sendung! Heute geht es um ein Thema, über das in vielen Familien jeden Nachmittag gestritten wird: Hausaufgaben. Bei mir im Studio sind Sabine Roth, Mutter von drei Kindern, und Jens Engel, der seit fünfzehn Jahren an einer Grundschule unterrichtet. Frau Roth, Sie möchten die Hausaufgaben abschaffen. Warum?"
+],
+[
+"Frau Roth",
+"Weil sie unseren Alltag kaputt machen. Meine Kinder kommen um vier Uhr müde nach Hause und müssen sich dann noch einmal an den Tisch setzen. Für Freunde oder Sport bleibt kaum Zeit."
+],
+[
+"Herr Engel",
+"Das kann ich verstehen. Aber Kinder lernen durch Hausaufgaben, selbstständig zu arbeiten. In der Klasse hilft immer jemand. Zu Hause müssen sie es allein versuchen."
+],
+[
+"Frau Roth",
+"Allein? Bei uns sitze ich jeden Abend daneben und erkläre Mathematik. Eigentlich mache ich die Arbeit der Lehrer."
+],
+[
+"Moderator",
+"Ich muss lachen, denn bei uns war es früher genauso. Mein Vater hat meine Aufsätze immer heimlich verbessert, und der Lehrer hat es natürlich gemerkt."
+],
+[
+"Herr Engel",
+"Und genau das ist nicht gut! Eltern sollen nicht verbessern. Wenn ein Kind etwas nicht kann, muss ich das als Lehrer sehen. Nur dann kann ich helfen."
+],
+[
+"Frau Roth",
+"Es gibt aber noch ein anderes Problem. Manche Eltern haben keine Zeit oder sprechen nicht gut Deutsch. Ihre Kinder bekommen dann schlechtere Noten. Das ist doch ungerecht!"
+],
+[
+"Herr Engel",
+"Das stimmt leider. Deshalb bieten wir an unserer Schule am Nachmittag eine Stunde an, in der die Kinder ihre Aufgaben mit einem Lehrer machen können."
+],
+[
+"Moderator",
+"Und wie kommt das bei den Familien an?"
+],
+[
+"Herr Engel",
+"Sehr gut. Mehr als die Hälfte der Kinder macht mit. Und zu Hause haben sie dann wirklich frei."
+],
+[
+"Frau Roth",
+"So etwas hätte ich mir für meine Kinder auch gewünscht. Damit könnte ich leben."
+],
+[
+"Moderator",
+"Frau Roth, das klingt, als ob Sie Ihre Meinung ein bisschen geändert hätten."
+],
+[
+"Frau Roth",
+"Na ja, gegen das Üben habe ich ja nichts. Es soll nur in der Schule stattfinden und nicht bei uns am Küchentisch."
+],
+[
+"Herr Engel",
+"Lesen sollten die Kinder aber jeden Tag auch zu Hause, wenigstens zehn Minuten. Das kann keine Schule ersetzen."
+],
+[
+"Moderator",
+"Vielen Dank für das Gespräch! Nächste Woche sprechen wir über Noten in der Grundschule."
+]
+],
+"voice": {
+"Moderator": 5,
+"Frau Roth": 2,
+"Herr Engel": 8
+},
+"i": [
+{
+"q": "Wegen der Hausaufgaben haben Kinder zu wenig Freizeit.",
+"o": [
+"Moderator",
+"Frau Roth",
+"Herr Engel"
+],
+"a": 1,
+"w": "„Für Freunde oder Sport bleibt kaum Zeit“."
+},
+{
+"q": "Durch Hausaufgaben lernen Kinder, ohne Hilfe zu arbeiten.",
+"o": [
+"Moderator",
+"Frau Roth",
+"Herr Engel"
+],
+"a": 2,
+"w": "„selbstständig zu arbeiten“."
+},
+{
+"q": "Als Kind habe ich bei den Hausaufgaben Hilfe von meinem Vater bekommen.",
+"o": [
+"Moderator",
+"Frau Roth",
+"Herr Engel"
+],
+"a": 0,
+"w": "Người dẫn chương trình kể bố từng lén sửa bài văn cho mình."
+},
+{
+"q": "Es ist wichtig, dass Lehrer die Fehler der Kinder sehen.",
+"o": [
+"Moderator",
+"Frau Roth",
+"Herr Engel"
+],
+"a": 2,
+"w": "„Wenn ein Kind etwas nicht kann, muss ich das als Lehrer sehen“."
+},
+{
+"q": "Hausaufgaben sind unfair, weil nicht alle Eltern helfen können.",
+"o": [
+"Moderator",
+"Frau Roth",
+"Herr Engel"
+],
+"a": 1,
+"w": "„Das ist doch ungerecht!“"
+},
+{
+"q": "An meiner Schule können Kinder die Aufgaben am Nachmittag mit einem Lehrer machen.",
+"o": [
+"Moderator",
+"Frau Roth",
+"Herr Engel"
+],
+"a": 2,
+"w": "Ông Engel kể về giờ làm bài buổi chiều ở trường mình."
+},
+{
+"q": "Die Kinder sollen üben, aber nicht zu Hause.",
+"o": [
+"Moderator",
+"Frau Roth",
+"Herr Engel"
+],
+"a": 1,
+"w": "„Es soll nur in der Schule stattfinden“."
+},
+{
+"q": "Kinder sollten zu Hause täglich lesen.",
+"o": [
+"Moderator",
+"Frau Roth",
+"Herr Engel"
+],
+"a": 2,
+"w": "„Lesen sollten die Kinder aber jeden Tag auch zu Hause“."
+}
+],
+"c": [
+[
+"Weil sie unseren ___ kaputt machen.",
+"Alltag"
+],
+[
+"Mein Vater hat meine Aufsätze immer heimlich ___.",
+"verbessert"
+],
+[
+"Ihre Kinder bekommen dann ___ Noten.",
+"schlechtere"
+],
+[
+"Mehr als die ___ der Kinder macht mit.",
+"Hälfte"
+],
+[
+"Lesen sollten die Kinder aber jeden Tag auch zu Hause, ___ zehn Minuten.",
+"wenigstens"
+]
+],
+"au": "m/b9",
+"du": 150,
+"ts": [
+0.3,
+25.81,
+39.28,
+51.0,
+60.03,
+70.6,
+81.45,
+93.56,
+103.46,
+106.58,
+113.36,
+119.52,
+125.39,
+134.37,
+142.09
+]
+},
+{
+"id": "b10",
+"lv": 3,
+"t": "Mit dem Flugzeug in den Urlaub?",
+"vi": "Dạng Hören Teil 4. Thảo luận trên đài: còn nên đi nghỉ bằng máy bay không? Ai nói điều này? Trong bài thi được nghe hai lần.",
+"topic": "Du lịch, môi trường",
+"speed": 1.0,
+"w": [
+[
+"der Flug",
+"die Flüge",
+"chuyến bay"
+],
+[
+"genießen",
+"sie genießt",
+"tận hưởng"
+],
+[
+"zustimmen",
+"er stimmt zu",
+"đồng ý"
+],
+[
+"das Reiseziel",
+"die Reiseziele",
+"điểm đến"
+],
+[
+"der Tourismus",
+"",
+"du lịch"
+],
+[
+"das schlechte Gewissen",
+"",
+"cảm giác áy náy"
+]
+],
+"a": [
+[
+"Moderatorin",
+"Guten Tag und willkommen bei unserer Diskussion! In zwei Wochen beginnen die Sommerferien, und viele Familien fliegen in die Sonne. Aber darf man das heute noch? Meine Gäste sind Deniz Yildiz, Inhaber eines Reisebüros, und die Studentin Franziska Beck, die seit vier Jahren nicht mehr geflogen ist. Frau Beck, fällt Ihnen das schwer?"
+],
+[
+"Frau Beck",
+"Am Anfang ja. Meine Freunde haben mir Fotos vom Strand geschickt, und ich saß im Regionalzug. Aber inzwischen genieße ich das langsame Reisen. Der Urlaub beginnt für mich schon am Bahnhof und nicht erst im Hotel."
+],
+[
+"Herr Yildiz",
+"Das klingt schön, Frau Beck. Aber nicht jeder hat so viel Zeit. Wer nur zwei Wochen Urlaub im Jahr hat, möchte nicht vier Tage davon im Zug sitzen."
+],
+[
+"Moderatorin",
+"Und billiger ist die Bahn auch nicht immer. Ich wollte letztes Jahr mit dem Zug nach Rom fahren. Am Ende habe ich doch einen Flug gebucht, weil er nur halb so viel gekostet hat."
+],
+[
+"Frau Beck",
+"Genau das ist der Fehler! Flüge sind zu billig. Der Staat müsste dafür sorgen, dass Bahnfahren günstiger wird als Fliegen."
+],
+[
+"Herr Yildiz",
+"Dann könnten aber nur noch reiche Leute weit reisen. Das finde ich nicht richtig. Vergessen Sie auch nicht, dass viele Menschen in den Urlaubsländern vom Tourismus leben. Ohne Gäste verlieren sie ihre Arbeit."
+],
+[
+"Frau Beck",
+"Das ist ein wichtiger Punkt. Ich sage ja nicht, dass niemand mehr reisen soll. Aber muss es für ein Wochenende nach Mallorca sein?"
+],
+[
+"Herr Yildiz",
+"Nein, da stimme ich Ihnen zu. Solche Kurzreisen verkaufe ich in meinem Reisebüro gar nicht mehr. Ich empfehle meinen Kunden, seltener zu fliegen und dafür länger zu bleiben."
+],
+[
+"Moderatorin",
+"Machen Ihre Kunden das wirklich, Herr Yildiz?"
+],
+[
+"Herr Yildiz",
+"Immer mehr. Besonders die jüngeren fragen, wie sie mit dem Zug ans Ziel kommen. Vor fünf Jahren hat mich das noch niemand gefragt."
+],
+[
+"Frau Beck",
+"Das macht mir Hoffnung. Man muss nicht perfekt sein. Wenn viele Menschen ein bisschen ändern, hilft das mehr, als wenn wenige alles richtig machen."
+],
+[
+"Moderatorin",
+"Ein schönes Schlusswort. Ich werde es dieses Jahr jedenfalls noch einmal mit der Bahn versuchen. Vielen Dank an Sie beide!"
+]
+],
+"voice": {
+"Moderatorin": 0,
+"Herr Yildiz": 9,
+"Frau Beck": 4
+},
+"i": [
+{
+"q": "Für mich ist schon die Fahrt ein Teil vom Urlaub.",
+"o": [
+"Moderatorin",
+"Herr Yildiz",
+"Frau Beck"
+],
+"a": 2,
+"w": "„Der Urlaub beginnt für mich schon am Bahnhof“."
+},
+{
+"q": "Lange Bahnfahrten kosten zu viel von den wenigen Urlaubstagen.",
+"o": [
+"Moderatorin",
+"Herr Yildiz",
+"Frau Beck"
+],
+"a": 1,
+"w": "Ông Yildiz: chỉ có hai tuần nghỉ thì không ai muốn ngồi tàu bốn ngày."
+},
+{
+"q": "Ich bin geflogen, weil das Ticket günstiger war.",
+"o": [
+"Moderatorin",
+"Herr Yildiz",
+"Frau Beck"
+],
+"a": 0,
+"w": "Người dẫn chương trình: vé máy bay đi Rom chỉ bằng nửa giá tàu."
+},
+{
+"q": "Die Politik sollte Bahnreisen billiger machen.",
+"o": [
+"Moderatorin",
+"Herr Yildiz",
+"Frau Beck"
+],
+"a": 2,
+"w": "„Der Staat müsste dafür sorgen“."
+},
+{
+"q": "Der Tourismus ist für viele Menschen im Ausland wichtig.",
+"o": [
+"Moderatorin",
+"Herr Yildiz",
+"Frau Beck"
+],
+"a": 1,
+"w": "„viele Menschen in den Urlaubsländern vom Tourismus leben“."
+},
+{
+"q": "Man sollte weniger oft fliegen, aber länger am Urlaubsort bleiben.",
+"o": [
+"Moderatorin",
+"Herr Yildiz",
+"Frau Beck"
+],
+"a": 1,
+"w": "„seltener zu fliegen und dafür länger zu bleiben“."
+},
+{
+"q": "Auch kleine Veränderungen helfen, wenn viele mitmachen.",
+"o": [
+"Moderatorin",
+"Herr Yildiz",
+"Frau Beck"
+],
+"a": 2,
+"w": "„Wenn viele Menschen ein bisschen ändern“."
+},
+{
+"q": "Ich möchte im nächsten Urlaub mit dem Zug fahren.",
+"o": [
+"Moderatorin",
+"Herr Yildiz",
+"Frau Beck"
+],
+"a": 0,
+"w": "„Ich werde es dieses Jahr jedenfalls noch einmal mit der Bahn versuchen“."
+}
+],
+"c": [
+[
+"Aber inzwischen ___ ich das langsame Reisen.",
+"genieße"
+],
+[
+"Am Ende habe ich doch einen Flug gebucht, weil er nur ___ so viel gekostet hat.",
+"halb"
+],
+[
+"Ohne Gäste ___ sie ihre Arbeit.",
+"verlieren"
+],
+[
+"Ich empfehle meinen Kunden, ___ zu fliegen und dafür länger zu bleiben.",
+"seltener"
+],
+[
+"Das macht mir ___.",
+"Hoffnung"
+]
+],
+"au": "m/b10",
+"du": 141,
+"ts": [
+0.3,
+24.27,
+38.95,
+49.66,
+62.01,
+72.39,
+87.29,
+96.48,
+108.91,
+112.51,
+121.99,
+132.16
+]
+}
+],
+"l": [
+{
+"teil": 1,
+"t": "Blog: Leben in der WG",
+"k": "rf",
+"min": 10,
+"topic": "Nhà ở",
+"vi": "Đọc bài blog. Câu nào đúng (Richtig), câu nào sai (Falsch)?",
+"blocks": [
+{
+"h": "Jannis bloggt: Vier Leute, eine Küche",
+"x": "Hallo ihr Lieben! Viele von euch haben gefragt, wie mir das Leben in der Wohngemeinschaft gefällt. Vor drei Monaten bin ich bei meinen Eltern ausgezogen, weil der Weg zur Hochschule jeden Tag fast zwei Stunden gedauert hat. Eigentlich habe ich eine kleine Wohnung für mich allein gesucht. Aber die Mieten sind hier so hoch, dass ich mir das nicht leisten konnte.\n\nDas Zimmer habe ich durch einen Zufall gefunden. In der Mensa hing ein Zettel, und ich habe sofort angerufen. Beim Kennenlernen haben wir drei Stunden lang geredet, und am Ende haben mir die anderen gleich einen Schlüssel gegeben. Jetzt wohne ich mit Pia, Samir und Ole zusammen.\n\nNatürlich ist nicht alles perfekt. In der ersten Woche habe ich aus Versehen Samirs Käse gegessen. Er war ziemlich sauer. Seitdem hat jeder von uns ein eigenes Fach im Kühlschrank. Auch über das Putzen haben wir diskutiert. Nun gibt es einen Plan an der Tür, und das klappt erstaunlich gut. Nur Ole vergisst manchmal, den Müll hinunterzubringen.\n\nAm schönsten sind die Sonntage. Dann kocht einer von uns für alle. Letzten Sonntag war ich an der Reihe. Weil ich nicht gut kochen kann, habe ich meine Oma angerufen, und sie hat mir ihr Rezept für Kartoffelsuppe erklärt. Alle haben zwei Teller gegessen!\n\nMeine Eltern waren am Anfang traurig, dass ich nicht mehr zu Hause wohne. Inzwischen finden sie es gut, dass ich selbstständiger geworden bin. Nächste Woche kommen sie zum ersten Mal zu Besuch. Bis dahin muss ich unbedingt noch mein Zimmer aufräumen.\n\nEuer Jannis",
+"i": [
+{
+"q": "Jannis wollte von Anfang an in einer Wohngemeinschaft wohnen.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Ban đầu anh tìm căn hộ riêng: „Eigentlich habe ich eine kleine Wohnung für mich allein gesucht“."
+},
+{
+"q": "Von dem Zimmer hat Jannis an der Hochschule erfahren.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "Tờ giấy dán ở nhà ăn sinh viên: „In der Mensa hing ein Zettel“."
+},
+{
+"q": "Die Mitbewohner teilen sich alle Lebensmittel im Kühlschrank.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„jeder von uns ein eigenes Fach im Kühlschrank“: mỗi người có ngăn riêng."
+},
+{
+"q": "Für die Hausarbeit gibt es jetzt feste Regeln.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "Có bảng phân công dọn dẹp: „Nun gibt es einen Plan an der Tür“."
+},
+{
+"q": "Jannis hatte beim Kochen Hilfe von einem Familienmitglied.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "Bà nội/ngoại chỉ cách nấu qua điện thoại: „meine Oma angerufen“."
+},
+{
+"q": "Die Eltern haben Jannis schon oft in der Wohngemeinschaft besucht.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Nächste Woche kommen sie zum ersten Mal zu Besuch“."
+}
+]
+}
+]
+},
+{
+"teil": 1,
+"t": "E-Mail: Praktikum im Hotel",
+"k": "rf",
+"min": 10,
+"topic": "Công việc, du lịch",
+"vi": "Đọc email. Câu nào đúng (Richtig), câu nào sai (Falsch)?",
+"blocks": [
+{
+"h": "Von: Marta   An: Elif   Betreff: Grüße aus Lübeck",
+"x": "Liebe Elif,\n\nentschuldige, dass ich mich so lange nicht gemeldet habe! Seit ich in Lübeck bin, vergeht die Zeit wie im Flug. Du weißt ja, dass ich hier ein Praktikum in einem Hotel mache. Zuerst sollte es nur einen Monat dauern, aber die Chefin war so zufrieden mit mir, dass ich bis Ende September bleiben darf.\n\nMeine Aufgaben sind sehr verschieden. Morgens helfe ich beim Frühstück, danach arbeite ich an der Rezeption. Das gefällt mir am besten, weil ich dort mit Menschen aus der ganzen Welt sprechen kann. Mein Englisch ist viel besser geworden. Nur die Zimmer putze ich nicht gern, aber zum Glück muss ich das nur einmal pro Woche machen.\n\nLetzten Freitag ist mir etwas Peinliches passiert. Ein Gast hat mich nach dem Weg zum Holstentor gefragt, und ich habe ihn in die falsche Richtung geschickt. Nach einer Stunde kam er zurück. Ich dachte, er wäre wütend. Aber er hat gelacht und mir ein Eis mitgebracht, weil er auf dem falschen Weg ein tolles Café entdeckt hatte.\n\nIch wohne in einem Zimmer direkt unter dem Dach. Es ist sehr klein und im Moment furchtbar heiß, aber ich muss dafür nichts bezahlen. In meiner Freizeit fahre ich oft mit dem Rad ans Meer. Das dauert ungefähr eine Stunde.\n\nSag mal, hast du im August schon etwas vor? Meine Chefin hat gesagt, dass Freunde von Mitarbeitern hier günstiger übernachten können. Am zweiten Wochenende habe ich frei. Dann könnte ich dir die Stadt zeigen, und dieses Mal kenne ich den Weg! Sag mir bitte bis nächsten Mittwoch Bescheid, damit ich ein Zimmer reservieren kann.\n\nLiebe Grüße\n\nMarta",
+"i": [
+{
+"q": "Marta bleibt länger in Lübeck, als sie geplant hatte.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "Ban đầu một tháng, giờ được ở „bis Ende September“."
+},
+{
+"q": "Am liebsten arbeitet Marta beim Frühstück.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Cô thích nhất quầy lễ tân: „Das gefällt mir am besten“ nói về „an der Rezeption“."
+},
+{
+"q": "Der Gast war böse auf Marta.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "„Ich dachte, er wäre wütend. Aber er hat gelacht“."
+},
+{
+"q": "Martas Zimmer kostet nichts.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„ich muss dafür nichts bezahlen“."
+},
+{
+"q": "Elif könnte in dem Hotel zu einem niedrigeren Preis übernachten.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 0,
+"w": "„dass Freunde von Mitarbeitern hier günstiger übernachten können“."
+},
+{
+"q": "Elif soll das Zimmer selbst reservieren.",
+"o": [
+"Richtig",
+"Falsch"
+],
+"a": 1,
+"w": "Marta đặt phòng: „damit ich ein Zimmer reservieren kann“."
+}
+]
+}
+]
+},
+{
+"teil": 2,
+"t": "Zeitungstexte: Bus und Büro",
+"k": "mc",
+"min": 20,
+"topic": "Môi trường, công việc, sức khỏe",
+"vi": "Đọc hai bài báo. Chọn a, b hoặc c.",
+"blocks": [
+{
+"h": "Der Bus kommt, wenn man ihn ruft",
+"x": "Wer in den Dörfern rund um Altenfeld kein Auto hat, musste bisher viel Geduld haben. Der Linienbus fuhr nur dreimal am Tag, und abends gar nicht. Seit März gibt es nun den „Rufbus“. Man bestellt ihn per App oder Telefon, und er kommt innerhalb von dreißig Minuten. Einen festen Fahrplan hat er nicht. Der Computer sucht den besten Weg, damit mehrere Fahrgäste zusammen fahren können.\n\nBesonders beliebt ist das Angebot bei zwei Gruppen: bei Jugendlichen, die am Wochenende ins Kino möchten, und bei älteren Menschen. „Früher musste ich für jeden Arzttermin meinen Sohn fragen. Jetzt bin ich wieder unabhängig“, erzählt die 78-jährige Hanne Petersen. Eine Fahrt kostet drei Euro, egal wie weit man fährt.\n\nAllerdings verdient die Gemeinde mit dem Rufbus kein Geld. Jedes Jahr muss sie 200.000 Euro dazugeben. Ob das Projekt nach zwei Jahren weitergeht, ist deshalb noch offen. Bürgermeisterin Silke Thoms ist optimistisch: „Mit jedem neuen Fahrgast wird es leichter.“ Zurzeit sucht sie noch Fahrerinnen und Fahrer, vor allem für die späten Stunden.",
+"i": [
+{
+"q": "In diesem Text geht es um …",
+"o": [
+"ein neues Taxiunternehmen.",
+"ein neues Verkehrsangebot auf dem Land.",
+"Probleme mit dem Fahrplan."
+],
+"a": 1,
+"w": "Cả bài nói về „Rufbus“, xe buýt gọi theo yêu cầu cho các làng."
+},
+{
+"q": "Hanne Petersen freut sich, weil sie …",
+"o": [
+"weniger Geld ausgibt.",
+"ohne Hilfe zum Arzt kommt.",
+"ihren Sohn öfter sieht."
+],
+"a": 1,
+"w": "„Jetzt bin ich wieder unabhängig“: không phải nhờ con trai nữa."
+},
+{
+"q": "Es ist noch nicht sicher, …",
+"o": [
+"wie viel eine Fahrt kosten soll.",
+"wie man den Bus bestellen kann.",
+"ob es den Rufbus länger als zwei Jahre gibt."
+],
+"a": 2,
+"w": "„Ob das Projekt nach zwei Jahren weitergeht, ist deshalb noch offen“."
+}
+]
+},
+{
+"h": "Fünf Minuten für den Rücken",
+"x": "Um elf Uhr stehen bei der Versicherung Norda in Hannover plötzlich alle auf. Die Mitarbeiter strecken die Arme, gehen auf die Zehenspitzen und drehen vorsichtig den Kopf. Nach fünf Minuten setzen sie sich wieder. Seit einem Jahr gehört die „bewegte Pause“ hier zum Arbeitstag, vormittags und nachmittags.\n\nDie Idee stammt nicht von der Firmenleitung, sondern von der Auszubildenden Leonie Marx. Sie spielt in ihrer Freizeit Handball und konnte das lange Sitzen kaum aushalten. „Zuerst haben mich einige Kollegen ausgelacht“, sagt sie. Dann machten immer mehr mit. Heute leitet jede Woche jemand anderes die Übungen.\n\nDie Teilnahme ist freiwillig, und die Pause zählt als Arbeitszeit. Der Firma schadet das nicht: Die Zahl der Krankheitstage wegen Rückenschmerzen ist deutlich zurückgegangen. Personalchef Ralf Winkler sieht noch einen anderen Vorteil: „Man lernt Leute aus anderen Abteilungen kennen. Danach redet man auch bei der Arbeit mehr miteinander.“ Ab Januar möchte die Firma zusätzlich einen Laufkurs nach Feierabend anbieten.",
+"i": [
+{
+"q": "Die Idee für die Pause hatte …",
+"o": [
+"eine junge Mitarbeiterin.",
+"der Personalchef.",
+"ein Handballverein."
+],
+"a": 0,
+"w": "„von der Auszubildenden Leonie Marx“, tức học viên học nghề của công ty."
+},
+{
+"q": "Die Mitarbeiter …",
+"o": [
+"arbeiten dafür abends länger.",
+"machen die Übungen während der Arbeitszeit.",
+"müssen an den Übungen teilnehmen."
+],
+"a": 1,
+"w": "„die Pause zählt als Arbeitszeit“, và tham gia tự nguyện."
+},
+{
+"q": "Ralf Winkler findet gut, dass …",
+"o": [
+"alle nach der Arbeit laufen gehen.",
+"die Kollegen mehr Kontakt haben.",
+"die Pausen kürzer geworden sind."
+],
+"a": 1,
+"w": "„Danach redet man auch bei der Arbeit mehr miteinander“."
+}
+]
+}
+]
+},
+{
+"teil": 2,
+"t": "Zeitungstexte: Laden und Lernen",
+"k": "mc",
+"min": 20,
+"topic": "Môi trường, học tập",
+"vi": "Đọc hai bài báo. Chọn a, b hoặc c.",
+"blocks": [
+{
+"h": "Einkaufen mit eigenen Gläsern",
+"x": "Nudeln, Reis, Seife: In dem kleinen Laden von Merle Ahrens in Oldenburg sucht man Plastikverpackungen vergeblich. Die Kunden bringen Gläser und Dosen von zu Hause mit, füllen die Ware selbst ein und bezahlen nach Gewicht. Wer spontan vorbeikommt, kann sich ein Glas leihen.\n\nMerle Ahrens war früher Krankenschwester. „Im Krankenhaus wird aus Gründen der Hygiene viel weggeworfen, das geht nicht anders. Aber zu Hause wollte ich es besser machen“, erklärt sie. Einen passenden Laden gab es in der Nähe nicht, also eröffnete sie selbst einen. Einen Teil des Geldes dafür bekam sie von zukünftigen Kunden, die im Internet gespendet hatten.\n\nLeicht ist das Geschäft nicht. Manche Produkte kosten mehr als im Supermarkt, und deshalb kaufen viele nur ab und zu bei ihr ein. Seit einigen Monaten bietet sie darum auch Mittagessen an. Die Suppe kocht sie aus Gemüse, das nicht mehr ganz frisch aussieht, aber noch gut schmeckt. „Damit verdiene ich inzwischen fast so viel wie mit dem Laden“, sagt sie und lacht.",
+"i": [
+{
+"q": "In diesem Text geht es darum, …",
+"o": [
+"warum Supermärkte billiger sind.",
+"wie man gesund kocht.",
+"wie man ohne Verpackungsmüll einkaufen kann."
+],
+"a": 2,
+"w": "Cửa hàng không dùng bao bì nhựa, khách mang lọ của mình."
+},
+{
+"q": "Merle Ahrens hat den Laden eröffnet, weil …",
+"o": [
+"sie ihre Arbeit verloren hatte.",
+"ihre Kunden das wollten.",
+"es so ein Geschäft in ihrer Nähe nicht gab."
+],
+"a": 2,
+"w": "„Einen passenden Laden gab es in der Nähe nicht, also eröffnete sie selbst einen“."
+},
+{
+"q": "Seit einigen Monaten …",
+"o": [
+"kann man im Laden auch essen.",
+"sind die Produkte im Laden billiger.",
+"kommen weniger Kunden."
+],
+"a": 0,
+"w": "„bietet sie darum auch Mittagessen an“."
+}
+]
+},
+{
+"h": "Lernen mit Opa Heinz",
+"x": "Jeden Mittwoch um zwei Uhr sitzt Heinz Kröger in der Grundschule am Stadtpark und hört zu. Neben ihm liest der achtjährige Bilal aus einem Buch über Dinosaurier vor. Heinz Kröger ist nicht Bilals Großvater, sondern sein Lesepate. Vierzehn Seniorinnen und Senioren machen bei dem Projekt mit. Sie treffen immer dasselbe Kind, ein ganzes Schuljahr lang.\n\nDie Lehrerin Anke Busch hat das Projekt vor drei Jahren gestartet. „In einer Klasse mit fünfundzwanzig Kindern habe ich nicht genug Zeit, jedem Einzelnen zuzuhören“, sagt sie. Die Paten sind keine Lehrer, und das sollen sie auch nicht sein. Noten gibt es keine, und über Fehler wird freundlich gesprochen. Viele Kinder lesen nach einigen Monaten nicht nur besser, sondern auch lieber.\n\nAuch die älteren Teilnehmer haben etwas davon. „Seit ich in Rente bin, war mir oft langweilig. Jetzt freue ich mich die ganze Woche auf den Mittwoch“, erzählt Heinz Kröger. Außerdem hat er viel über Dinosaurier gelernt. Für das nächste Schuljahr sucht die Schule noch weitere Paten. Man braucht keine besondere Ausbildung, sollte aber zuverlässig sein.",
+"i": [
+{
+"q": "Heinz Kröger …",
+"o": [
+"arbeitet als Lehrer.",
+"ist der Großvater von Bilal.",
+"hilft einem Kind beim Lesen."
+],
+"a": 2,
+"w": "„sein Lesepate“: người đỡ đầu đọc sách, không phải ông của Bilal."
+},
+{
+"q": "Anke Busch hat das Projekt gestartet, weil …",
+"o": [
+"sie zu wenig Zeit für jedes einzelne Kind hatte.",
+"die Senioren sie darum gebeten haben.",
+"die Kinder schlechte Noten hatten."
+],
+"a": 0,
+"w": "„habe ich nicht genug Zeit, jedem Einzelnen zuzuhören“."
+},
+{
+"q": "Wer Pate werden möchte, …",
+"o": [
+"muss selbst Enkelkinder haben.",
+"muss eine Ausbildung machen.",
+"sollte regelmäßig kommen und pünktlich sein."
+],
+"a": 2,
+"w": "„sollte aber zuverlässig sein“: đáng tin cậy, tức đến đều và đúng hẹn. Không cần đào tạo."
+}
+]
+}
+]
+},
+{
+"teil": 3,
+"t": "Anzeigen: Arbeit und Lernen",
+"k": "match",
+"min": 10,
+"topic": "Công việc, học tập",
+"vi": "Chọn quảng cáo phù hợp cho mỗi người. Có một người không có quảng cáo phù hợp: chọn 0.",
+"blocks": [
+{
+"h": "Verschiedene Personen suchen ein passendes Angebot.",
+"x": "",
+"i": [
+{
+"q": "Nico hat keinen Schulabschluss, möchte ihn aber neben seiner Arbeit am Tag machen.",
+"l": "h",
+"w": "„Holen Sie Ihren Schulabschluss nach“, học buổi tối."
+},
+{
+"q": "Frau Tran hat nächste Woche ein Gespräch bei einer Firma und möchte sich vorbereiten.",
+"l": "g",
+"w": "„üben mit Ihnen das Vorstellungsgespräch“."
+},
+{
+"q": "Carlos kommt aus Mexiko und möchte Deutsch sprechen, ohne einen Kurs zu bezahlen.",
+"l": "e",
+"w": "Học đôi tiếng Tây Ban Nha và tiếng Đức, „kostenlos“."
+},
+{
+"q": "Jule studiert und sucht in den Sommerferien eine Arbeit, bei der sie auch wohnen kann.",
+"l": "f",
+"w": "„Zimmer und Essen frei“, tháng 7 và 8."
+},
+{
+"q": "Herr Wagner arbeitet von Montag bis Freitag und muss für seinen Beruf besser mit dem Computer umgehen.",
+"l": "c",
+"w": "Khóa cuối tuần cho công việc, có chứng chỉ."
+},
+{
+"q": "Familie Lorenz sucht jemanden, der ihrer Tochter in der achten Klasse in Englisch hilft.",
+"l": "0",
+"w": "Quảng cáo dạy kèm chỉ có „Mathematik und Physik“, không có tiếng Anh."
+},
+{
+"q": "Frau Costa möchte früh am Morgen arbeiten, damit sie mittags bei ihren Kindern ist. Sie hat keine Berufserfahrung.",
+"l": "a",
+"w": "„von 5 bis 9 Uhr, auch ohne Erfahrung“."
+}
+]
+}
+],
+"ads": [
+[
+"a",
+"Bäckerei Sommer",
+"Wir suchen Verkäuferinnen und Verkäufer für die Zeit von 5 bis 9 Uhr, auch ohne Erfahrung. Sonntags geschlossen."
+],
+[
+"b",
+"Nachhilfe Plus",
+"Studierende geben Unterricht in Mathematik und Physik, Klasse 5 bis 13. Wir kommen zu Ihnen nach Hause."
+],
+[
+"c",
+"Computerschule Klick",
+"Tabellen und Präsentationen am Computer: Wochenendkurs für den Beruf, samstags und sonntags, 10 bis 15 Uhr. Mit Zertifikat."
+],
+[
+"d",
+"Stadtgärtnerei",
+"Ausbildung zum Gärtner ab August. Sie arbeiten gern draußen und haben einen Schulabschluss? Bewerben Sie sich jetzt!"
+],
+[
+"e",
+"Sprachtandem",
+"Du sprichst Spanisch und lernst Deutsch? Lena, 24, sucht Partner zum gemeinsamen Üben. Treffen im Café, kostenlos."
+],
+[
+"f",
+"Hotel Seeblick",
+"Aushilfe für Juli und August gesucht. Zimmer und Essen frei. Gute Englischkenntnisse sind wichtig."
+],
+[
+"g",
+"Bewerbung mit Erfolg",
+"Wir prüfen Ihren Lebenslauf und üben mit Ihnen das Vorstellungsgespräch. Einzeltermine, auch online."
+],
+[
+"h",
+"Abendschule Mitte",
+"Holen Sie Ihren Schulabschluss nach! Unterricht montags bis donnerstags von 18 bis 21 Uhr. Beratung kostenlos."
+],
+[
+"i",
+"Kinderhaus Regenbogen",
+"Wir suchen Erzieherinnen und Erzieher mit abgeschlossener Ausbildung, Vollzeit oder Teilzeit."
+],
+[
+"j",
+"Schreibwerkstatt",
+"Geschichten schreiben in der Gruppe, jeden zweiten Freitag, 19 Uhr. Für alle, die Spaß an Sprache haben."
+]
+]
+},
+{
+"teil": 3,
+"t": "Anzeigen: Reise und Freizeit",
+"k": "match",
+"min": 10,
+"topic": "Du lịch, sức khỏe",
+"vi": "Chọn quảng cáo phù hợp cho mỗi người. Có một người không có quảng cáo phù hợp: chọn 0.",
+"blocks": [
+{
+"h": "Verschiedene Personen suchen ein passendes Angebot.",
+"x": "",
+"i": [
+{
+"q": "Familie Berg möchte mit ihrem Hund im Sommer am See Urlaub machen.",
+"l": "c",
+"w": "Cắm trại cạnh hồ, „Hunde willkommen!“. Trang trại thì không nhận chó."
+},
+{
+"q": "Ein Ehepaar möchte ein paar Tage allein sein und nicht erreichbar sein.",
+"l": "g",
+"w": "„Kein Internet, kein Fernseher, viel Ruhe“."
+},
+{
+"q": "Herr Sahin möchte sich im Urlaub bewegen, aber keinen Koffer tragen.",
+"l": "d",
+"w": "Đi xe đạp, „Wir transportieren Ihr Gepäck“."
+},
+{
+"q": "Lisa verträgt keine Milch und sucht Ideen für neue Gerichte.",
+"l": "j",
+"w": "Lớp nấu ăn cho người dị ứng, „ohne Milch“."
+},
+{
+"q": "Student Amir möchte billig nach München fahren.",
+"l": "f",
+"w": "Đi nhờ xe, „Günstig von Stadt zu Stadt“."
+},
+{
+"q": "Frau Neumann möchte abends nach der Arbeit einen Yogakurs besuchen.",
+"l": "0",
+"w": "Lớp yoga duy nhất học buổi sáng, „7 bis 8 Uhr“."
+},
+{
+"q": "Die Kinder von Frau Engel lieben Pferde und möchten in den Ferien reiten.",
+"l": "a",
+"w": "„Ponyreiten für Kinder“."
+}
+]
+}
+],
+"ads": [
+[
+"a",
+"Bauernhof Lindemann",
+"Ferien mit Tieren! Ferienwohnungen für Familien, Ponyreiten für Kinder, großer Spielplatz. Hunde sind leider nicht erlaubt."
+],
+[
+"b",
+"Städtereisen Kompass",
+"Drei Tage Wien mit dem Bus: Schloss, Museen und Konzert. Reiseleitung auf Deutsch. Für Gruppen ab 20 Personen."
+],
+[
+"c",
+"Campingplatz Waldsee",
+"Zelten direkt am Wasser. Hunde willkommen! Kiosk, Bootsverleih, warme Duschen. Geöffnet von April bis Oktober."
+],
+[
+"d",
+"Radtouren Nordlicht",
+"Sieben Tage mit dem Rad am Meer entlang. Wir transportieren Ihr Gepäck von Hotel zu Hotel. Leihräder vorhanden."
+],
+[
+"e",
+"Yoga am Morgen",
+"Kurs für Anfänger, dienstags 7 bis 8 Uhr im Stadtpark. Bei Regen im Gemeindehaus."
+],
+[
+"f",
+"Mitfahrzentrale",
+"Günstig von Stadt zu Stadt: Private Fahrer bieten freie Plätze im Auto an. Anmeldung per App."
+],
+[
+"g",
+"Hütte zu vermieten",
+"Einfaches Holzhaus in den Bergen für zwei Personen. Kein Internet, kein Fernseher, viel Ruhe."
+],
+[
+"h",
+"Tanzschule Rhythmus",
+"Salsa für Paare, freitags ab 20 Uhr. Die erste Stunde ist kostenlos. Einzelpersonen bitte vorher anrufen."
+],
+[
+"i",
+"Skischule Gipfel",
+"Skikurse für Kinder und Erwachsene, Dezember bis März. Ausrüstung kann geliehen werden."
+],
+[
+"j",
+"Gesund kochen",
+"Kochkurs für Menschen mit Allergien: ohne Milch, ohne Nüsse. Samstag, 14 Uhr, im Gesundheitszentrum."
+]
+]
+},
+{
+"teil": 4,
+"t": "Meinungen: Kurze Flüge verbieten?",
+"k": "yn",
+"min": 15,
+"topic": "Môi trường, du lịch",
+"vi": "Người này có ủng hộ việc cấm các chuyến bay ngắn không? Ja hoặc Nein.",
+"blocks": [
+{
+"h": "Sollen kurze Flüge innerhalb des Landes verboten werden?",
+"x": "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über ein Verbot von kurzen Flügen. Ist die Person für ein Verbot?",
+"i": [
+{
+"q": "Birgit, 52: Von uns bis zur Hauptstadt fährt der Zug keine vier Stunden. Trotzdem starten jeden Tag mehrere Maschinen dorthin. Das ist doch verrückt! Hier muss die Politik endlich eine klare Grenze setzen.",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 0,
+"w": "„eine klare Grenze setzen“: chính trị phải đặt giới hạn."
+},
+{
+"q": "Tobias, 39: Ich bin beruflich viel unterwegs. Wenn ich morgens einen Termin habe und abends wieder bei meinen Kindern sein will, geht das nur mit dem Flugzeug. Wer so ein Gesetz fordert, hat diesen Stress noch nie erlebt.",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 1,
+"w": "Anh cần máy bay để tối còn về với con: phản đối."
+},
+{
+"q": "Selma, 23: Klar, Fliegen schadet dem Klima. Aber mit Verboten erreicht man wenig. Wenn die Bahn pünktlich und günstig wäre, würden die Leute von selbst umsteigen.",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 1,
+"w": "„mit Verboten erreicht man wenig“."
+},
+{
+"q": "Georg, 67: Früher bin ich selbst oft kurze Strecken geflogen und habe mir nichts dabei gedacht. Heute schäme ich mich ein bisschen dafür. Freiwillig ändert sich kaum jemand, das sehe ich an meinen Bekannten. Deshalb geht es wohl nicht ohne ein Gesetz.",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 0,
+"w": "„Deshalb geht es wohl nicht ohne ein Gesetz“."
+},
+{
+"q": "Nadja, 45: Ich arbeite am Flughafen. An den kurzen Strecken hängen viele Arbeitsplätze, auch meiner. Man sollte lieber Flugzeuge entwickeln, die weniger Benzin brauchen.",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 1,
+"w": "Cô lo mất việc và đề nghị giải pháp khác („lieber“)."
+},
+{
+"q": "Finn, 19: Manche sagen, dass ein einzelnes Land allein nichts bewirken kann. Das ist für mich eine Ausrede. Irgendjemand muss anfangen, und warum nicht wir?",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 0,
+"w": "„Irgendjemand muss anfangen, und warum nicht wir?“"
+},
+{
+"q": "Ursula, 58: Ich wohne neben einem kleinen Flughafen. Der Lärm beginnt um sechs Uhr. Ohne die vielen Kurzflüge könnte man hier wieder bei offenem Fenster schlafen. Von mir aus lieber heute als morgen!",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 0,
+"w": "„lieber heute als morgen“: càng sớm càng tốt."
+}
+]
+}
+]
+},
+{
+"teil": 4,
+"t": "Meinungen: Schulfach Gesundheit?",
+"k": "yn",
+"min": 15,
+"topic": "Học tập, sức khỏe",
+"vi": "Người này có ủng hộ việc đưa môn Sức khỏe vào trường học không? Ja hoặc Nein.",
+"blocks": [
+{
+"h": "Brauchen wir ein Schulfach „Gesundheit“?",
+"x": "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über ein neues Schulfach „Gesundheit“. Ist die Person für das neue Fach?",
+"i": [
+{
+"q": "Carola, 44: Meine Tochter kann schwierige Gleichungen lösen, weiß aber nicht, wie man eine Suppe kocht. Von Ernährung und Schlaf hört sie in der Schule nie etwas. Eine Stunde pro Woche dafür wäre wirklich nicht zu viel verlangt.",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 0,
+"w": "„Eine Stunde pro Woche dafür wäre wirklich nicht zu viel verlangt“."
+},
+{
+"q": "Heiko, 51: Schon jetzt sitzen die Kinder bis vier Uhr nachmittags im Unterricht. Wo soll da noch ein Fach hin? Wie man gesund lebt, lernt man am besten in der Familie.",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 1,
+"w": "Học sinh đã học đến 4 giờ, và việc này nên học trong gia đình."
+},
+{
+"q": "Yasemin, 17: Wir haben das Thema schon in Biologie und im Sportunterricht. Noch mehr Theorie braucht niemand. Mir wäre lieber, wenn das Essen in der Kantine besser wäre.",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 1,
+"w": "„Noch mehr Theorie braucht niemand“."
+},
+{
+"q": "Detlef, 60: Als Arzt sehe ich jeden Tag, wie wenig viele Menschen über ihren eigenen Körper wissen. Wer das früh lernt, wird später seltener krank. Die Kosten für die Lehrer hätte man schnell wieder gespart.",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 0,
+"w": "Bác sĩ cho rằng học sớm thì sau này ít bệnh."
+},
+{
+"q": "Milena, 28: Zuerst dachte ich: schon wieder etwas Neues! Dann habe ich eine Schule besucht, die das Fach schon hat. Die Kinder waren begeistert, und sogar die Eltern kochten anders. Davon sollten alle Schulen lernen.",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 0,
+"w": "Lúc đầu nghi ngờ, giờ ủng hộ: „Davon sollten alle Schulen lernen“."
+},
+{
+"q": "Olaf, 47: Die Idee klingt gut. Aber in unserer Schule fällt ständig Unterricht aus, weil Lehrer fehlen. Solange nicht einmal Mathematik regelmäßig stattfindet, sollte man keine neuen Fächer planen.",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 1,
+"w": "„sollte man keine neuen Fächer planen“ khi còn thiếu giáo viên."
+},
+{
+"q": "Svetlana, 36: Gesundheit ist wichtig, keine Frage. Aber muss es dafür gleich Noten geben? Zwei Projekttage im Jahr reichen meiner Meinung nach völlig.",
+"o": [
+"Ja",
+"Nein"
+],
+"a": 1,
+"w": "Chỉ cần hai ngày dự án mỗi năm: „reichen meiner Meinung nach völlig“."
+}
+]
+}
+]
+},
+{
+"teil": 5,
+"t": "Hausordnung: Fitnessstudio",
+"k": "mc",
+"min": 10,
+"topic": "Sức khỏe",
+"vi": "Đọc nội quy. Chọn a, b hoặc c.",
+"blocks": [
+{
+"h": "Regeln im Fitnessstudio „Aktiv“",
+"x": "**Eintritt.** Bitte halten Sie am Eingang immer Ihre Mitgliedskarte an das Lesegerät. Die Karte ist persönlich, Sie dürfen sie nicht an andere Personen weitergeben. Wenn Sie Ihre Karte verlieren, sperren wir sie sofort. Eine neue Karte kostet zehn Euro.\n\n**Training.** Jugendliche unter 16 Jahren dürfen nur in Begleitung eines Erwachsenen trainieren. Benutzen Sie neue Geräte bitte erst, wenn eine Trainerin oder ein Trainer sie Ihnen erklärt hat. Legen Sie auf jedes Gerät ein Handtuch und reinigen Sie es nach der Benutzung. Tragen Sie im Trainingsraum saubere Sportschuhe, die Sie nicht auf der Straße benutzen.\n\n**Kurse.** Für alle Kurse müssen Sie sich online anmelden. Wenn Sie doch nicht kommen können, sagen Sie bitte spätestens drei Stunden vorher ab, damit andere den Platz bekommen. Wer dreimal ohne Absage fehlt, kann sich vier Wochen lang nicht mehr für Kurse anmelden.\n\n**Umkleideräume.** Schließen Sie Ihre Sachen immer ein. Schlösser bringen Sie bitte selbst mit. Die Schränke werden jede Nacht geöffnet und geleert. Vergessene Sachen heben wir zwei Wochen lang an der Rezeption auf. Für Wertsachen übernehmen wir keine Verantwortung.\n\n**Sauna.** Die Sauna ist täglich von 16 bis 22 Uhr geöffnet, mittwochs nur für Frauen. Bitte duschen Sie vorher und sprechen Sie leise. Speisen und Glasflaschen sind im ganzen Saunabereich verboten.",
+"i": [
+{
+"q": "Die Mitgliedskarte …",
+"o": [
+"darf nur das Mitglied selbst benutzen.",
+"kostet bei der Anmeldung zehn Euro.",
+"muss man an der Rezeption abgeben."
+],
+"a": 0,
+"w": "„Die Karte ist persönlich“. 10 euro là giá cấp lại thẻ mới."
+},
+{
+"q": "Wer einen Kurs nicht besuchen kann, …",
+"o": [
+"darf vier Wochen nicht trainieren.",
+"muss trotzdem bezahlen.",
+"soll rechtzeitig absagen."
+],
+"a": 2,
+"w": "Hủy „spätestens drei Stunden vorher“. Chỉ người vắng ba lần không báo mới bị khóa đăng ký lớp."
+},
+{
+"q": "In den Schränken …",
+"o": [
+"gibt es schon Schlösser.",
+"darf man nach dem Training nichts liegen lassen.",
+"kann man Sachen zwei Wochen lang lassen."
+],
+"a": 1,
+"w": "„Die Schränke werden jede Nacht geöffnet und geleert“. Hai tuần là thời gian giữ đồ bỏ quên ở lễ tân."
+},
+{
+"q": "In der Sauna …",
+"o": [
+"ist es verboten zu sprechen.",
+"dürfen Männer nur mittwochs sein.",
+"darf man nichts essen."
+],
+"a": 2,
+"w": "„Speisen und Glasflaschen sind im ganzen Saunabereich verboten“. Thứ Tư chỉ dành cho nữ; được nói khẽ."
+}
+]
+}
+]
+},
+{
+"teil": 5,
+"t": "Hausordnung: Studentenwohnheim",
+"k": "mc",
+"min": 10,
+"topic": "Nhà ở",
+"vi": "Đọc nội quy. Chọn a, b hoặc c.",
+"blocks": [
+{
+"h": "Hausordnung des Studentenwohnheims „Am Kanal“",
+"x": "**Einzug.** Den Schlüssel bekommen Sie am ersten Werktag des Monats zwischen 9 und 12 Uhr im Büro. Prüfen Sie Ihr Zimmer beim Einzug genau und melden Sie Schäden innerhalb von einer Woche. Später gemeldete Schäden müssen Sie selbst bezahlen.\n\n**Küche.** Die Küche auf jeder Etage benutzen alle Bewohner gemeinsam. Spülen Sie Ihr Geschirr direkt nach dem Essen. Beschriften Sie Ihre Lebensmittel im Kühlschrank mit Ihrem Namen. Jeden ersten Montag im Monat wirft unser Personal alle Lebensmittel ohne Namen weg.\n\n**Ruhezeiten.** Von 22 bis 7 Uhr und sonntags den ganzen Tag bitten wir um Ruhe. Feiern sind nur im Partyraum im Keller möglich. Den Raum müssen Sie mindestens zehn Tage vorher im Büro reservieren und am nächsten Tag bis 12 Uhr sauber verlassen.\n\n**Gäste.** Gäste dürfen höchstens drei Nächte hintereinander bei Ihnen übernachten. Bei längeren Besuchen fragen Sie bitte vorher die Hausleitung. Für das Verhalten Ihrer Gäste sind Sie verantwortlich.\n\n**Fahrräder und Wäsche.** Fahrräder gehören in den Fahrradkeller und nicht in den Flur, denn der Flur ist ein Fluchtweg. Die Waschmaschinen können Sie täglich von 8 bis 20 Uhr benutzen. Die passenden Münzen kaufen Sie am Automaten neben dem Eingang.",
+"i": [
+{
+"q": "Schäden im Zimmer …",
+"o": [
+"soll man in den ersten sieben Tagen melden.",
+"muss man immer selbst bezahlen.",
+"repariert man am besten selbst."
+],
+"a": 0,
+"w": "„melden Sie Schäden innerhalb von einer Woche“."
+},
+{
+"q": "Lebensmittel im Kühlschrank …",
+"o": [
+"darf jeder essen.",
+"werden jeden Montag weggeworfen.",
+"brauchen einen Namen."
+],
+"a": 2,
+"w": "Phải ghi tên. Chỉ đồ không ghi tên mới bị bỏ, vào thứ Hai đầu tiên của tháng."
+},
+{
+"q": "Wer eine Party machen möchte, …",
+"o": [
+"muss bis 22 Uhr fertig sein.",
+"darf in der Küche feiern.",
+"muss den Raum im Keller früh genug reservieren."
+],
+"a": 2,
+"w": "„mindestens zehn Tage vorher im Büro reservieren“."
+},
+{
+"q": "Wenn ein Freund fünf Nächte bleiben möchte, …",
+"o": [
+"muss er ein eigenes Zimmer mieten.",
+"muss man zuerst um Erlaubnis bitten.",
+"ist das verboten."
+],
+"a": 1,
+"w": "Tối đa ba đêm, lâu hơn thì „fragen Sie bitte vorher die Hausleitung“."
+}
+]
+}
+]
 }
 ]
 }

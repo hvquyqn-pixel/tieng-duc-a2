@@ -1,0 +1,159 @@
+# 1|Blog: Leben in der WG|rf|10|Nhà ở
+I Đọc bài blog. Câu nào đúng (Richtig), câu nào sai (Falsch)?
+B Jannis bloggt: Vier Leute, eine Küche
+T Hallo ihr Lieben! Viele von euch haben gefragt, wie mir das Leben in der Wohngemeinschaft gefällt. Vor drei Monaten bin ich bei meinen Eltern ausgezogen, weil der Weg zur Hochschule jeden Tag fast zwei Stunden gedauert hat. Eigentlich habe ich eine kleine Wohnung für mich allein gesucht. Aber die Mieten sind hier so hoch, dass ich mir das nicht leisten konnte.
+T Das Zimmer habe ich durch einen Zufall gefunden. In der Mensa hing ein Zettel, und ich habe sofort angerufen. Beim Kennenlernen haben wir drei Stunden lang geredet, und am Ende haben mir die anderen gleich einen Schlüssel gegeben. Jetzt wohne ich mit Pia, Samir und Ole zusammen.
+T Natürlich ist nicht alles perfekt. In der ersten Woche habe ich aus Versehen Samirs Käse gegessen. Er war ziemlich sauer. Seitdem hat jeder von uns ein eigenes Fach im Kühlschrank. Auch über das Putzen haben wir diskutiert. Nun gibt es einen Plan an der Tür, und das klappt erstaunlich gut. Nur Ole vergisst manchmal, den Müll hinunterzubringen.
+T Am schönsten sind die Sonntage. Dann kocht einer von uns für alle. Letzten Sonntag war ich an der Reihe. Weil ich nicht gut kochen kann, habe ich meine Oma angerufen, und sie hat mir ihr Rezept für Kartoffelsuppe erklärt. Alle haben zwei Teller gegessen!
+T Meine Eltern waren am Anfang traurig, dass ich nicht mehr zu Hause wohne. Inzwischen finden sie es gut, dass ich selbstständiger geworden bin. Nächste Woche kommen sie zum ersten Mal zu Besuch. Bis dahin muss ich unbedingt noch mein Zimmer aufräumen.
+T Euer Jannis
+F Jannis wollte von Anfang an in einer Wohngemeinschaft wohnen.||Ban đầu anh tìm căn hộ riêng: „Eigentlich habe ich eine kleine Wohnung für mich allein gesucht“.
+R Von dem Zimmer hat Jannis an der Hochschule erfahren.||Tờ giấy dán ở nhà ăn sinh viên: „In der Mensa hing ein Zettel“.
+F Die Mitbewohner teilen sich alle Lebensmittel im Kühlschrank.||„jeder von uns ein eigenes Fach im Kühlschrank“: mỗi người có ngăn riêng.
+R Für die Hausarbeit gibt es jetzt feste Regeln.||Có bảng phân công dọn dẹp: „Nun gibt es einen Plan an der Tür“.
+R Jannis hatte beim Kochen Hilfe von einem Familienmitglied.||Bà nội/ngoại chỉ cách nấu qua điện thoại: „meine Oma angerufen“.
+F Die Eltern haben Jannis schon oft in der Wohngemeinschaft besucht.||„Nächste Woche kommen sie zum ersten Mal zu Besuch“.
+
+# 1|E-Mail: Praktikum im Hotel|rf|10|Công việc, du lịch
+I Đọc email. Câu nào đúng (Richtig), câu nào sai (Falsch)?
+B Von: Marta   An: Elif   Betreff: Grüße aus Lübeck
+T Liebe Elif,
+T entschuldige, dass ich mich so lange nicht gemeldet habe! Seit ich in Lübeck bin, vergeht die Zeit wie im Flug. Du weißt ja, dass ich hier ein Praktikum in einem Hotel mache. Zuerst sollte es nur einen Monat dauern, aber die Chefin war so zufrieden mit mir, dass ich bis Ende September bleiben darf.
+T Meine Aufgaben sind sehr verschieden. Morgens helfe ich beim Frühstück, danach arbeite ich an der Rezeption. Das gefällt mir am besten, weil ich dort mit Menschen aus der ganzen Welt sprechen kann. Mein Englisch ist viel besser geworden. Nur die Zimmer putze ich nicht gern, aber zum Glück muss ich das nur einmal pro Woche machen.
+T Letzten Freitag ist mir etwas Peinliches passiert. Ein Gast hat mich nach dem Weg zum Holstentor gefragt, und ich habe ihn in die falsche Richtung geschickt. Nach einer Stunde kam er zurück. Ich dachte, er wäre wütend. Aber er hat gelacht und mir ein Eis mitgebracht, weil er auf dem falschen Weg ein tolles Café entdeckt hatte.
+T Ich wohne in einem Zimmer direkt unter dem Dach. Es ist sehr klein und im Moment furchtbar heiß, aber ich muss dafür nichts bezahlen. In meiner Freizeit fahre ich oft mit dem Rad ans Meer. Das dauert ungefähr eine Stunde.
+T Sag mal, hast du im August schon etwas vor? Meine Chefin hat gesagt, dass Freunde von Mitarbeitern hier günstiger übernachten können. Am zweiten Wochenende habe ich frei. Dann könnte ich dir die Stadt zeigen, und dieses Mal kenne ich den Weg! Sag mir bitte bis nächsten Mittwoch Bescheid, damit ich ein Zimmer reservieren kann.
+T Liebe Grüße
+T Marta
+R Marta bleibt länger in Lübeck, als sie geplant hatte.||Ban đầu một tháng, giờ được ở „bis Ende September“.
+F Am liebsten arbeitet Marta beim Frühstück.||Cô thích nhất quầy lễ tân: „Das gefällt mir am besten“ nói về „an der Rezeption“.
+F Der Gast war böse auf Marta.||„Ich dachte, er wäre wütend. Aber er hat gelacht“.
+R Martas Zimmer kostet nichts.||„ich muss dafür nichts bezahlen“.
+R Elif könnte in dem Hotel zu einem niedrigeren Preis übernachten.||„dass Freunde von Mitarbeitern hier günstiger übernachten können“.
+F Elif soll das Zimmer selbst reservieren.||Marta đặt phòng: „damit ich ein Zimmer reservieren kann“.
+
+# 2|Zeitungstexte: Bus und Büro|mc|20|Môi trường, công việc, sức khỏe
+I Đọc hai bài báo. Chọn a, b hoặc c.
+B Der Bus kommt, wenn man ihn ruft
+T Wer in den Dörfern rund um Altenfeld kein Auto hat, musste bisher viel Geduld haben. Der Linienbus fuhr nur dreimal am Tag, und abends gar nicht. Seit März gibt es nun den „Rufbus“. Man bestellt ihn per App oder Telefon, und er kommt innerhalb von dreißig Minuten. Einen festen Fahrplan hat er nicht. Der Computer sucht den besten Weg, damit mehrere Fahrgäste zusammen fahren können.
+T Besonders beliebt ist das Angebot bei zwei Gruppen: bei Jugendlichen, die am Wochenende ins Kino möchten, und bei älteren Menschen. „Früher musste ich für jeden Arzttermin meinen Sohn fragen. Jetzt bin ich wieder unabhängig“, erzählt die 78-jährige Hanne Petersen. Eine Fahrt kostet drei Euro, egal wie weit man fährt.
+T Allerdings verdient die Gemeinde mit dem Rufbus kein Geld. Jedes Jahr muss sie 200.000 Euro dazugeben. Ob das Projekt nach zwei Jahren weitergeht, ist deshalb noch offen. Bürgermeisterin Silke Thoms ist optimistisch: „Mit jedem neuen Fahrgast wird es leichter.“ Zurzeit sucht sie noch Fahrerinnen und Fahrer, vor allem für die späten Stunden.
+Q In diesem Text geht es um …|ein neues Taxiunternehmen.|*ein neues Verkehrsangebot auf dem Land.|Probleme mit dem Fahrplan.||Cả bài nói về „Rufbus“, xe buýt gọi theo yêu cầu cho các làng.
+Q Hanne Petersen freut sich, weil sie …|*ohne Hilfe zum Arzt kommt.|weniger Geld ausgibt.|ihren Sohn öfter sieht.||„Jetzt bin ich wieder unabhängig“: không phải nhờ con trai nữa.
+Q Es ist noch nicht sicher, …|wie viel eine Fahrt kosten soll.|wie man den Bus bestellen kann.|*ob es den Rufbus länger als zwei Jahre gibt.||„Ob das Projekt nach zwei Jahren weitergeht, ist deshalb noch offen“.
+B Fünf Minuten für den Rücken
+T Um elf Uhr stehen bei der Versicherung Norda in Hannover plötzlich alle auf. Die Mitarbeiter strecken die Arme, gehen auf die Zehenspitzen und drehen vorsichtig den Kopf. Nach fünf Minuten setzen sie sich wieder. Seit einem Jahr gehört die „bewegte Pause“ hier zum Arbeitstag, vormittags und nachmittags.
+T Die Idee stammt nicht von der Firmenleitung, sondern von der Auszubildenden Leonie Marx. Sie spielt in ihrer Freizeit Handball und konnte das lange Sitzen kaum aushalten. „Zuerst haben mich einige Kollegen ausgelacht“, sagt sie. Dann machten immer mehr mit. Heute leitet jede Woche jemand anderes die Übungen.
+T Die Teilnahme ist freiwillig, und die Pause zählt als Arbeitszeit. Der Firma schadet das nicht: Die Zahl der Krankheitstage wegen Rückenschmerzen ist deutlich zurückgegangen. Personalchef Ralf Winkler sieht noch einen anderen Vorteil: „Man lernt Leute aus anderen Abteilungen kennen. Danach redet man auch bei der Arbeit mehr miteinander.“ Ab Januar möchte die Firma zusätzlich einen Laufkurs nach Feierabend anbieten.
+Q Die Idee für die Pause hatte …|der Personalchef.|*eine junge Mitarbeiterin.|ein Handballverein.||„von der Auszubildenden Leonie Marx“, tức học viên học nghề của công ty.
+Q Die Mitarbeiter …|müssen an den Übungen teilnehmen.|arbeiten dafür abends länger.|*machen die Übungen während der Arbeitszeit.||„die Pause zählt als Arbeitszeit“, và tham gia tự nguyện.
+Q Ralf Winkler findet gut, dass …|*die Kollegen mehr Kontakt haben.|die Pausen kürzer geworden sind.|alle nach der Arbeit laufen gehen.||„Danach redet man auch bei der Arbeit mehr miteinander“.
+
+# 2|Zeitungstexte: Laden und Lernen|mc|20|Môi trường, học tập
+I Đọc hai bài báo. Chọn a, b hoặc c.
+B Einkaufen mit eigenen Gläsern
+T Nudeln, Reis, Seife: In dem kleinen Laden von Merle Ahrens in Oldenburg sucht man Plastikverpackungen vergeblich. Die Kunden bringen Gläser und Dosen von zu Hause mit, füllen die Ware selbst ein und bezahlen nach Gewicht. Wer spontan vorbeikommt, kann sich ein Glas leihen.
+T Merle Ahrens war früher Krankenschwester. „Im Krankenhaus wird aus Gründen der Hygiene viel weggeworfen, das geht nicht anders. Aber zu Hause wollte ich es besser machen“, erklärt sie. Einen passenden Laden gab es in der Nähe nicht, also eröffnete sie selbst einen. Einen Teil des Geldes dafür bekam sie von zukünftigen Kunden, die im Internet gespendet hatten.
+T Leicht ist das Geschäft nicht. Manche Produkte kosten mehr als im Supermarkt, und deshalb kaufen viele nur ab und zu bei ihr ein. Seit einigen Monaten bietet sie darum auch Mittagessen an. Die Suppe kocht sie aus Gemüse, das nicht mehr ganz frisch aussieht, aber noch gut schmeckt. „Damit verdiene ich inzwischen fast so viel wie mit dem Laden“, sagt sie und lacht.
+Q In diesem Text geht es darum, …|*wie man ohne Verpackungsmüll einkaufen kann.|warum Supermärkte billiger sind.|wie man gesund kocht.||Cửa hàng không dùng bao bì nhựa, khách mang lọ của mình.
+Q Merle Ahrens hat den Laden eröffnet, weil …|sie ihre Arbeit verloren hatte.|*es so ein Geschäft in ihrer Nähe nicht gab.|ihre Kunden das wollten.||„Einen passenden Laden gab es in der Nähe nicht, also eröffnete sie selbst einen“.
+Q Seit einigen Monaten …|sind die Produkte im Laden billiger.|kommen weniger Kunden.|*kann man im Laden auch essen.||„bietet sie darum auch Mittagessen an“.
+B Lernen mit Opa Heinz
+T Jeden Mittwoch um zwei Uhr sitzt Heinz Kröger in der Grundschule am Stadtpark und hört zu. Neben ihm liest der achtjährige Bilal aus einem Buch über Dinosaurier vor. Heinz Kröger ist nicht Bilals Großvater, sondern sein Lesepate. Vierzehn Seniorinnen und Senioren machen bei dem Projekt mit. Sie treffen immer dasselbe Kind, ein ganzes Schuljahr lang.
+T Die Lehrerin Anke Busch hat das Projekt vor drei Jahren gestartet. „In einer Klasse mit fünfundzwanzig Kindern habe ich nicht genug Zeit, jedem Einzelnen zuzuhören“, sagt sie. Die Paten sind keine Lehrer, und das sollen sie auch nicht sein. Noten gibt es keine, und über Fehler wird freundlich gesprochen. Viele Kinder lesen nach einigen Monaten nicht nur besser, sondern auch lieber.
+T Auch die älteren Teilnehmer haben etwas davon. „Seit ich in Rente bin, war mir oft langweilig. Jetzt freue ich mich die ganze Woche auf den Mittwoch“, erzählt Heinz Kröger. Außerdem hat er viel über Dinosaurier gelernt. Für das nächste Schuljahr sucht die Schule noch weitere Paten. Man braucht keine besondere Ausbildung, sollte aber zuverlässig sein.
+Q Heinz Kröger …|ist der Großvater von Bilal.|arbeitet als Lehrer.|*hilft einem Kind beim Lesen.||„sein Lesepate“: người đỡ đầu đọc sách, không phải ông của Bilal.
+Q Anke Busch hat das Projekt gestartet, weil …|*sie zu wenig Zeit für jedes einzelne Kind hatte.|die Kinder schlechte Noten hatten.|die Senioren sie darum gebeten haben.||„habe ich nicht genug Zeit, jedem Einzelnen zuzuhören“.
+Q Wer Pate werden möchte, …|muss eine Ausbildung machen.|*sollte regelmäßig kommen und pünktlich sein.|muss selbst Enkelkinder haben.||„sollte aber zuverlässig sein“: đáng tin cậy, tức đến đều và đúng hẹn. Không cần đào tạo.
+
+# 3|Anzeigen: Arbeit und Lernen|match|10|Công việc, học tập
+I Chọn quảng cáo phù hợp cho mỗi người. Có một người không có quảng cáo phù hợp: chọn 0.
+D Bäckerei Sommer|Wir suchen Verkäuferinnen und Verkäufer für die Zeit von 5 bis 9 Uhr, auch ohne Erfahrung. Sonntags geschlossen.
+D Nachhilfe Plus|Studierende geben Unterricht in Mathematik und Physik, Klasse 5 bis 13. Wir kommen zu Ihnen nach Hause.
+D Computerschule Klick|Tabellen und Präsentationen am Computer: Wochenendkurs für den Beruf, samstags und sonntags, 10 bis 15 Uhr. Mit Zertifikat.
+D Stadtgärtnerei|Ausbildung zum Gärtner ab August. Sie arbeiten gern draußen und haben einen Schulabschluss? Bewerben Sie sich jetzt!
+D Sprachtandem|Du sprichst Spanisch und lernst Deutsch? Lena, 24, sucht Partner zum gemeinsamen Üben. Treffen im Café, kostenlos.
+D Hotel Seeblick|Aushilfe für Juli und August gesucht. Zimmer und Essen frei. Gute Englischkenntnisse sind wichtig.
+D Bewerbung mit Erfolg|Wir prüfen Ihren Lebenslauf und üben mit Ihnen das Vorstellungsgespräch. Einzeltermine, auch online.
+D Abendschule Mitte|Holen Sie Ihren Schulabschluss nach! Unterricht montags bis donnerstags von 18 bis 21 Uhr. Beratung kostenlos.
+D Kinderhaus Regenbogen|Wir suchen Erzieherinnen und Erzieher mit abgeschlossener Ausbildung, Vollzeit oder Teilzeit.
+D Schreibwerkstatt|Geschichten schreiben in der Gruppe, jeden zweiten Freitag, 19 Uhr. Für alle, die Spaß an Sprache haben.
+B Verschiedene Personen suchen ein passendes Angebot.
+M Nico hat keinen Schulabschluss, möchte ihn aber neben seiner Arbeit am Tag machen.|h||„Holen Sie Ihren Schulabschluss nach“, học buổi tối.
+M Frau Tran hat nächste Woche ein Gespräch bei einer Firma und möchte sich vorbereiten.|g||„üben mit Ihnen das Vorstellungsgespräch“.
+M Carlos kommt aus Mexiko und möchte Deutsch sprechen, ohne einen Kurs zu bezahlen.|e||Học đôi tiếng Tây Ban Nha và tiếng Đức, „kostenlos“.
+M Jule studiert und sucht in den Sommerferien eine Arbeit, bei der sie auch wohnen kann.|f||„Zimmer und Essen frei“, tháng 7 và 8.
+M Herr Wagner arbeitet von Montag bis Freitag und muss für seinen Beruf besser mit dem Computer umgehen.|c||Khóa cuối tuần cho công việc, có chứng chỉ.
+M Familie Lorenz sucht jemanden, der ihrer Tochter in der achten Klasse in Englisch hilft.|0||Quảng cáo dạy kèm chỉ có „Mathematik und Physik“, không có tiếng Anh.
+M Frau Costa möchte früh am Morgen arbeiten, damit sie mittags bei ihren Kindern ist. Sie hat keine Berufserfahrung.|a||„von 5 bis 9 Uhr, auch ohne Erfahrung“.
+
+# 3|Anzeigen: Reise und Freizeit|match|10|Du lịch, sức khỏe
+I Chọn quảng cáo phù hợp cho mỗi người. Có một người không có quảng cáo phù hợp: chọn 0.
+D Bauernhof Lindemann|Ferien mit Tieren! Ferienwohnungen für Familien, Ponyreiten für Kinder, großer Spielplatz. Hunde sind leider nicht erlaubt.
+D Städtereisen Kompass|Drei Tage Wien mit dem Bus: Schloss, Museen und Konzert. Reiseleitung auf Deutsch. Für Gruppen ab 20 Personen.
+D Campingplatz Waldsee|Zelten direkt am Wasser. Hunde willkommen! Kiosk, Bootsverleih, warme Duschen. Geöffnet von April bis Oktober.
+D Radtouren Nordlicht|Sieben Tage mit dem Rad am Meer entlang. Wir transportieren Ihr Gepäck von Hotel zu Hotel. Leihräder vorhanden.
+D Yoga am Morgen|Kurs für Anfänger, dienstags 7 bis 8 Uhr im Stadtpark. Bei Regen im Gemeindehaus.
+D Mitfahrzentrale|Günstig von Stadt zu Stadt: Private Fahrer bieten freie Plätze im Auto an. Anmeldung per App.
+D Hütte zu vermieten|Einfaches Holzhaus in den Bergen für zwei Personen. Kein Internet, kein Fernseher, viel Ruhe.
+D Tanzschule Rhythmus|Salsa für Paare, freitags ab 20 Uhr. Die erste Stunde ist kostenlos. Einzelpersonen bitte vorher anrufen.
+D Skischule Gipfel|Skikurse für Kinder und Erwachsene, Dezember bis März. Ausrüstung kann geliehen werden.
+D Gesund kochen|Kochkurs für Menschen mit Allergien: ohne Milch, ohne Nüsse. Samstag, 14 Uhr, im Gesundheitszentrum.
+B Verschiedene Personen suchen ein passendes Angebot.
+M Familie Berg möchte mit ihrem Hund im Sommer am See Urlaub machen.|c||Cắm trại cạnh hồ, „Hunde willkommen!“. Trang trại thì không nhận chó.
+M Ein Ehepaar möchte ein paar Tage allein sein und nicht erreichbar sein.|g||„Kein Internet, kein Fernseher, viel Ruhe“.
+M Herr Sahin möchte sich im Urlaub bewegen, aber keinen Koffer tragen.|d||Đi xe đạp, „Wir transportieren Ihr Gepäck“.
+M Lisa verträgt keine Milch und sucht Ideen für neue Gerichte.|j||Lớp nấu ăn cho người dị ứng, „ohne Milch“.
+M Student Amir möchte billig nach München fahren.|f||Đi nhờ xe, „Günstig von Stadt zu Stadt“.
+M Frau Neumann möchte abends nach der Arbeit einen Yogakurs besuchen.|0||Lớp yoga duy nhất học buổi sáng, „7 bis 8 Uhr“.
+M Die Kinder von Frau Engel lieben Pferde und möchten in den Ferien reiten.|a||„Ponyreiten für Kinder“.
+
+# 4|Meinungen: Kurze Flüge verbieten?|yn|15|Môi trường, du lịch
+I Người này có ủng hộ việc cấm các chuyến bay ngắn không? Ja hoặc Nein.
+B Sollen kurze Flüge innerhalb des Landes verboten werden?
+T In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über ein Verbot von kurzen Flügen. Ist die Person für ein Verbot?
+Y Birgit, 52: Von uns bis zur Hauptstadt fährt der Zug keine vier Stunden. Trotzdem starten jeden Tag mehrere Maschinen dorthin. Das ist doch verrückt! Hier muss die Politik endlich eine klare Grenze setzen.|1||„eine klare Grenze setzen“: chính trị phải đặt giới hạn.
+N Tobias, 39: Ich bin beruflich viel unterwegs. Wenn ich morgens einen Termin habe und abends wieder bei meinen Kindern sein will, geht das nur mit dem Flugzeug. Wer so ein Gesetz fordert, hat diesen Stress noch nie erlebt.|2||Anh cần máy bay để tối còn về với con: phản đối.
+N Selma, 23: Klar, Fliegen schadet dem Klima. Aber mit Verboten erreicht man wenig. Wenn die Bahn pünktlich und günstig wäre, würden die Leute von selbst umsteigen.|2||„mit Verboten erreicht man wenig“.
+Y Georg, 67: Früher bin ich selbst oft kurze Strecken geflogen und habe mir nichts dabei gedacht. Heute schäme ich mich ein bisschen dafür. Freiwillig ändert sich kaum jemand, das sehe ich an meinen Bekannten. Deshalb geht es wohl nicht ohne ein Gesetz.|1||„Deshalb geht es wohl nicht ohne ein Gesetz“.
+N Nadja, 45: Ich arbeite am Flughafen. An den kurzen Strecken hängen viele Arbeitsplätze, auch meiner. Man sollte lieber Flugzeuge entwickeln, die weniger Benzin brauchen.|2||Cô lo mất việc và đề nghị giải pháp khác („lieber“).
+Y Finn, 19: Manche sagen, dass ein einzelnes Land allein nichts bewirken kann. Das ist für mich eine Ausrede. Irgendjemand muss anfangen, und warum nicht wir?|1||„Irgendjemand muss anfangen, und warum nicht wir?“
+Y Ursula, 58: Ich wohne neben einem kleinen Flughafen. Der Lärm beginnt um sechs Uhr. Ohne die vielen Kurzflüge könnte man hier wieder bei offenem Fenster schlafen. Von mir aus lieber heute als morgen!|1||„lieber heute als morgen“: càng sớm càng tốt.
+
+# 4|Meinungen: Schulfach Gesundheit?|yn|15|Học tập, sức khỏe
+I Người này có ủng hộ việc đưa môn Sức khỏe vào trường học không? Ja hoặc Nein.
+B Brauchen wir ein Schulfach „Gesundheit“?
+T In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über ein neues Schulfach „Gesundheit“. Ist die Person für das neue Fach?
+Y Carola, 44: Meine Tochter kann schwierige Gleichungen lösen, weiß aber nicht, wie man eine Suppe kocht. Von Ernährung und Schlaf hört sie in der Schule nie etwas. Eine Stunde pro Woche dafür wäre wirklich nicht zu viel verlangt.|1||„Eine Stunde pro Woche dafür wäre wirklich nicht zu viel verlangt“.
+N Heiko, 51: Schon jetzt sitzen die Kinder bis vier Uhr nachmittags im Unterricht. Wo soll da noch ein Fach hin? Wie man gesund lebt, lernt man am besten in der Familie.|2||Học sinh đã học đến 4 giờ, và việc này nên học trong gia đình.
+N Yasemin, 17: Wir haben das Thema schon in Biologie und im Sportunterricht. Noch mehr Theorie braucht niemand. Mir wäre lieber, wenn das Essen in der Kantine besser wäre.|2||„Noch mehr Theorie braucht niemand“.
+Y Detlef, 60: Als Arzt sehe ich jeden Tag, wie wenig viele Menschen über ihren eigenen Körper wissen. Wer das früh lernt, wird später seltener krank. Die Kosten für die Lehrer hätte man schnell wieder gespart.|1||Bác sĩ cho rằng học sớm thì sau này ít bệnh.
+Y Milena, 28: Zuerst dachte ich: schon wieder etwas Neues! Dann habe ich eine Schule besucht, die das Fach schon hat. Die Kinder waren begeistert, und sogar die Eltern kochten anders. Davon sollten alle Schulen lernen.|1||Lúc đầu nghi ngờ, giờ ủng hộ: „Davon sollten alle Schulen lernen“.
+N Olaf, 47: Die Idee klingt gut. Aber in unserer Schule fällt ständig Unterricht aus, weil Lehrer fehlen. Solange nicht einmal Mathematik regelmäßig stattfindet, sollte man keine neuen Fächer planen.|2||„sollte man keine neuen Fächer planen“ khi còn thiếu giáo viên.
+N Svetlana, 36: Gesundheit ist wichtig, keine Frage. Aber muss es dafür gleich Noten geben? Zwei Projekttage im Jahr reichen meiner Meinung nach völlig.|2||Chỉ cần hai ngày dự án mỗi năm: „reichen meiner Meinung nach völlig“.
+
+# 5|Hausordnung: Fitnessstudio|mc|10|Sức khỏe
+I Đọc nội quy. Chọn a, b hoặc c.
+B Regeln im Fitnessstudio „Aktiv“
+T **Eintritt.** Bitte halten Sie am Eingang immer Ihre Mitgliedskarte an das Lesegerät. Die Karte ist persönlich, Sie dürfen sie nicht an andere Personen weitergeben. Wenn Sie Ihre Karte verlieren, sperren wir sie sofort. Eine neue Karte kostet zehn Euro.
+T **Training.** Jugendliche unter 16 Jahren dürfen nur in Begleitung eines Erwachsenen trainieren. Benutzen Sie neue Geräte bitte erst, wenn eine Trainerin oder ein Trainer sie Ihnen erklärt hat. Legen Sie auf jedes Gerät ein Handtuch und reinigen Sie es nach der Benutzung. Tragen Sie im Trainingsraum saubere Sportschuhe, die Sie nicht auf der Straße benutzen.
+T **Kurse.** Für alle Kurse müssen Sie sich online anmelden. Wenn Sie doch nicht kommen können, sagen Sie bitte spätestens drei Stunden vorher ab, damit andere den Platz bekommen. Wer dreimal ohne Absage fehlt, kann sich vier Wochen lang nicht mehr für Kurse anmelden.
+T **Umkleideräume.** Schließen Sie Ihre Sachen immer ein. Schlösser bringen Sie bitte selbst mit. Die Schränke werden jede Nacht geöffnet und geleert. Vergessene Sachen heben wir zwei Wochen lang an der Rezeption auf. Für Wertsachen übernehmen wir keine Verantwortung.
+T **Sauna.** Die Sauna ist täglich von 16 bis 22 Uhr geöffnet, mittwochs nur für Frauen. Bitte duschen Sie vorher und sprechen Sie leise. Speisen und Glasflaschen sind im ganzen Saunabereich verboten.
+Q Die Mitgliedskarte …|*darf nur das Mitglied selbst benutzen.|kostet bei der Anmeldung zehn Euro.|muss man an der Rezeption abgeben.||„Die Karte ist persönlich“. 10 euro là giá cấp lại thẻ mới.
+Q Wer einen Kurs nicht besuchen kann, …|muss trotzdem bezahlen.|*soll rechtzeitig absagen.|darf vier Wochen nicht trainieren.||Hủy „spätestens drei Stunden vorher“. Chỉ người vắng ba lần không báo mới bị khóa đăng ký lớp.
+Q In den Schränken …|gibt es schon Schlösser.|kann man Sachen zwei Wochen lang lassen.|*darf man nach dem Training nichts liegen lassen.||„Die Schränke werden jede Nacht geöffnet und geleert“. Hai tuần là thời gian giữ đồ bỏ quên ở lễ tân.
+Q In der Sauna …|dürfen Männer nur mittwochs sein.|*darf man nichts essen.|ist es verboten zu sprechen.||„Speisen und Glasflaschen sind im ganzen Saunabereich verboten“. Thứ Tư chỉ dành cho nữ; được nói khẽ.
+
+# 5|Hausordnung: Studentenwohnheim|mc|10|Nhà ở
+I Đọc nội quy. Chọn a, b hoặc c.
+B Hausordnung des Studentenwohnheims „Am Kanal“
+T **Einzug.** Den Schlüssel bekommen Sie am ersten Werktag des Monats zwischen 9 und 12 Uhr im Büro. Prüfen Sie Ihr Zimmer beim Einzug genau und melden Sie Schäden innerhalb von einer Woche. Später gemeldete Schäden müssen Sie selbst bezahlen.
+T **Küche.** Die Küche auf jeder Etage benutzen alle Bewohner gemeinsam. Spülen Sie Ihr Geschirr direkt nach dem Essen. Beschriften Sie Ihre Lebensmittel im Kühlschrank mit Ihrem Namen. Jeden ersten Montag im Monat wirft unser Personal alle Lebensmittel ohne Namen weg.
+T **Ruhezeiten.** Von 22 bis 7 Uhr und sonntags den ganzen Tag bitten wir um Ruhe. Feiern sind nur im Partyraum im Keller möglich. Den Raum müssen Sie mindestens zehn Tage vorher im Büro reservieren und am nächsten Tag bis 12 Uhr sauber verlassen.
+T **Gäste.** Gäste dürfen höchstens drei Nächte hintereinander bei Ihnen übernachten. Bei längeren Besuchen fragen Sie bitte vorher die Hausleitung. Für das Verhalten Ihrer Gäste sind Sie verantwortlich.
+T **Fahrräder und Wäsche.** Fahrräder gehören in den Fahrradkeller und nicht in den Flur, denn der Flur ist ein Fluchtweg. Die Waschmaschinen können Sie täglich von 8 bis 20 Uhr benutzen. Die passenden Münzen kaufen Sie am Automaten neben dem Eingang.
+Q Schäden im Zimmer …|muss man immer selbst bezahlen.|repariert man am besten selbst.|*soll man in den ersten sieben Tagen melden.||„melden Sie Schäden innerhalb von einer Woche“.
+Q Lebensmittel im Kühlschrank …|*brauchen einen Namen.|werden jeden Montag weggeworfen.|darf jeder essen.||Phải ghi tên. Chỉ đồ không ghi tên mới bị bỏ, vào thứ Hai đầu tiên của tháng.
+Q Wer eine Party machen möchte, …|darf in der Küche feiern.|*muss den Raum im Keller früh genug reservieren.|muss bis 22 Uhr fertig sein.||„mindestens zehn Tage vorher im Büro reservieren“.
+Q Wenn ein Freund fünf Nächte bleiben möchte, …|muss er ein eigenes Zimmer mieten.|ist das verboten.|*muss man zuerst um Erlaubnis bitten.||Tối đa ba đêm, lâu hơn thì „fragen Sie bitte vorher die Hausleitung“.

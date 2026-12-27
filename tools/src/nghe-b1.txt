@@ -1,0 +1,301 @@
+# b2|Führung für neue Auszubildende|Sức khỏe, công việc
+I Dạng Hören Teil 2. Bạn là học viên điều dưỡng mới và dự buổi giới thiệu bệnh viện. Trong bài thi chỉ được nghe một lần.
+V Frau Conrad=4
+W die Pflege||điều dưỡng, chăm sóc
+W die Station|die Stationen|khoa, khu điều trị
+W die Schicht|die Schichten|ca làm việc
+W der Dienstplan|die Dienstpläne|lịch trực
+W die Notaufnahme|die Notaufnahmen|khoa cấp cứu
+W das Wohnheim|die Wohnheime|ký túc xá
+A Frau Conrad: Guten Morgen und herzlich willkommen im Stadtkrankenhaus! Ich heiße Birgit Conrad und bin für die Auszubildenden in der Pflege verantwortlich. Vor zwanzig Jahren stand ich selbst genau hier, wo Sie jetzt stehen, und war schrecklich aufgeregt. Sie müssen also keine Angst haben, wenn heute noch alles neu und kompliziert ist.
+A Frau Conrad: Zuerst ein paar Worte zum Ablauf der Ausbildung. In den ersten sechs Wochen sind Sie nur in der Schule, die gleich hinter dem Parkplatz liegt. Erst danach beginnen Sie mit der Arbeit auf den Stationen. Sie wechseln alle drei Monate die Abteilung, damit Sie möglichst viele Bereiche kennenlernen.
+A Frau Conrad: Viele fragen mich nach den Arbeitszeiten. Ja, es gibt Schichten, auch am Wochenende. Im ersten Jahr arbeiten Sie aber nur am Tag. Nachtdienste machen Sie erst später und nie allein. Ihren Dienstplan bekommen Sie immer vier Wochen vorher. Wenn Sie an einem bestimmten Tag freihaben möchten, sagen Sie bitte früh genug Bescheid.
+A Frau Conrad: Einige von Ihnen haben mir geschrieben, weil sie noch kein Zimmer gefunden haben. Unser Wohnheim ist im Moment leider voll. Es gibt aber eine Liste mit privaten Vermietern, die gern an unsere Auszubildenden vermieten. Diese Liste bekommen Sie nachher im Büro im ersten Stock.
+A Frau Conrad: Jetzt machen wir einen Rundgang durch das Haus. In der Notaufnahme müssen wir leise sein und dürfen nicht stehen bleiben. Fotografieren ist im ganzen Krankenhaus verboten, denn wir müssen die Patienten schützen. Zum Schluss treffen wir uns in der Cafeteria. Dort warten einige Auszubildende aus dem zweiten Jahr auf Sie. Fragen Sie sie alles, was Sie mich vielleicht nicht fragen möchten!
+Q Frau Conrad …|ist neu im Krankenhaus.|*hat früher selbst dort angefangen.|arbeitet als Ärztin.||„Vor zwanzig Jahren stand ich selbst genau hier“: chính cô cũng bắt đầu ở đây.
+Q In den ersten sechs Wochen …|arbeiten die Auszubildenden auf einer Station.|lernen sie alle Abteilungen kennen.|*haben sie nur Unterricht.||„In den ersten sechs Wochen sind Sie nur in der Schule“. Sau đó mới xuống các khoa.
+Q Im ersten Jahr müssen die Auszubildenden …|*nicht in der Nacht arbeiten.|nicht am Wochenende arbeiten.|jeden Samstag arbeiten.||„Im ersten Jahr arbeiten Sie aber nur am Tag“. Cuối tuần thì vẫn có ca.
+Q Wer noch ein Zimmer sucht, …|kann sofort ins Wohnheim ziehen.|*bekommt eine Liste mit Vermietern.|soll Frau Conrad schreiben.||Ký túc xá đã đầy, nhưng có „eine Liste mit privaten Vermietern“.
+Q Während des Rundgangs darf man …|in der Notaufnahme nicht sprechen.|die Patienten besuchen.|*keine Fotos machen.||„Fotografieren ist im ganzen Krankenhaus verboten“. Ở khoa cấp cứu chỉ cần nói khẽ („leise“).
+C Sie wechseln alle drei Monate die [Abteilung], damit Sie möglichst viele Bereiche kennenlernen.
+C Ihren [Dienstplan] bekommen Sie immer vier Wochen vorher.
+C Unser [Wohnheim] ist im Moment leider voll.
+C Fotografieren ist im ganzen Krankenhaus [verboten].
+C Wir müssen die Patienten [schützen].
+
+# b3|Informationen zum Auslandssemester|Học tập
+I Dạng Hören Teil 2. Bạn dự buổi thông tin về học kỳ ở nước ngoài tại trường đại học. Trong bài thi chỉ được nghe một lần.
+V Herr Winter=6
+W das Auslandssemester|die Auslandssemester|học kỳ ở nước ngoài
+W die Frist|die Fristen|thời hạn
+W der Lebenslauf|die Lebensläufe|sơ yếu lý lịch
+W die Studiengebühren||học phí
+W anerkennen|man erkennt an|công nhận
+W der Zeitpunkt|die Zeitpunkte|thời điểm
+A Herr Winter: Guten Tag, liebe Studierende! Ich bin Martin Winter vom Büro für Internationales. Schön, dass so viele gekommen sind, obwohl draußen die Sonne scheint. In den nächsten zwanzig Minuten erkläre ich Ihnen, wie Sie ein Semester im Ausland verbringen können.
+A Herr Winter: Die wichtigste Frage zuerst: Wann ist der richtige Zeitpunkt? Theoretisch können Sie schon ab dem dritten Semester gehen. Aus meiner Erfahrung empfehle ich aber das fünfte. Dann haben Sie die schwierigsten Prüfungen hinter sich und wissen besser, was Sie fachlich interessiert.
+A Herr Winter: Unsere Universität hat ungefähr sechzig Partner in ganz Europa. Dort zahlen Sie keine Studiengebühren. Wer lieber an eine andere Hochschule möchte, darf das natürlich, muss sich dann aber um alles selbst kümmern. Das kostet Zeit und oft auch Geld.
+A Herr Winter: Viele von Ihnen haben Angst, dass ihre Sprachkenntnisse nicht reichen. Machen Sie sich keine Sorgen: An den meisten Partneruniversitäten gibt es Kurse auf Englisch, und die Universität bietet vor der Abreise kostenlose Sprachkurse an. Sie müssen die Landessprache also nicht perfekt können.
+A Herr Winter: Nun zur Bewerbung. Die Frist für das nächste Wintersemester endet am fünfzehnten Februar. Sie brauchen einen Lebenslauf, eine Liste Ihrer Noten und einen Brief, in dem Sie Ihre Gründe erklären. Glauben Sie mir: Dieser Brief ist wichtiger als die Noten, denn wir möchten verstehen, was Sie vorhaben.
+A Herr Winter: Und noch ein Tipp. Klären Sie vor der Reise mit Ihren Professoren, welche Kurse später anerkannt werden. Letztes Jahr hat das eine Studentin vergessen, und sie musste zwei Prüfungen noch einmal machen. Das ist wirklich ärgerlich.
+A Herr Winter: So, jetzt berichtet Aylin von ihrer Zeit in Portugal. Ihre Fragen beantworten wir danach gemeinsam.
+Q Herr Winter findet, man sollte …|sofort im ersten Jahr ins Ausland gehen.|*im fünften Semester ins Ausland gehen.|erst nach dem Studium ins Ausland gehen.||Từ học kỳ ba đã đi được, nhưng ông khuyên: „Aus meiner Erfahrung empfehle ich aber das fünfte“.
+Q An den Partneruniversitäten …|*ist das Studium kostenlos.|muss man alles selbst organisieren.|gibt es nur sechzig Plätze.||„Dort zahlen Sie keine Studiengebühren“. 60 là số trường đối tác, không phải số chỗ.
+Q Vor der Reise kann man …|eine Sprachprüfung machen.|Geld für einen Sprachkurs bekommen.|*an der Universität kostenlos eine Sprache lernen.||„die Universität bietet vor der Abreise kostenlose Sprachkurse an“.
+Q Bei der Bewerbung ist besonders wichtig, …|dass man sehr gute Noten hat.|*dass man seine Gründe gut erklärt.|dass man schon im Ausland war.||„Dieser Brief ist wichtiger als die Noten“; đó là thư nêu lý do.
+Q Eine Studentin musste Prüfungen wiederholen, weil …|sie zu wenig gelernt hatte.|sie zu spät zurückgekommen ist.|*sie vorher nicht mit ihren Professoren gesprochen hatte.||Cô quên hỏi trước các giáo sư môn nào được công nhận: „Letztes Jahr hat das eine Studentin vergessen“.
+C Theoretisch können Sie schon [ab] dem dritten Semester gehen.
+C … muss sich dann aber um alles selbst [kümmern].
+C Die [Frist] für das nächste Wintersemester endet am fünfzehnten Februar.
+C Dieser Brief ist [wichtiger] als die Noten.
+C Klären Sie vor der Reise mit Ihren Professoren, welche Kurse später [anerkannt] werden.
+
+# b4|Besuch in einem Wohnprojekt|Nhà ở
+I Dạng Hören Teil 2. Bạn tham quan một dự án nhà ở nhiều thế hệ. Trong bài thi chỉ được nghe một lần.
+V Frau Arnold=0
+W die Generation|die Generationen|thế hệ
+W gemeinsam||chung, cùng nhau
+W der Bewohner|die Bewohner|cư dân
+W die Werkstatt|die Werkstätten|xưởng
+W gegenseitig||lẫn nhau
+W die Warteliste|die Wartelisten|danh sách chờ
+A Frau Arnold: Hallo zusammen und willkommen im Haus Lindenhof! Mein Name ist Gisela Arnold, ich bin einundsiebzig und wohne seit dem ersten Tag hier. Als mein Mann gestorben ist, war mir unser altes Haus viel zu groß und zu still. Meine Tochter hat mir dann von diesem Projekt erzählt, und ich habe es nie bereut.
+A Frau Arnold: Was ist bei uns anders als in einem normalen Mietshaus? Hier leben fünfunddreißig Menschen, die jüngste Bewohnerin ist vier Monate alt, der älteste neunundachtzig Jahre. Jeder hat eine eigene Wohnung mit Küche und Bad. Darauf legen wir großen Wert, denn alle brauchen einen Ort für sich.
+A Frau Arnold: Trotzdem machen wir vieles gemeinsam. Hier rechts sehen Sie die Werkstatt, und dahinter liegt der große Gemeinschaftsraum. Dort kochen wir jeden Mittwoch zusammen. Man muss nicht mitmachen, aber die meisten kommen gern.
+A Frau Arnold: Das Wichtigste ist, dass wir uns gegenseitig helfen. Ich hole zum Beispiel zweimal in der Woche die Zwillinge aus dem zweiten Stock von der Schule ab. Dafür trägt mir ihr Vater die schweren Getränkekisten nach oben. Feste Regeln haben wir dafür nicht, das funktioniert einfach so.
+A Frau Arnold: Natürlich gibt es auch mal Streit, meistens wegen der Fahrräder im Flur. Einmal im Monat setzen wir uns deshalb zusammen und sprechen über alle Probleme. Entscheidungen treffen wir nur, wenn alle zustimmen können. Das dauert manchmal lange, aber am Ende sind alle zufrieden.
+A Frau Arnold: Vielleicht möchten Sie jetzt auch hier einziehen? Zurzeit ist leider keine Wohnung frei, und auf der Warteliste stehen schon vierzig Personen. In der Nachbarstadt wird aber gerade ein ähnliches Haus gebaut. Informationen darüber finden Sie auf dem Tisch am Eingang. So, und nun zeige ich Ihnen den Garten.
+Q Frau Arnold ist in das Haus gezogen, weil …|sie in der Nähe ihrer Tochter leben wollte.|*sie sich in ihrem alten Haus allein gefühlt hat.|ihr altes Haus zu teuer war.||Chồng mất, ngôi nhà cũ „viel zu groß und zu still“. Con gái chỉ là người kể cho bà về dự án.
+Q Die Bewohner …|teilen sich eine Küche.|sind alle über sechzig.|*haben alle eine eigene Wohnung.||„Jeder hat eine eigene Wohnung mit Küche und Bad“.
+Q Am Mittwoch …|*kann man zusammen kochen.|müssen alle in der Werkstatt helfen.|gibt es eine Besprechung.||„Dort kochen wir jeden Mittwoch zusammen“, không bắt buộc.
+Q Frau Arnold hilft einer Familie. Sie …|trägt die Einkäufe nach oben.|*holt die Kinder von der Schule ab.|passt am Abend auf das Baby auf.||„Ich hole zum Beispiel zweimal in der Woche die Zwillinge … von der Schule ab“. Người mang đồ nặng là bố của hai bé.
+Q Wer so wohnen möchte, …|kann nächsten Monat einziehen.|soll sich auf die Warteliste setzen.|*kann sich über ein neues Haus in einer anderen Stadt informieren.||Hiện không còn chỗ, nhưng ở thành phố bên „wird aber gerade ein ähnliches Haus gebaut“.
+C Als mein Mann [gestorben] ist, war mir unser altes Haus viel zu groß und zu still.
+C Man [muss] nicht mitmachen, aber die meisten kommen gern.
+C Das Wichtigste ist, dass wir uns [gegenseitig] helfen.
+C Entscheidungen treffen wir nur, wenn alle [zustimmen] können.
+C Auf der [Warteliste] stehen schon vierzig Personen.
+
+# b5|Zurück aus dem Wanderurlaub|Du lịch
+I Dạng Hören Teil 3. Bạn nghe hai người bạn nói chuyện trên xe buýt. Trong bài thi chỉ được nghe một lần.
+V Sophie=2 Lukas=8
+W die Hütte|die Hütten|nhà nghỉ trên núi
+W die Aussicht|die Aussichten|khung cảnh nhìn từ trên cao
+W das Gewitter|die Gewitter|giông bão
+W der Muskelkater||đau cơ sau khi vận động
+W übernachten|sie übernachtet|ngủ lại qua đêm
+W die Blase|die Blasen|vết phồng rộp
+A Sophie: Lukas! Dich habe ich ja lange nicht gesehen. Du bist ja richtig braun geworden!
+A Lukas: Hallo Sophie! Ja, ich war zwei Wochen in den Alpen. Ich bin erst gestern Abend zurückgekommen.
+A Sophie: Du und wandern? Früher bist du doch sogar die zwei Stationen zur Uni mit dem Bus gefahren!
+A Lukas: Stimmt. Meine Schwester hat mich überredet. Eigentlich wollte sie mit ihrem Freund fahren, aber der hat sich kurz vorher den Fuß gebrochen.
+A Sophie: Oh, der Arme. Und, wie war es?
+A Lukas: Die ersten drei Tage waren schrecklich. Ich hatte Muskelkater und dazu Blasen an den Füßen, weil meine Schuhe ganz neu waren. Ich wollte am liebsten wieder nach Hause.
+A Sophie: Und warum bist du geblieben?
+A Lukas: Am vierten Tag haben wir auf einer Hütte übernachtet, auf über zweitausend Metern. Als ich morgens die Tür aufgemacht habe, lagen die Wolken unter uns. So eine Aussicht hatte ich noch nie gesehen. Ab da hat es mir richtig Spaß gemacht.
+A Sophie: Schön! Sind die Hütten eigentlich teuer?
+A Lukas: Nein, viel billiger als ein Hotel. Man schläft aber mit zehn oder zwölf Leuten in einem Raum. Ich habe fast jede Nacht schlecht geschlafen, weil immer jemand geschnarcht hat.
+A Sophie: Das wäre nichts für mich. Hattet ihr wenigstens gutes Wetter?
+A Lukas: Meistens schon. Einmal sind wir in ein Gewitter gekommen. Das war gefährlich, denn wir waren noch weit oben. Zum Glück haben wir eine kleine Kapelle gefunden und dort gewartet, bis es vorbei war.
+A Sophie: Da hätte ich große Angst gehabt! Würdest du trotzdem noch einmal fahren?
+A Lukas: Auf jeden Fall. Meine Schwester und ich planen schon die nächste Tour, für September. Komm doch mit!
+A Sophie: Im September schreibe ich meine Abschlussarbeit. Aber nächstes Jahr könnte ich mir das vorstellen. Ein Einzelzimmer müsste es aber schon sein!
+A Lukas: Auf manchen Hütten gibt es das sogar. So, ich muss hier aussteigen. Ich schicke dir nachher ein paar Fotos!
+A Sophie: Ja, unbedingt! Tschüss!
+R Lukas ist früher nicht gern zu Fuß gegangen.||Trước đây chỉ hai trạm anh cũng đi xe buýt: „die zwei Stationen zur Uni mit dem Bus“.
+F Lukas ist mit seiner Schwester und ihrem Freund gewandert.||Bạn trai của chị gãy chân nên không đi, Lukas đi thay.
+R Am Anfang wollte Lukas den Urlaub abbrechen.||„Ich wollte am liebsten wieder nach Hause“.
+F Auf den Hütten hat Lukas sehr gut geschlafen.||„Ich habe fast jede Nacht schlecht geschlafen“, vì có người ngáy.
+F Während des Gewitters waren sie auf einer Hütte.||Họ trú trong một nhà nguyện nhỏ: „eine kleine Kapelle“.
+R Lukas möchte wieder eine Wanderreise machen.||„Meine Schwester und ich planen schon die nächste Tour“.
+F Sophie möchte im September mitfahren.||Tháng 9 cô phải viết luận văn tốt nghiệp. Năm sau thì có thể.
+C Eigentlich wollte sie mit ihrem Freund fahren, aber der hat sich kurz vorher den Fuß [gebrochen].
+C Am vierten Tag haben wir auf einer Hütte [übernachtet].
+C So eine [Aussicht] hatte ich noch nie gesehen.
+C Zum Glück haben wir eine kleine Kapelle gefunden und dort gewartet, [bis] es vorbei war.
+C Aber nächstes Jahr könnte ich mir das [vorstellen].
+
+# b6|Eine neue Stelle|Công việc
+I Dạng Hören Teil 3. Bạn nghe hai đồng nghiệp cũ gặp lại nhau ở quán cà phê. Trong bài thi chỉ được nghe một lần.
+V Katja=1 Oliver=9
+W leiten|sie leitet|lãnh đạo, quản lý
+W der Nachfolger|die Nachfolger|người kế nhiệm
+W die Verantwortung||trách nhiệm
+W ungewohnt||chưa quen, lạ
+W das Team|die Teams|nhóm, đội
+W die Rente|die Renten|lương hưu; in Rente gehen: nghỉ hưu
+A Oliver: Katja, hallo! Wie schön, dich zu sehen! Seit du nicht mehr bei uns bist, ist es im Büro viel zu ruhig.
+A Katja: Hallo Oliver! Ich vermisse euch auch. Setz dich doch. Hast du gerade Mittagspause?
+A Oliver: Ja, eine halbe Stunde. Erzähl mal, wie ist deine neue Stelle?
+A Katja: Insgesamt sehr gut. Ich leite jetzt ein Team von sechs Leuten. Am Anfang war das ungewohnt. Ich dachte immer, dass ich alles selbst machen muss.
+A Oliver: Das kann ich mir bei dir gut vorstellen! Verdienst du denn auch mehr?
+A Katja: Ein bisschen, aber das war nicht der Grund für den Wechsel. Ich wollte einfach etwas Neues lernen. Nach acht Jahren kannte ich bei euch jede Aufgabe.
+A Oliver: Und die Kollegen?
+A Katja: Die sind nett, aber alle noch sehr jung. Abends gehen sie oft zusammen aus. Ich fahre lieber nach Hause zu meiner Familie. Und bei euch? Hat Herr Lorenz immer noch so viel Stress?
+A Oliver: Du wirst es nicht glauben: Herr Lorenz hört im Sommer auf. Er geht in Rente und will mit seiner Frau ein Jahr lang durch Europa reisen.
+A Katja: Nein! Der Mann hat doch nie Urlaub gemacht! Und wer wird sein Nachfolger?
+A Oliver: Das weiß noch niemand. Man hat mich gefragt, ob ich die Stelle haben möchte.
+A Katja: Das ist ja toll! Du machst das doch, oder?
+A Oliver: Ich bin mir nicht sicher. Man hat viel mehr Verantwortung und muss oft am Wochenende arbeiten. Meine Kinder sind noch klein, und ich möchte sie nicht nur schlafend sehen.
+A Katja: Das verstehe ich. Sprich doch offen mit der Geschäftsleitung. Vielleicht kannst du an zwei Tagen von zu Hause arbeiten. Bei mir geht das auch.
+A Oliver: Das ist eine gute Idee. Daran habe ich noch gar nicht gedacht. Oh, schon zehn vor eins, ich muss los!
+A Katja: Ruf mich an, wenn du dich entschieden hast. Und grüß die anderen von mir!
+F Katja und Oliver arbeiten in derselben Firma.||Katja đã nghỉ ở công ty của Oliver: „Seit du nicht mehr bei uns bist“.
+R Katja hat jetzt eine leitende Aufgabe.||„Ich leite jetzt ein Team von sechs Leuten“.
+F Katja hat gewechselt, weil sie mehr Geld verdienen wollte.||„das war nicht der Grund für den Wechsel“; cô muốn học điều mới.
+F Katja geht abends oft mit ihren neuen Kollegen aus.||„Ich fahre lieber nach Hause zu meiner Familie“.
+R Herr Lorenz möchte nach dem Ende seiner Arbeit reisen.||Ông nghỉ hưu và đi khắp châu Âu một năm.
+F Oliver freut sich sehr auf die neue Aufgabe.||Anh còn phân vân: „Ich bin mir nicht sicher“, vì nhiều trách nhiệm và con còn nhỏ.
+R Katja arbeitet manchmal zu Hause.||„Bei mir geht das auch“, nói về việc làm hai ngày ở nhà.
+C Ich wollte einfach etwas [Neues] lernen.
+C Er geht in [Rente] und will mit seiner Frau ein Jahr lang durch Europa reisen.
+C Man hat mich gefragt, [ob] ich die Stelle haben möchte.
+C Man hat viel mehr [Verantwortung] und muss oft am Wochenende arbeiten.
+C Ruf mich an, wenn du dich [entschieden] hast.
+
+# b7|Rückenschmerzen|Sức khỏe
+I Dạng Hören Teil 3. Bạn nghe hai người hàng xóm nói chuyện ở cầu thang. Trong bài thi chỉ được nghe một lần.
+W die Bewegung|die Bewegungen|sự vận động
+W verschreiben|er verschreibt|kê đơn
+W die Krankenkasse|die Krankenkassen|quỹ bảo hiểm y tế
+W untersuchen|er untersucht|khám
+W die Praxis|die Praxen|phòng khám
+W gießen|sie gießt|tưới
+A Frau Hahn: Guten Tag, Herr Bergmann. Sie gehen ja ganz langsam die Treppe hoch. Ist alles in Ordnung?
+A Herr Bergmann: Ach, Frau Hahn, mein Rücken! Seit drei Wochen habe ich Schmerzen. Ich habe unserer Tochter beim Umzug geholfen und dabei eine Waschmaschine getragen.
+A Frau Hahn: Eine Waschmaschine! In Ihrem Alter! Waren Sie beim Arzt?
+A Herr Bergmann: Ja, letzte Woche. Er hat mich untersucht und gesagt, dass es zum Glück nichts Schlimmes ist. Tabletten wollte er mir nicht geben. Ich soll mich viel bewegen.
+A Frau Hahn: Da hat er recht. Ich hatte vor zwei Jahren das gleiche Problem. Zuerst habe ich nur im Bett gelegen, aber davon wurde es immer schlimmer.
+A Herr Bergmann: Und was hat Ihnen geholfen?
+A Frau Hahn: Schwimmen und jeden Morgen zehn Minuten Gymnastik. Meine Krankenkasse hat sogar einen Kurs bezahlt. Fragen Sie doch mal bei Ihrer nach.
+A Herr Bergmann: Das wusste ich gar nicht. Der Arzt hat mir außerdem Massagen verschrieben. Aber in der Praxis in der Bahnhofstraße bekomme ich erst in sechs Wochen einen Termin.
+A Frau Hahn: Versuchen Sie es doch in der neuen Praxis neben der Post. Die hat erst im Januar geöffnet und noch nicht so viele Patienten.
+A Herr Bergmann: Das ist ein guter Tipp. Da rufe ich gleich an.
+A Frau Hahn: Und wie machen Sie das jetzt mit dem Einkaufen? Soll ich Ihnen etwas mitbringen? Ich gehe sowieso gleich zum Markt.
+A Herr Bergmann: Das ist sehr freundlich, aber das macht zurzeit mein Sohn. Er kommt jeden zweiten Tag vorbei. Sie könnten mir aber einen anderen Gefallen tun. Nächste Woche fahre ich zu meiner Schwester. Könnten Sie so lange meine Blumen gießen?
+A Frau Hahn: Selbstverständlich. Sie haben ja im Sommer auch auf meine Katze aufgepasst. Werfen Sie mir den Schlüssel einfach in den Briefkasten.
+A Herr Bergmann: Vielen Dank, das mache ich. Und jetzt muss ich mich ein bisschen hinsetzen.
+A Frau Hahn: Aber nicht zu lange! Denken Sie an die Bewegung!
+R Herr Bergmann hat Schmerzen, weil er etwas Schweres getragen hat.||Ông khiêng máy giặt khi giúp con gái chuyển nhà.
+F Der Arzt hat Herrn Bergmann Tabletten verschrieben.||„Tabletten wollte er mir nicht geben“. Bác sĩ chỉ kê đơn mát-xa.
+R Frau Hahn hatte früher auch Rückenschmerzen.||„Ich hatte vor zwei Jahren das gleiche Problem“.
+F Frau Hahn musste ihren Kurs selbst bezahlen.||„Meine Krankenkasse hat sogar einen Kurs bezahlt“.
+R In der neuen Praxis bekommt man wahrscheinlich schneller einen Termin.||Phòng khám mới mở, „noch nicht so viele Patienten“.
+F Frau Hahn kauft für Herrn Bergmann ein.||„das macht zurzeit mein Sohn“.
+F Frau Hahn passt nächste Woche auf eine Katze auf.||Cô sẽ tưới hoa. Con mèo là của cô, và ông đã trông giúp hồi mùa hè.
+C Er hat mich [untersucht] und gesagt, dass es zum Glück nichts Schlimmes ist.
+C Zuerst habe ich nur im Bett gelegen, aber davon wurde es immer [schlimmer].
+C Der Arzt hat mir außerdem Massagen [verschrieben].
+C Könnten Sie so lange meine Blumen [gießen]?
+C Sie haben ja im Sommer auch auf meine Katze [aufgepasst].
+
+# b8|Eine Innenstadt ohne Autos?|Môi trường
+I Dạng Hören Teil 4. Thảo luận trên đài: có nên cấm ô tô trong trung tâm thành phố? Ai nói điều này? Trong bài thi được nghe hai lần.
+V Moderatorin=1 Frau Stein=3 Herr Fuchs=6
+P Moderatorin|Frau Stein|Herr Fuchs
+W die Innenstadt|die Innenstädte|trung tâm thành phố
+W der Kunde|die Kunden|khách hàng
+W die Luft||không khí
+W der Stadtrand|die Stadtränder|rìa thành phố
+W der Handwerker|die Handwerker|thợ thủ công, thợ sửa chữa
+W der Kompromiss|die Kompromisse|sự thỏa hiệp
+A Moderatorin: Guten Abend, liebe Hörerinnen und Hörer! Seit Monaten wird in unserer Stadt gestritten: Sollen Autos aus der Innenstadt verschwinden? Darüber spreche ich heute mit der Ärztin Nora Stein, die sich in einer Bürgergruppe für eine autofreie Innenstadt engagiert, und mit Rolf Fuchs, der ein Möbelgeschäft in der Hauptstraße hat. Frau Stein, warum sind Sie für das Verbot?
+A Frau Stein: Vor allem wegen der Gesundheit. In meine Praxis kommen immer mehr Kinder mit Husten und Asthma. Viele von ihnen wohnen an der Hauptstraße. Außerdem ist es dort so laut, dass man kaum draußen sitzen kann.
+A Herr Fuchs: Saubere Luft möchte ich natürlich auch. Aber wer kauft bei mir einen Schrank und fährt ihn dann mit dem Bus nach Hause? Wenn die Kunden nicht mehr parken können, fahren sie in das große Einkaufszentrum am Stadtrand.
+A Moderatorin: Diese Sorge haben viele Geschäftsleute. Frau Stein, was antworten Sie Herrn Fuchs?
+A Frau Stein: Man kann doch Möbel auch liefern lassen. Und in anderen Städten hat man gesehen, dass die Leute länger bleiben und mehr einkaufen, wenn es Bäume, Bänke und Cafés gibt statt Parkplätze.
+A Herr Fuchs: In großen Städten mit einer U-Bahn vielleicht. Bei uns fährt der Bus aber nur einmal in der Stunde, und nach zwanzig Uhr gar nicht mehr. Solange das so ist, brauchen die Leute vom Land ihr Auto.
+A Frau Stein: Da gebe ich Ihnen recht. Der Busverkehr muss zuerst besser werden. Das fordern wir auch schon lange.
+A Moderatorin: Interessant, da sind Sie sich also einig. Ich habe selbst letzte Woche fast vierzig Minuten auf einen Bus gewartet. Was ist denn mit älteren Menschen, die nicht gut laufen können?
+A Frau Stein: Für sie muss es natürlich Ausnahmen geben, genauso für Krankenwagen und Handwerker. Niemand möchte, dass jemand nicht mehr zum Arzt kommt.
+A Herr Fuchs: Ich könnte mir einen Kompromiss vorstellen. Man könnte die Innenstadt zuerst nur am Samstag sperren und nach einem Jahr schauen, was sich verändert hat.
+A Frau Stein: Ein Tag in der Woche ist mir eigentlich zu wenig. Aber als erster Schritt wäre das besser als nichts.
+A Moderatorin: Ein Vorschlag, über den der Stadtrat vielleicht schon im März sprechen wird. Liebe Hörerinnen und Hörer, was meinen Sie? Schreiben Sie uns! Vielen Dank an meine Gäste.
+S Der Verkehr macht Kinder krank.|1||Cô Stein là bác sĩ và gặp nhiều trẻ bị ho, hen suyễn.
+S Ohne Parkplätze verlieren die Geschäfte Kunden.|2||Ông Fuchs lo khách sẽ đến trung tâm mua sắm ở ngoại ô.
+S In einer schönen Innenstadt geben die Menschen mehr Geld aus.|1||„dass die Leute länger bleiben und mehr einkaufen“.
+S Menschen aus den Dörfern brauchen zurzeit noch ein Auto.|2||„brauchen die Leute vom Land ihr Auto“, vì xe buýt chạy quá ít.
+S Ich musste vor Kurzem sehr lange auf den Bus warten.|0||Người dẫn chương trình kể: „fast vierzig Minuten auf einen Bus gewartet“.
+S Bestimmte Personen sollen weiterhin fahren dürfen.|1||„Für sie muss es natürlich Ausnahmen geben“.
+S Man sollte das Verbot zuerst an einem Tag in der Woche testen.|2||„zuerst nur am Samstag sperren“.
+S Die Politik diskutiert vielleicht bald über diese Idee.|0||„über den der Stadtrat vielleicht schon im März sprechen wird“.
+C Außerdem ist es dort so laut, dass man [kaum] draußen sitzen kann.
+C Man kann doch Möbel auch [liefern] lassen.
+C [Solange] das so ist, brauchen die Leute vom Land ihr Auto.
+C Für sie muss es natürlich [Ausnahmen] geben.
+C Ich könnte mir einen [Kompromiss] vorstellen.
+
+# b9|Brauchen Kinder Hausaufgaben?|Học tập
+I Dạng Hören Teil 4. Thảo luận trên đài: có nên bỏ bài tập về nhà? Ai nói điều này? Trong bài thi được nghe hai lần.
+V Moderator=5 Frau Roth=2 Herr Engel=8
+P Moderator|Frau Roth|Herr Engel
+W die Hausaufgabe|die Hausaufgaben|bài tập về nhà
+W abschaffen|man schafft ab|bãi bỏ
+W die Grundschule|die Grundschulen|trường tiểu học
+W selbstständig||tự lập
+W der Unterschied|die Unterschiede|sự khác biệt
+W der Unterricht||giờ học
+A Moderator: Herzlich willkommen zu unserer Sendung! Heute geht es um ein Thema, über das in vielen Familien jeden Nachmittag gestritten wird: Hausaufgaben. Bei mir im Studio sind Sabine Roth, Mutter von drei Kindern, und Jens Engel, der seit fünfzehn Jahren an einer Grundschule unterrichtet. Frau Roth, Sie möchten die Hausaufgaben abschaffen. Warum?
+A Frau Roth: Weil sie unseren Alltag kaputt machen. Meine Kinder kommen um vier Uhr müde nach Hause und müssen sich dann noch einmal an den Tisch setzen. Für Freunde oder Sport bleibt kaum Zeit.
+A Herr Engel: Das kann ich verstehen. Aber Kinder lernen durch Hausaufgaben, selbstständig zu arbeiten. In der Klasse hilft immer jemand. Zu Hause müssen sie es allein versuchen.
+A Frau Roth: Allein? Bei uns sitze ich jeden Abend daneben und erkläre Mathematik. Eigentlich mache ich die Arbeit der Lehrer.
+A Moderator: Ich muss lachen, denn bei uns war es früher genauso. Mein Vater hat meine Aufsätze immer heimlich verbessert, und der Lehrer hat es natürlich gemerkt.
+A Herr Engel: Und genau das ist nicht gut! Eltern sollen nicht verbessern. Wenn ein Kind etwas nicht kann, muss ich das als Lehrer sehen. Nur dann kann ich helfen.
+A Frau Roth: Es gibt aber noch ein anderes Problem. Manche Eltern haben keine Zeit oder sprechen nicht gut Deutsch. Ihre Kinder bekommen dann schlechtere Noten. Das ist doch ungerecht!
+A Herr Engel: Das stimmt leider. Deshalb bieten wir an unserer Schule am Nachmittag eine Stunde an, in der die Kinder ihre Aufgaben mit einem Lehrer machen können.
+A Moderator: Und wie kommt das bei den Familien an?
+A Herr Engel: Sehr gut. Mehr als die Hälfte der Kinder macht mit. Und zu Hause haben sie dann wirklich frei.
+A Frau Roth: So etwas hätte ich mir für meine Kinder auch gewünscht. Damit könnte ich leben.
+A Moderator: Frau Roth, das klingt, als ob Sie Ihre Meinung ein bisschen geändert hätten.
+A Frau Roth: Na ja, gegen das Üben habe ich ja nichts. Es soll nur in der Schule stattfinden und nicht bei uns am Küchentisch.
+A Herr Engel: Lesen sollten die Kinder aber jeden Tag auch zu Hause, wenigstens zehn Minuten. Das kann keine Schule ersetzen.
+A Moderator: Vielen Dank für das Gespräch! Nächste Woche sprechen wir über Noten in der Grundschule.
+S Wegen der Hausaufgaben haben Kinder zu wenig Freizeit.|1||„Für Freunde oder Sport bleibt kaum Zeit“.
+S Durch Hausaufgaben lernen Kinder, ohne Hilfe zu arbeiten.|2||„selbstständig zu arbeiten“.
+S Als Kind habe ich bei den Hausaufgaben Hilfe von meinem Vater bekommen.|0||Người dẫn chương trình kể bố từng lén sửa bài văn cho mình.
+S Es ist wichtig, dass Lehrer die Fehler der Kinder sehen.|2||„Wenn ein Kind etwas nicht kann, muss ich das als Lehrer sehen“.
+S Hausaufgaben sind unfair, weil nicht alle Eltern helfen können.|1||„Das ist doch ungerecht!“
+S An meiner Schule können Kinder die Aufgaben am Nachmittag mit einem Lehrer machen.|2||Ông Engel kể về giờ làm bài buổi chiều ở trường mình.
+S Die Kinder sollen üben, aber nicht zu Hause.|1||„Es soll nur in der Schule stattfinden“.
+S Kinder sollten zu Hause täglich lesen.|2||„Lesen sollten die Kinder aber jeden Tag auch zu Hause“.
+C Weil sie unseren [Alltag] kaputt machen.
+C Mein Vater hat meine Aufsätze immer heimlich [verbessert].
+C Ihre Kinder bekommen dann [schlechtere] Noten.
+C Mehr als die [Hälfte] der Kinder macht mit.
+C Lesen sollten die Kinder aber jeden Tag auch zu Hause, [wenigstens] zehn Minuten.
+
+# b10|Mit dem Flugzeug in den Urlaub?|Du lịch, môi trường
+I Dạng Hören Teil 4. Thảo luận trên đài: còn nên đi nghỉ bằng máy bay không? Ai nói điều này? Trong bài thi được nghe hai lần.
+V Moderatorin=0 Herr Yildiz=9 Frau Beck=4
+P Moderatorin|Herr Yildiz|Frau Beck
+W der Flug|die Flüge|chuyến bay
+W genießen|sie genießt|tận hưởng
+W zustimmen|er stimmt zu|đồng ý
+W das Reiseziel|die Reiseziele|điểm đến
+W der Tourismus||du lịch
+W das schlechte Gewissen||cảm giác áy náy
+A Moderatorin: Guten Tag und willkommen bei unserer Diskussion! In zwei Wochen beginnen die Sommerferien, und viele Familien fliegen in die Sonne. Aber darf man das heute noch? Meine Gäste sind Deniz Yildiz, Inhaber eines Reisebüros, und die Studentin Franziska Beck, die seit vier Jahren nicht mehr geflogen ist. Frau Beck, fällt Ihnen das schwer?
+A Frau Beck: Am Anfang ja. Meine Freunde haben mir Fotos vom Strand geschickt, und ich saß im Regionalzug. Aber inzwischen genieße ich das langsame Reisen. Der Urlaub beginnt für mich schon am Bahnhof und nicht erst im Hotel.
+A Herr Yildiz: Das klingt schön, Frau Beck. Aber nicht jeder hat so viel Zeit. Wer nur zwei Wochen Urlaub im Jahr hat, möchte nicht vier Tage davon im Zug sitzen.
+A Moderatorin: Und billiger ist die Bahn auch nicht immer. Ich wollte letztes Jahr mit dem Zug nach Rom fahren. Am Ende habe ich doch einen Flug gebucht, weil er nur halb so viel gekostet hat.
+A Frau Beck: Genau das ist der Fehler! Flüge sind zu billig. Der Staat müsste dafür sorgen, dass Bahnfahren günstiger wird als Fliegen.
+A Herr Yildiz: Dann könnten aber nur noch reiche Leute weit reisen. Das finde ich nicht richtig. Vergessen Sie auch nicht, dass viele Menschen in den Urlaubsländern vom Tourismus leben. Ohne Gäste verlieren sie ihre Arbeit.
+A Frau Beck: Das ist ein wichtiger Punkt. Ich sage ja nicht, dass niemand mehr reisen soll. Aber muss es für ein Wochenende nach Mallorca sein?
+A Herr Yildiz: Nein, da stimme ich Ihnen zu. Solche Kurzreisen verkaufe ich in meinem Reisebüro gar nicht mehr. Ich empfehle meinen Kunden, seltener zu fliegen und dafür länger zu bleiben.
+A Moderatorin: Machen Ihre Kunden das wirklich, Herr Yildiz?
+A Herr Yildiz: Immer mehr. Besonders die jüngeren fragen, wie sie mit dem Zug ans Ziel kommen. Vor fünf Jahren hat mich das noch niemand gefragt.
+A Frau Beck: Das macht mir Hoffnung. Man muss nicht perfekt sein. Wenn viele Menschen ein bisschen ändern, hilft das mehr, als wenn wenige alles richtig machen.
+A Moderatorin: Ein schönes Schlusswort. Ich werde es dieses Jahr jedenfalls noch einmal mit der Bahn versuchen. Vielen Dank an Sie beide!
+S Für mich ist schon die Fahrt ein Teil vom Urlaub.|2||„Der Urlaub beginnt für mich schon am Bahnhof“.
+S Lange Bahnfahrten kosten zu viel von den wenigen Urlaubstagen.|1||Ông Yildiz: chỉ có hai tuần nghỉ thì không ai muốn ngồi tàu bốn ngày.
+S Ich bin geflogen, weil das Ticket günstiger war.|0||Người dẫn chương trình: vé máy bay đi Rom chỉ bằng nửa giá tàu.
+S Die Politik sollte Bahnreisen billiger machen.|2||„Der Staat müsste dafür sorgen“.
+S Der Tourismus ist für viele Menschen im Ausland wichtig.|1||„viele Menschen in den Urlaubsländern vom Tourismus leben“.
+S Man sollte weniger oft fliegen, aber länger am Urlaubsort bleiben.|1||„seltener zu fliegen und dafür länger zu bleiben“.
+S Auch kleine Veränderungen helfen, wenn viele mitmachen.|2||„Wenn viele Menschen ein bisschen ändern“.
+S Ich möchte im nächsten Urlaub mit dem Zug fahren.|0||„Ich werde es dieses Jahr jedenfalls noch einmal mit der Bahn versuchen“.
+C Aber inzwischen [genieße] ich das langsame Reisen.
+C Am Ende habe ich doch einen Flug gebucht, weil er nur [halb] so viel gekostet hat.
+C Ohne Gäste [verlieren] sie ihre Arbeit.
+C Ich empfehle meinen Kunden, [seltener] zu fliegen und dafür länger zu bleiben.
+C Das macht mir [Hoffnung].
