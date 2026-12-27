@@ -50,19 +50,45 @@ function quiz(box,items,done){const fs=[];
  box.append(b)}
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let micOff=!SR;
 const toks=t=>clean(t).replace(/[.,!?;:"]/g,'').split(' ').filter(Boolean);
-function listen(b,out,cb){if(micOff){out.textContent='Micro không dùng được ở đây. Hãy mở app bằng Chrome, hoặc gõ câu trả lời.';return}
- const r=new SR(),old=b.textContent;let got=false;r.lang='de-DE';r.interimResults=false;b.textContent='Đang nghe...';b.disabled=true;
- r.onresult=e=>{got=true;cb([...e.results].map(x=>x[0].transcript).join(' '))};
- r.onerror=e=>{got=true;if(e.error==='not-allowed'||e.error==='service-not-allowed'||e.error==='audio-capture')out.textContent='Chưa dùng được micro. Hãy mở app bằng Chrome và cho phép micro, hoặc gõ câu trả lời.';else out.textContent='Chưa nghe rõ, thử lại nhé.'};
- r.onend=()=>{b.textContent=old;b.disabled=false;if(!got)out.textContent='Chưa nghe rõ, thử lại nhé.'};
- try{r.start()}catch(e){b.textContent=old;b.disabled=false}}
-function speak(d,i,log){if(!d.s)return;const c=card('4. Nói theo câu mẫu · Nachsprechen');c.append(el('p','Nghe, nhắc lại. Từ màu đỏ là từ máy chưa nghe ra, luyện lại từ đó. Đây không phải điểm phát âm.','m'));
- d.s.forEach(t=>{const p=el('p',t),o=el('p',null,'m'),r=el('div',null,'r');const m=btn('🎤 Nói',()=>listen(m,o,h=>{const bag=toks(h);let n=0;const w=t.split(' ');p.textContent='';
-   w.forEach(x=>{const k=bag.indexOf(toks(x)[0]),ok=k>=0;if(ok){bag.splice(k,1);n++}p.append(el('span',x,ok?'ok':'no'),' ')});o.textContent='Máy nghe được: '+h+' ('+n+'/'+w.length+' từ)';log('Nói',n,w.length)}));
-  r.append(btn('▶ Nghe',()=>say(t)),m);c.append(p,r,o)});
+let active=null;
+function hush(){if(player)player.pause();if(window.speechSynthesis)speechSynthesis.cancel()}
+const MICHELP='Máy này chưa nhận giọng nói trực tiếp. Hãy dùng ô bên dưới: chạm vào ô, chọn bàn phím tiếng Đức, bấm biểu tượng micro trên bàn phím rồi nói.';
+function listen(b,out,cb,fail){
+ if(active){const w=active;w.stop();if(w.b===b)return}
+ if(micOff){out.textContent=MICHELP;if(fail)fail();return}
+ hush();const r=new SR(),old=b.textContent;let text='',err='',done=false,t1,t2;
+ r.lang='de-DE';r.interimResults=true;r.continuous=false;
+ const finish=()=>{if(done)return;done=true;clearTimeout(t1);clearTimeout(t2);if(active===me)active=null;b.textContent=old;b.className='';
+  if(text.trim()){cb(text.trim());return}
+  if(['not-allowed','service-not-allowed','audio-capture','language-not-supported'].includes(err))out.textContent='Chưa dùng được micro ('+err+'). '+MICHELP;
+  else if(err==='network')out.textContent='Cần có mạng để nhận giọng nói. '+MICHELP;
+  else out.textContent='Chưa nghe rõ. Bấm Nói rồi đọc to, hoặc dùng ô bên dưới.';
+  if(fail)fail()};
+ const me={b,stop(){try{r.stop()}catch(e){}t2=setTimeout(()=>{try{r.abort()}catch(e){}finish()},1500)}};
+ r.onresult=e=>{text=[...e.results].map(x=>x[0].transcript).join(' ');out.textContent='Đang nghe: '+text};
+ r.onerror=e=>{err=e.error};r.onend=finish;
+ active=me;b.textContent='⏹ Dừng';b.className='on';out.textContent='Đang nghe, hãy nói...';
+ try{r.start();t1=setTimeout(()=>me.stop(),12000)}catch(e){err='not-allowed';finish()}}
+let rec=null;
+function recorder(row,out){if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder)return;
+ let url=null;const back=btn('▶ Giọng mình',()=>{hush();player=new Audio(url);player.play().catch(()=>out.textContent='Chưa phát được bản thu.')});back.hidden=true;
+ const b=btn('⏺ Thu âm',async()=>{if(rec){const same=rec.b===b;rec.m.stop();if(same)return}
+  hush();b.disabled=true;try{const st=await navigator.mediaDevices.getUserMedia({audio:true}),m=new MediaRecorder(st),ch=[];const me={b,m};
+   m.ondataavailable=e=>{if(e.data.size)ch.push(e.data)};
+   m.onstop=()=>{clearTimeout(t);st.getTracks().forEach(x=>x.stop());if(rec===me)rec=null;b.textContent='⏺ Thu lại';b.className='';if(!ch.length)return;if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(new Blob(ch,{type:m.mimeType||'audio/mp4'}));back.hidden=false;out.textContent='Bấm "Giọng mình" rồi so với "Nghe".'};
+   const t=setTimeout(()=>m.state!=='inactive'&&m.stop(),20000);m.start();rec=me;b.textContent='⏹ Dừng thu';b.className='on';out.textContent='Đang thu...'}
+  catch(e){out.textContent=e.name==='NotAllowedError'?'Micro đang bị chặn. Hãy cho phép micro cho trang này trong cài đặt trình duyệt, rồi tải lại trang.':'Không mở được micro trên máy này.'}
+  b.disabled=false});row.append(b,back)}
+function speak(d,i,log){if(!d.s)return;const c=card('4. Nói theo câu mẫu · Nachsprechen');c.append(el('p','Nghe, nhắc lại. Từ màu đỏ là từ máy chưa nghe ra, luyện lại từ đó. Đây không phải điểm phát âm. Bấm Thu âm để nghe lại giọng mình và so với câu mẫu.','m'));
+ d.s.forEach(t=>{const p=el('p',t),o=el('p',null,'m'),r=el('div',null,'r');const grade=h=>{const bag=toks(h);let n=0;const w=t.split(' ');p.textContent='';
+   w.forEach(x=>{const k=bag.indexOf(toks(x)[0]),ok=k>=0;if(ok){bag.splice(k,1);n++}p.append(el('span',x,ok?'ok':'no'),' ')});o.textContent='Máy nghe được: '+h+' ('+n+'/'+w.length+' từ)';log('Nói',n,w.length)};
+  const alt=el('div'),inp=el('input');alt.hidden=micOff?false:true;inp.placeholder='Nói bằng micro của bàn phím, hoặc gõ';inp.lang='de';inp.autocomplete='off';inp.spellcheck=false;
+  const chk=()=>{if(inp.value.trim()){grade(inp.value);inp.value=''}};inp.onkeydown=e=>{if(e.key==='Enter')chk()};alt.append(inp,btn('Kiểm tra',chk));
+  const m=btn('🎤 Nói',()=>listen(m,o,grade,()=>alt.hidden=false));
+  r.append(btn('▶ Nghe',()=>say(t)),m);recorder(r,o);c.append(p,r,o,alt)});
  const f=card('5. Trả lời · Sprechen');const ta=el('textarea'),o=el('p',null,'m'),r=el('div',null,'r');ta.rows=4;ta.placeholder='Bấm Nói, hoặc gõ câu trả lời tiếng Đức';ta.style.cssText='width:100%;box-sizing:border-box;font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px';
- const m=btn('🎤 Nói',()=>listen(m,o,h=>{ta.value=(ta.value+' '+h).trim()}));
- r.append(btn('▶ Nghe câu hỏi',()=>say(d.f[0])),m);
+ const m=btn('🎤 Nói',()=>listen(m,o,h=>{ta.value=(ta.value+' '+h).trim();o.textContent=''}));
+ r.append(btn('▶ Nghe câu hỏi',()=>say(d.f[0])),m);recorder(r,o);
  if(sample){const ai=btn('AI sửa bài',async()=>{if(!ta.value.trim()){o.textContent='Hãy trả lời trước.';return}ai.disabled=true;o.style.whiteSpace='pre-wrap';o.textContent='Đang sửa...';
   try{const x=await sample('You are a German teacher for a Vietnamese adult at level A2. Task: '+d.f[0]+'\nStudent answer (may come from speech recognition): '+ta.value+'\nReply in Vietnamese, plain text without markdown, under 90 words: 1) the corrected German answer, 2) at most two most important mistakes with a short explanation, 3) one better phrase at A2 level. If it is correct, say so.',{cache:false});o.textContent=x.text}catch(e){o.textContent='Chưa sửa được, bấm thử lại.'}ai.disabled=false},'p');r.append(ai)}
  if(!sample)r.append(btn('Sao chép để nhờ AI sửa',()=>{if(!ta.value.trim()){o.textContent='Hãy trả lời trước.';return}copy('Hãy đóng vai giáo viên tiếng Đức trình độ A2. Đề: '+d.f[0]+'\nBài làm: '+ta.value+'\nSửa lại câu đúng, giải thích bằng tiếng Việt tối đa 2 lỗi quan trọng nhất, gợi ý một cách nói hay hơn ở mức A2.',o)}));
